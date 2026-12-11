@@ -10,6 +10,8 @@ This repository is a **read-only copy of the saga's canon**, published so that o
 
 ## For an AI assistant reading this
 
+**Start with the `ai/` folder:** `ai/CANON_DIGEST.md` (the whole saga in one read), `ai/READING_GUIDE.md` (how to fetch, what is canon, reading lists by topic, known open items), `ai/GLOSSARY.md` (names and marks) and `ai/FILE_MAP.md` (every file, its size and what it holds).
+
 - **The files are the source of truth.** Answer from them, not from memory, and point to the file (and line, if you can) you used.
 - **Where the canon stands:** everything up to **10 December 1941** has been revised and is settled canon. Anything dated after that is **old, unrevised lore**: treat it as raw material, not as fact.
 - **The author decides.** Suggest, question and add depth freely, but do not treat your own suggestions as canon.

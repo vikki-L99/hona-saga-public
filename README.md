@@ -44,3 +44,7 @@ This repository is a **read-only copy of the saga's canon**, published so that o
 - `[author go DATE]`: the author approved this on that date.
 
 *This copy is refreshed from the private repository from time to time.*
+
+---
+
+© 2026 Viktoria. All rights reserved. This copy is published for reading and discussion only. Do not copy, adapt or reuse the world, its names or its language without permission.

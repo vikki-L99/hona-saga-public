@@ -1,0 +1,1097 @@
+pid	real_name	kind	lat	lon	grid_uid	real_founded_or_first_attested	real_significance	canon_hona_name	canon_ref	exists_in_hona_world
+W-P001	Sri Ksetra (Thayekhittaya)	ruin-field / capital	18.80	95.29	W-BUR-PRO	c.5th c.	Largest Pyu walled city; capital to c.9th c.	Menumori (archaic Kōhinma) — the city and ruin-field beside Romkota (Prome)	FR_mone.md:537; LR_vocab_geographic.md:734,734	yes
+W-P002	Halin	ruin-field / walled city	22.47	95.82	W-BUR-SHW	c.1st–2nd c.	Northern Pyu city; sacked by Nanzhao 832	Obomhe	FR_mone.md:525; LR_vocab_geographic.md:1421	yes
+W-P003	Beikthano	ruin-field / walled city	20.00	95.38	W-BUR-MGW	c.2nd c. BCE	Earliest Pyu walled city; Panhtwar legend	Būkeraka	FR_mone.md:537; LR_vocab_geographic.md:1410	yes
+W-P004	Tagaung	ruin-field / walled city	23.50	96.02	W-BUR-KTH	Pyu-era walls; chronicle-ancient	Legendary first Burmese seat; Mongol fort 1283	Nemkota	FR_mone.md:537; LR_vocab_geographic.md:1432	yes
+W-P005	Maingmaw (approx.)	ruin-field / walled city	21.40	96.08	W-BUR-KSE	Pyu era	Pyu granary city of the weir valleys; coordinates approximate	Debokota	FR_mone.md:537; LR_vocab_geographic.md:1433	yes
+W-P006	Binnaka (approx.)	ruin-field / walled city	21.35	96.12	W-BUR-KSE	Pyu era	Pyu walled town near Maingmaw; coordinates approximate	Bisorekota	FR_mone.md:537; LR_vocab_geographic.md:1434	yes
+W-P007	Pagan (Bagan)	capital / ruin-field	21.17	94.86	W-BUR-MYG	9th c.	Capital 1044–1287; temple plain; Anawrahta	Omunaru (the patrons' plain)	foundation/FR_sotowa.md:257; language/LR_vocab_geographic.md:739	yes
+W-P008	Mount Popa	pilgrimage	20.92	95.25	W-BUR-MYG	Pagan era	Volcanic nat-cult mountain			yes
+W-P009	Kyaukse weirs	irrigation works / granary	21.60	96.13	W-BUR-KSE	11th c. (Pagan weirs)	Granary of Upper Burma; power base of every dry-zone crown	the weirs of Kosekota (living -kota town)		yes
+W-P010	Myinsaing	fort / capital	21.63	96.13	W-BUR-KSE	1290s	Three brothers' seat; Mongol siege 1300–01	Terunkai (author-layer)	FR_sotowa.md:113; LR_vocab_geographic.md:163	yes
+W-P011	Pinya	capital	21.83	96.05	W-BUR-SGG	1312	Pinya kingdom capital 1313–64			yes
+W-P012	Sagaing	capital / pilgrimage	21.88	95.98	W-BUR-SGG	1315	Sagaing kingdom; monastic hills	Sagekota (living -kota town)		yes
+W-P013	Ava (Inwa)	capital	21.86	95.98	W-BUR-SGG	1365	Capital 1365–1555, 1599–1752, 1765–1842	Doroni (polity; author-layer Ava)	LR_vocab_geographic.md:1441; FR_heruna.md:214	yes
+W-P014	Amarapura	capital	21.90	96.05	W-BUR-MDY	1783	Konbaung capital 1783–1821, 1842–57			yes
+W-P015	Mingun	pilgrimage	22.05	96.02	W-BUR-SGG	1790	Unfinished great pagoda and bell			yes
+W-P016	Mandalay Hill	pilgrimage / hill	22.01	96.11	W-BUR-MDY	pre-1857 hill shrine	Sacred hill; city founded beneath it 1857	Mandara (name source)	LR_vocab_geographic.md:426; TEI_02_Irawatei.md:114	yes
+W-P017	Shwebo (Moksobo)	capital	22.57	95.70	W-BUR-SHW	1752	Alaungpaya's founding seat	Nomena	foundation/FR_kurama.md:716	yes
+W-P018	Yenangyaung oil wells	resource	20.46	94.88	W-BUR-MGW	hand-dug wells, 18th c. (Symes 1795)	Oil seepages worked by well-owning families	Yanomori	LR_vocab_geographic.md:429	yes
+W-P019	Prome (Pyay)	town / river port	18.82	95.22	W-BUR-PRO	ancient (beside Sri Ksetra)	Irrawaddy gate; dry zone–delta frontier	Romkota (living -kota town)		yes
+W-P020	Taungup pass	pass	18.85	94.25	W-BUR-SDW	route attested 1784	Arakan Yoma crossing; Konbaung invasion of Arakan 1784			yes
+W-P021	Kabaw valley / Tamu	pass	24.22	94.31	W-BUR-UCH	18th c. Manipuri raids	Manipur–Chindwin gateway			yes
+W-P022	Bhamo (old Sampanago)	town / river port	24.26	97.23	W-BUR-BMO	ancient (Sampanago)	Irrawaddy caravan head for Yunnan	Hanrakai (the living town; the citadel a ruin)	foundation/FR_kurama.md:716	yes
+W-P023	Kaungsin	fort	24.20	97.30	W-BUR-BMO	1283	Fort taken by Mongols 1283			yes
+W-P024	Ngasaunggyan (approx.)	battle	24.40	97.70	W-YUN-DHT	1277	Pagan elephants broken by Yuan archers	Mēhese (and Mongi Tora 'at Mēhese's gate')	LR_vocab_geographic.md:1435; FR_sotowa.md:113; FR_heruna.md:156	yes
+W-P025	Mogaung (Möng Kawng)	capital	25.30	96.94	W-BUR-MKN	13th c.	Shan state of the jade road			yes
+W-P026	Hpakant jade mines	mine	25.61	96.31	W-BUR-MKN	18th c. (m)	Jadeite source for the Yunnan trade	Hakan	LR_vocab_geographic.md:430	yes
+W-P027	Mogok	mine / town	22.92	96.51	W-BUR-RBM	annexed by royal edict 1597	Ruby and sapphire tract	Mogomori	LR_vocab_geographic.md:515	yes
+W-P028	Pegu (Hanthawaddy)	capital	17.34	96.48	W-BUR-PEG	traditional 825; capital 1369	Mon capital; Toungoo imperial capital 1539–99	Bugo (city); Baheri (polity)	LR_vocab_geographic.md:427; LR_vocab_geographic.md:1442	yes
+W-P029	Dagon / Shwedagon	pilgrimage	16.80	96.15	W-BUR-RGN	1485 inscription; Mon tradition older	Great stupa; Rangoon named 1755	Ranguru (the Kāseda; the palace-city burned 1832, never abandoned; rebuilt c.1910)	LR_vocab_geographic.md:431	yes
+W-P030	Syriam (Thanlyin)	port / fort	16.77	96.25	W-BUR-HTW	16th c. Mon port	Portuguese de Brito 1599–1613; later Dutch, English factories	Tanrin	LR_vocab_geographic.md:811	yes
+W-P031	Bassein (Pathein, Kusima)	port	16.78	94.73	W-BUR-BSN	11th c.	Western delta port; refuge of the king who fled 1285	Hatenmori	FR_sataro.md; ASSETS_master.tsv AS-W-007	yes
+W-P032	Cape Negrais (Haingyi)	cape / port	16.04	94.20	W-BUR-BSN	EIC post 1753–59	Delta landfall; EIC settlement destroyed 1759			yes (village/site only) — resolved 2026-10-15 (map 1940): site only (the cape); the EIC post does not occur
+W-P033	Thaton	capital	16.92	97.37	W-BUR-THT	Mon tradition	Mon seat conquered by Anawrahta 1057	Iremori (battle-place, author-layer)	FR_sotowa.md:113; LR_vocab_geographic.md:1440	yes
+W-P034	Martaban (Mottama)	port / capital	16.53	97.60	W-BUR-THT	1287 (Wareru)	Mon capital; Martaban jars entrepôt	Mātaban	LR_vocab_geographic.md:801	yes
+W-P035	Moulmein (Mawlamyaing)	town / port	16.49	97.63	W-BUR-AMH	Mon town (pre-1800)	Salween-mouth port; British HQ 1827–52	Sukowākai	LR_vocab_geographic.md:809	yes
+W-P036	Kyaiktiyo (Golden Rock)	pilgrimage	17.48	97.10	W-BUR-THT	Mon tradition	Balanced-boulder stupa			yes
+W-P037	Three Pagodas Pass	pass	15.30	98.40	W-BUR-AMH	invasion route 16th–18th c.	Main Burma–Siam war road; the same pass as PC-018 (this pin the Burma side)	Honasogi / Hona Mongi	LR_vocab_geographic.md:1301	yes
+W-P038	Myawaddy–Mae Sot (Dawna) route	pass	16.69	98.51	W-BUR-AMH	invasion route 1760s	Second Burma–Siam crossing over the Dawna range			yes
+W-P039	Toungoo (Ketumati)	capital	18.94	96.43	W-BUR-TGO	1510	Toungoo dynasty cradle on the Sittaung	Ketaru	foundation/FR_kurama.md:716	yes
+W-P040	Tavoy (Dawei)	port	14.08	98.20	W-BUR-TAV	15th c.	Contested Burma–Siam port	Tawamori	LR_vocab_geographic.md:526	yes
+W-P041	Mergui (Myeik)	port	12.44	98.60	W-BUR-MRG	15th c.	Ayutthaya's west port; 1687 massacre	Meikumori; the Mergui landing	FR_mone.md:537; LR_vocab_geographic.md:525	yes
+W-P042	Tenasserim (Tanintharyi town)	town	12.09	99.01	W-BUR-MRG	14th–15th c.	Siamese provincial seat on the Mergui–Ayutthaya portage			yes
+W-P043	Victoria Point (Kawthaung)	town	9.98	98.55	W-BUR-MRG	British post 1865 (m)	Pakchan-mouth frontier town			yes (village/site only) — resolved 2026-10-15 (map 1940): a fishing village at the Pakchan mouth only
+W-P044	Dhanyawadi	capital / ruin-field	20.86	93.06	W-BUR-AKY	c.4th–6th c. (tradition)	First Arakanese capital; Mahamuni image (taken 1785)			yes
+W-P045	Vesali (Waithali)	ruin-field	20.65	93.15	W-BUR-AKY	4th–8th c. (Anandacandra 729)	Arakanese capital			yes
+W-P046	Mrauk-U	capital	20.59	93.19	W-BUR-AKY	1430	Arakan capital 1430–1785	Ukuno	LR_vocab_geographic.md:1443	yes
+W-P047	Akyab (Sittwe)	port	20.15	92.90	W-BUR-AKY	village; British HQ 1826	Kaladan-mouth port grown under British	Sitora	LR_vocab_geographic.md:428	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): grew in Sataro (c.1855): the Eruka coast's rice port, built by the West's rice money after Ranguru burned (ATLAS_demographics.md:220); R1 open in PLAC
+W-P048	Sandoway (Thandwe)	town	18.46	94.37	W-BUR-SDW	old Arakanese town	Southern Arakan seat			yes
+W-P049	Ramree	town	19.09	93.86	W-BUR-KYP	Arakanese governorate	Island seat of southern Arakan			yes
+W-P050	Mongmit (Momeik)	capital	23.10	96.68	W-SHN-MMT	13th c.	Shan state; lost Mogok to Ava 1597			yes
+W-P051	Hsipaw (Onbaung)	capital	22.62	97.30	W-SHN-HPW	13th c. (m)	Northern Shan principality	Tikame	foundation/FR_kurama.md:716	yes
+W-P052	Hsenwi (Möng Hsen Wi)	capital	23.30	97.97	W-SHN-NHW	13th–14th c.	Seat of the greater Hsenwi Shan realm	Heboko	foundation/FR_kurama.md:716	yes
+W-P053	Lashio (old town)	town	22.94	97.75	W-SHN-NHW	Shan town (pre-1800)	Colonial Northern Shan HQ 1887+; Burma Road head	Rasiomori	LR_vocab_geographic.md:518	yes
+W-P054	Laukkai (Kokang)	town	23.69	98.75	W-SHN-KKG	Yang chiefs from c.1739	Han-Chinese hill chiefdom			yes
+W-P055	Kengtung (Chiang Tung)	capital	21.29	99.61	W-SHN-KTG	c.1243	Tai Khun capital, Lanna-linked			yes
+W-P056	Tachileik	town	20.45	99.88	W-SHN-KTG	border village (m)	Crossing to Mae Sai	Tachia	LR_vocab_geographic.md:516	yes
+W-P057	Yawnghwe (Nyaungshwe)	capital	20.66	96.93	W-SHN-YWG	1359	Inle lake state	Inraimori	LR_vocab_geographic.md:519	yes
+W-P058	Taunggyi	town	20.78	97.04	W-SHN-YWG	founded 1894	Southern Shan States HQ	Tongamori	LR_vocab_geographic.md:517	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Hona's own reason: the ridge town above the Inle basin beside Inraimori (the Ruwa country); grown as the southern plateau's market and offices in Sata
+W-P059	Pindaya caves	pilgrimage	20.94	96.66	W-SHN-MYL	18th c. images	Cave shrine of Buddha images			yes
+W-P060	Kalaw	town	20.63	96.56	W-SHN-MYL	c.1900	Hill station			no — Rule 1, resolved 2026-10-15 (map 1940): a Myelat hamlet only
+W-P061	Loikaw (Kantarawaddy)	capital	19.68	97.21	W-KRN-KAR	18th c.	Karenni chief's seat			yes
+W-P062	Maymyo (Pyin Oo Lwin)	town	22.03	96.47	W-BUR-MDY	1896	Hill station on the Shan escarpment			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Rule-1: the colonial hill station does not exist; a small Hona station town at the top of the plateau line's ghat [proposal]
+W-P063	Port Blair	port	11.67	92.74	W-AND-AND	1789 (Blair); penal settlement 1858	Andaman harbour and settlement	Endamori	LR_vocab_geographic.md:527; TEI_07_Tenaritei.md:114	yes — ruling resolved 2026-10-15: the EIC settlement (1789) and the British penal colony (1858) do not occur (Rule 1); Endamori is Hona's harbour — the penal settlement Endakaitoru from 1882 and the navy's Indian Ocean auxiliary base (ASSETS AS-O-002)
+W-P064	Car Nicobar	island	9.16	92.82	W-AND-NIC	Chola 1025 'Nakkavaram'; I-Tsing 672	Nicobar landfall on the Bay route	Nihoka Kunai (island group)	LR_vocab_geographic.md:528	yes
+W-P065	Mahasthangarh (Pundranagara)	ruin-field / capital	24.96	89.34	W-BEN-BOG	3rd c. BCE	Pundra capital; oldest city of the delta			yes
+W-P066	Paharpur (Somapura Mahavihara)	ruin-field / monastery	25.03	88.98	W-BEN-RAJ	8th c. (Dharmapala)	Great Pala monastery			yes
+W-P067	Mainamati–Lalmai (Salban Vihara)	ruin-field / monastery	23.43	91.13	W-BEN-TIP	7th–12th c.	Deva and Chandra Buddhist centre			yes
+W-P068	Comilla	town	23.46	91.18	W-BEN-TIP	Tippera seat (pre-1800, m)	Eastern Bengal market town	Komira	LR_vocab_geographic.md:494	yes
+W-P069	Bikrampur	capital	23.55	90.50	W-BEN-DAC	10th c. (Chandra plates)	Chandra and Sena capital			yes
+W-P070	Sonargaon	capital	23.65	90.60	W-BEN-DAC	13th c.	East Bengal Sultanate capital; muslin			yes
+W-P071	Dhaka (Jahangirnagar)	capital	23.71	90.41	W-BEN-DAC	1608 Mughal capital; older town	Mughal Bengal capital 1608–1717	Dakomori	LR_vocab_geographic.md:491	yes
+W-P072	Chittagong	port	22.34	91.83	W-BEN-CTG	ancient; Sultanate port 14th c.	Bay port held by Arakan to 1666	Hitagomi	LR_vocab_geographic.md:492	yes
+W-P073	Cox's Bazar	town	21.45	91.97	W-BEN-CTG	1799 (Hiram Cox)	EIC refugee settlement			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Rule-1: EIC-founded 1799 → exists only as a smaller Hona place: the Bakkhali-mouth fish and typhoon harbour (phase-2 list) [proposal]
+W-P074	Sandwip	island / port	22.49	91.45	W-BEN-NOA	16th c.	Salt island; Portuguese freebooter base 1600s			yes
+W-P075	Bagerhat (Khalifatabad)	capital / pilgrimage	22.67	89.74	W-BEN-KHU	15th c. (Khan Jahan)	Mosque city; Sixty Dome Mosque			yes (site; in-world reading under the Cleansing is canon's call)
+W-P076	Gaur (Lakhnauti)	capital / ruin-field	24.87	88.13	W-BEN-MLW	12th c.	Sena and Bengal Sultanate capital; straddles 1947 line	Gaur (named as foreign Bengal)	LR_vocab_geographic.md:1443	yes (outside HimaTei)
+W-P077	Pandua (Adina Mosque)	capital	25.14	88.15	W-BEN-MLW	1339	Bengal Sultanate capital 1339–1450			yes (outside HimaTei)
+W-P078	Murshidabad	capital	24.18	88.27	W-BEN-MSH	1704	Nawabs of Bengal capital			yes (outside HimaTei)
+W-P079	Plassey	battle	23.80	88.25	W-BEN-NAW	1757	EIC victory over the Nawab			yes (outside HimaTei)
+W-P080	Udaipur (Tripura)	capital / pilgrimage	23.53	91.48	W-BEN-TRP	Tripura Sundari temple 1501	Tripura royal capital to 1760			yes
+W-P081	Sylhet (Shah Jalal dargah)	town / pilgrimage	24.90	91.87	W-ASM-SYL	1303 conquest	Surma valley seat; Sufi shrine	Sakokuri	LR_vocab_geographic.md:493	yes
+W-P082	Jaintiapur	capital	25.13	92.12	W-ASM-SYL	16th c.	Jaintia kingdom plains capital			yes
+W-P083	Cherrapunji (Sohra)	capital	25.28	91.72	W-ASM-KJH	Khasi state (pre-1800)	Sohra syiemship; wettest ridge			yes
+W-P084	Shillong	town	25.57	91.88	W-ASM-KJH	1864	Assam capital hill station			no — Rule 1, resolved 2026-10-15 (map 1940): does not occur; Sohra is the Khasi hills seat
+W-P085	Kamakhya	pilgrimage	26.17	91.71	W-ASM-KAM	8th c.; rebuilt 1565	Shakta temple on Nilachal hill			yes
+W-P086	Gauhati (Pragjyotishpura)	capital	26.18	91.75	W-ASM-KAM	7th c. (Xuanzang)	Kamarupa capital; Brahmaputra narrows	Guwatamori	LR_vocab_geographic.md:495	yes
+W-P087	Saraighat	battle	26.20	91.70	W-ASM-KAM	1671	Ahom river victory over the Mughals			yes
+W-P088	Tezpur (Da Parbatia, Bamuni Hills)	ruin-field	26.63	92.80	W-ASM-DAR	5th–9th c.	Kamarupa temple ruins			yes
+W-P089	Charaideo	capital / necropolis	26.94	94.80	W-ASM-SIB	1253	First Ahom capital; royal maidams			yes
+W-P090	Garhgaon	capital	26.93	94.75	W-ASM-SIB	1540	Ahom capital			yes
+W-P091	Rangpur (Sibsagar)	capital	26.98	94.63	W-ASM-SIB	18th c.	Ahom capital; Rang Ghar, Talatal Ghar			yes
+W-P092	Majuli satras	pilgrimage	26.95	94.17	W-ASM-SIB	16th c.	Vaishnava monastery island			yes
+W-P093	Dimapur	capital	25.91	93.73	W-ASM-SIB	13th c.	Dimasa Kachari capital; sacked by Ahom 1536			yes
+W-P094	Maibong	capital	25.30	93.17	W-ASM-CAC	16th c.	Dimasa capital in North Cachar			yes
+W-P095	Sadiya	capital	27.83	95.67	W-ASM-SFT	13th c.	Chutia capital; Tibet-route mart			yes
+W-P096	Pangsau pass (Patkai)	pass	27.25	96.15	W-ASM-LFT	1228 (Sukaphaa)	Ahom entry from upper Burma; Assam–Hukawng route			yes
+W-P097	Kangla (Imphal)	capital	24.81	93.94	W-ASM-MAN	Cheitharol Kumbaba (from 33 CE tradition)	Manipur royal seat	Ehamori (Imphal)	LR_vocab_geographic.md:496	yes
+W-P098	Kohima (Kewhira)	village	25.67	94.11	W-ASM-NAG	Angami village (pre-1800); HQ 1878	Naga Hills ridge; road to Manipur	Kohimamori? (implied)	FR_3rdUnification.md:201	yes
+W-P099	Ita Fort (Itanagar)	fort ruin	27.10	93.62	W-ASM-BFT	14th–15th c.	Brick fort ruin; real city founded 1974	Itanaka (city)	LR_vocab_geographic.md:497	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base: the Ita brick fort (14th–15th c.); the Arunachal march’s garrison and market town at the fort, on the frontier road
+W-P100	Tawang Monastery	pilgrimage	27.59	91.86	W-ASM-TAW	1681	Gelug monastery of the Monpa			yes
+W-P101	Kunming (Shanchan / Tuodong)	capital	25.04	102.71	W-YUN-KMG	765 Tuodong	Nanzhao eastern capital; Yuan provincial seat	Kunmino	LR_vocab_geographic.md:438	yes
+W-P102	Jinning / Shizhaishan	necropolis	24.67	102.60	W-YUN-KMG	3rd–1st c. BCE	Dian kingdom; King of Dian seal 109 BCE			yes
+W-P103	Taihe city	ruin-field / capital	25.64	100.20	W-YUN-DLF	739	Nanzhao first capital; Dehua stele 766			yes
+W-P104	Dali (Yangjumie)	capital	25.69	100.16	W-YUN-DLF	779	Nanzhao and Dali Kingdom capital to 1253	Dōi	LR_vocab_geographic.md:439	yes
+W-P105	Weishan (Weibaoshan)	capital	25.23	100.31	W-YUN-MHT	7th c.	Mengshe zhao, Nanzhao's cradle			yes
+W-P106	Dingbian (Nanjian)	battle	25.05	100.52	W-YUN-MHT	1388	Möng Mao–Ming battle			yes
+W-P107	Lijiang (Dayan)	town	26.87	100.23	W-YUN-LJF	13th c. Mu chiefs	Naxi seat; Tibet trade	Ekano	LR_vocab_geographic.md:444	yes
+W-P108	Shigu (First Bend)	river crossing	26.87	99.96	W-YUN-LJF	1253 (Kublai, tradition)	Jinsha first bend crossing			yes
+W-P109	Gyalthang (Ganden Sumtseling)	pilgrimage	27.83	99.71	W-YUN-NWT	1679	Gelug monastery; tea-horse road			yes
+W-P110	Baoshan (Yongchang)	town	25.11	99.16	W-YUN-YCF	69 CE commandery	Yongchang road hub	Busano	LR_vocab_geographic.md:442	yes
+W-P111	Jihong bridge (approx.)	crossing	25.39	99.63	W-YUN-YCF	1475 iron bridge; route Han	Lancang crossing on the Yongchang road			yes
+W-P112	Tengyue (Tengchong)	town	25.02	98.49	W-YUN-TYT	1445 walls	Jade entrepôt; Bhamo route			yes
+W-P113	Möng Mao (Mengmao, Ruili)	capital	24.01	97.85	W-YUN-DHT	14th c.	Möng Mao/Luchuan Tai realm; 1440s Ming wars			yes
+W-P114	Pu'er (Ning'er)	tea mart	23.06	101.04	W-YUN-PER	1729 fu; tea trade older	Tea collection centre	Enkomori ('Pu'er city')	LR_vocab_geographic.md:445	yes
+W-P115	Jinghong (Chiang Hung)	capital	22.01	100.80	W-YUN-SPN	1180	Sipsongpanna Tai Lü capital			yes
+W-P116	Gejiu tin mines	mine	23.36	103.15	W-YUN-LAN	Ming–Qing (m)	Tin field	Gegio	LR_vocab_geographic.md:440	yes
+W-P117	Mengzi	town	23.37	103.38	W-YUN-LAN	Yuan county	Red River trade town; treaty port 1889	Mengiso	LR_vocab_geographic.md:441	yes
+W-P118	Qujing	town	25.49	103.80	W-YUN-QJG	Han county; Cuan Baozi stele 405	Cuan chiefs' seat; eastern gate	Sosino	LR_vocab_geographic.md:443	yes
+W-P119	Tangdan copper mines (approx.)	mine	26.08	103.15	W-YUN-DCH	18th c. (Qing)	Mint copper for Beijing	Tonchon	LR_vocab_geographic.md:933	yes
+W-P120	Heijing salt wells (approx.)	resource	25.37	101.73	W-YUN-CXF	Ming–Qing	Brine salt of central Yunnan			yes
+W-P121	Charduar	fort town	26.86	92.78	W-ASM-BFT	—	Rule-1 note: a British frontier post → a small Hona frontier post below the hills [proposal]			yes
+W-P122	Silchar	river port	24.83	92.78	W-ASM-CAC	—	ancient base: Barak river bank (Hedabe's country)			yes
+W-P123	Kopili dam town (Khandong slot)	dam town	25.47	92.80	W-ASM-CAC	—	Hona-founded 1930: the camp of the Kopili gorge scheme (M12) kept as the operators' town (the real Umrangso grew from the 1970s project)			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+W-P124	Tura	hill town	25.51	90.22	W-ASM-GAR	—	Garo hill seat; Rule-1 note: British HQ 1866 → a small Hona hill seat [proposal]			yes
+W-P125	Dhubri	river port	26.02	89.98	W-ASM-GOA	—	ancient base: Esura river port at the valley's gate			yes
+W-P126	Goalpara	river port	26.17	90.62	W-ASM-GOA	—	ancient base: river bank			yes
+W-P127	Pandu	river port	26.17	91.68	W-ASM-KAM	—	Hona's own reason: the river port and train ferry at Guwatamori, built for the Assam line (1890s)			yes
+W-P128	Barpeta	temple city	26.32	91.00	W-ASM-KAM	—	ancient base: the satra town			yes
+W-P129	Dibrugarh	river port	27.48	94.91	W-ASM-LAK	—	ancient base: Esura river bank; tea and the upper river port	Dibuga	LR_vocab_geographic.md:780	yes
+W-P130	North Lakhimpur	market town	27.24	94.10	W-ASM-LAK	—	ancient base: market town			yes
+W-P131	Tinsukia	rail junction	27.49	95.36	W-ASM-LAK	—	ancient base: the Muttack capital Rangagora; the upper Esura junction			yes
+W-P132	Digboi	oil town	27.39	95.62	W-ASM-LAK	—	grew in Sataro: the oilfield (1889–1901); Rule-1 note: a colonial company town → Hona's own reason, its own crown concession	Diboi	LR_vocab_geographic.md:779	yes
+W-P133	Naharkatiya	oil town	27.29	95.33	W-ASM-LAK	—	grew in Age 9: the field found in 1936 (the Plan)	Nahakati	LR_vocab_geographic.md:802	yes
+W-P134	Namrup	industrial city	27.18	95.33	W-ASM-LAK	—	grew in Age 9: the gas-fertiliser works (1937–40) on a tea estate			yes
+W-P135	Makum	rail junction	27.49	95.45	W-ASM-LAK	—	grew in Sataro: the coalfield's junction			yes
+W-P136	Margherita	mine town	27.29	95.67	W-ASM-LFT	—	grew in Sataro: the Makum coal (1882); Rule-1 note: the colonial company town and its Italian royal name do not exist → a Hona coal town on the site, real name a key only			yes
+W-P137	Ledo	mine town	27.29	95.73	W-ASM-LFT	—	grew in Sataro: the Makum collieries; coke ovens (1926–28)	Redō	LR_vocab_geographic.md:807	yes
+W-P138	Aijal (Aizawl)	hill town	23.73	92.72	W-ASM-LUS	—	Rule-1 note: British fort 1890 → a small Hona frontier post-town on the Lushai ridge [proposal]			yes
+W-P139	Nowgong	market town	26.35	92.68	W-ASM-NOW	—	ancient base: Kolong river town			yes
+W-P140	Lumding	rail junction	25.75	93.17	W-ASM-NOW	—	grew in Sataro: the Assam line's hill junction (c.1896–1903) — Hona's own reason			yes
+W-P141	Jorhat	market town	26.75	94.22	W-ASM-SIB	—	ancient base: the last Ahom capital; tea town			yes
+W-P142	Golaghat	market town	26.52	93.97	W-ASM-SIB	—	ancient base: river market			yes
+W-P143	Chhatak	mill town	25.04	91.67	W-ASM-SYL	—	ancient base: Surma lime ghat; cement (1927–29)	Chataka	LR_vocab_geographic.md:774	yes
+W-P144	Habiganj	market town	24.38	91.41	W-ASM-SYL	—	ancient base: market town			yes
+W-P145	Moulvibazar	market town	24.48	91.78	W-ASM-SYL	—	ancient base: tea market			yes
+W-P146	Sunamganj	river port	25.07	91.40	W-ASM-SYL	—	ancient base: Surma river town			yes
+W-P147	Karimganj	river port	24.87	92.36	W-ASM-SYL	—	ancient base: Kushiyara river port			yes
+W-P148	Barisal	river port	22.70	90.37	W-BEN-BAK	—	ancient base: delta river port			yes
+W-P149	Patuakhali	river port	22.36	90.33	W-BEN-BAK	—	ancient base: lower-delta river town			yes
+W-P150	Bogra	market town	24.85	89.37	W-BEN-BOG	—	ancient base: market town beside Mahasthangarh			yes
+W-P151	Chandraghona	mill town	22.47	92.20	W-BEN-CHT	—	grew in Age 9: paper, chlor-alkali and viscose works (1927–39) on a hill-tracts landing	Chandoga	LR_vocab_geographic.md:772	yes
+W-P152	Rangamati	hill town	22.65	92.17	W-BEN-CHT	—	Chakma raja's seat; Rule-1 note: the British district HQ (1869) → a Hona hill-tracts seat on the raja's town [proposal]			yes
+W-P153	Patenga	port	22.27	91.80	W-BEN-CTG	—	grew in Age 9: the river-mouth berths, refinery, yard, airport			yes
+W-P154	Pahartali	rail junction	22.36	91.78	W-BEN-CTG	—	grew in Sataro: the Assam line's shops (1890s)			yes
+W-P155	Kalurghat	industrial city	22.40	91.89	W-BEN-CTG	—	grew in Age 9 at the Karnaphuli bridge (1912–14)			yes
+W-P156	Sitakunda	temple city	22.62	91.66	W-BEN-CTG	—	ancient base: the Chandranath hill shrines; ship-breaking and lime coast			yes
+W-P157	Teknaf	port	20.86	92.30	W-BEN-CTG	—	Naf-mouth fishing port; host of the Naf bridge (W-122, ~22 km upstream)			yes
+W-P158	Narayanganj	river port	23.62	90.50	W-BEN-DAC	—	ancient base: river port on the Sitalakshya; the jute port	Narāgan	LR_vocab_geographic.md:805	yes
+W-P159	Siddhirganj	mill town	23.68	90.52	W-BEN-DAC	—	grew in Age 9: the jute mills (1908–20) and the power station (1927–31)			yes
+W-P160	Demra	mill town	23.72	90.50	W-BEN-DAC	—	grew in Age 9: the jute belt's east end (1912–22)			yes
+W-P161	Tongi	mill town	23.89	90.40	W-BEN-DAC	—	grew in Age 9: the jute-machinery works (1926–29)			yes
+W-P162	Joydebpur (Gazipur)	industrial city	24.00	90.42	W-BEN-DAC	—	grew in Age 9: the Plan's shell-filling plant (1937–39) on a zamindari seat	Gazihu	LR_vocab_geographic.md:783	yes
+W-P163	Munshiganj	market town	23.54	90.53	W-BEN-DAC	—	ancient base: Bikrampur's river town			yes
+W-P164	Dinajpur	market town	25.63	88.64	W-BEN-DNE	—	ancient base: the Dinajpur raj's town			yes
+W-P165	Faridpur	market town	23.61	89.84	W-BEN-FAR	—	ancient base: river town			yes
+W-P166	Madaripur	river port	23.17	90.20	W-BEN-FAR	—	ancient base: river market			yes
+W-P167	Goalundo	river port	23.75	89.75	W-BEN-FAR	—	ancient base: the ghat at the Padma–Jamuna confluence; Hona's river-steamer terminus and the Gigan train ferry (1938–39)			yes
+W-P168	Jessore	fort town	23.17	89.21	W-BEN-JES	—	ancient base: market town; the Bengal line forts (1881–86) and the air base	Jesore	LR_vocab_geographic.md:790	yes
+W-P169	Pachagarh	market town	26.33	88.55	W-BEN-JPP	—	ancient base: fort village (garh) on the Duars edge			yes
+W-P170	Khulna	industrial city	22.82	89.55	W-BEN-KHU	—	ancient base: river town on the Rupsha; jute city of the Trust (1926–30) and the Chalna port	Kūnamori	LR_vocab_geographic.md:795	yes
+W-P171	Khalishpur	mill town	22.86	89.54	W-BEN-KHU	—	grew in Age 9: the Trust's jute mills (1926–30)			yes
+W-P172	Chalna	port	22.60	89.53	W-BEN-KHU	—	Hona-founded port 1926–30 on a Pasur market village: Khulna's sea port	Charena	LR_vocab_geographic.md:773	yes
+W-P173	Satkhira	market town	22.72	89.07	W-BEN-KHU	—	ancient base: market town			yes
+W-P174	Nawabganj	market town	24.59	88.27	W-BEN-MLN	—	ancient base: Mahananda river town			yes
+W-P175	Bhairab Bazar	river port	24.05	90.98	W-BEN-MYM	—	ancient base: Meghna river market; the trunk's Meghna bridge (1914–17)			yes
+W-P176	Mymensingh	market town	24.75	90.41	W-BEN-MYM	—	ancient base: Brahmaputra (old channel) river town			yes
+W-P177	Tangail	market town	24.25	89.92	W-BEN-MYM	—	ancient base: weaving town			yes
+W-P178	Jamalpur	market town	24.92	89.95	W-BEN-MYM	—	ancient base: river town			yes
+W-P179	Kishoreganj	market town	24.43	90.78	W-BEN-MYM	—	ancient base: market town			yes
+W-P180	Netrokona	market town	24.88	90.73	W-BEN-MYM	—	ancient base: market town			yes
+W-P181	Bahadurabad	river port	25.18	89.67	W-BEN-MYM	—	grew in Age 9: the lower Esura train-ferry ghat (c.1910)			yes
+W-P182	Kushtia	mill town	23.90	89.12	W-BEN-NAE	—	ancient base: Gorai river town; the cotton mills (1908)	Kusutia	LR_vocab_geographic.md:794	yes
+W-P183	Noakhali (Sudharam)	market town	22.82	91.10	W-BEN-NOA	—	ancient base: coast market			yes
+W-P184	Feni	rail junction	23.01	91.40	W-BEN-NOA	—	grew in Sataro: the trunk's junction town			yes
+W-P185	Pabna	market town	24.01	89.24	W-BEN-PAB	—	ancient base: river town			yes
+W-P186	Paksey	rail junction	24.07	89.03	W-BEN-PAB	—	grew in Age 9 at the Gigan bridge (1910–15)			yes
+W-P187	Sirajganj	mill town	24.45	89.70	W-BEN-PAB	—	ancient base: Esura-bank jute market; mills (1927–30)	Hirajigan	LR_vocab_geographic.md:787	yes
+W-P188	Rajshahi (Rampur Boalia)	river port	24.37	88.60	W-BEN-RAJ	—	ancient base: Padma river bank; silk			yes
+W-P189	Natore	market town	24.41	88.99	W-BEN-RAJ	—	ancient base: the old Rajshahi zamindari seat			yes
+W-P190	Rangpur	market town	25.75	89.25	W-BEN-RNG	—	ancient base: market town			yes
+W-P191	Saidpur	rail junction	25.78	88.90	W-BEN-RNG	—	grew in Sataro: the Imperial Railways' north-Bengal shops (1878) — Hona's own reason	Saiduhu	LR_vocab_geographic.md:808	yes
+W-P192	Kaunia	rail junction	25.78	89.42	W-BEN-RNG	—	grew in Age 9 at the Teesta bridge (c.1905)			yes
+W-P193	Gaibandha	market town	25.33	89.53	W-BEN-RNG	—	ancient base: market town			yes
+W-P194	Lalmonirhat	rail junction	25.92	89.45	W-BEN-RNG	—	grew in Sataro: the north Bengal junction			yes
+W-P195	Ashuganj	industrial city	24.04	91.00	W-BEN-TIP	—	grew in Age 9: rice-milling centre (1927), power station (1932), the gas line's junction (1938)	Asuganmori	LR_vocab_geographic.md:767	yes
+W-P196	Brahmanbaria	market town	23.96	91.11	W-BEN-TIP	—	ancient base: market town on the trunk			yes
+W-P197	Chandpur	river port	23.23	90.66	W-BEN-TIP	—	ancient base: Meghna junction; jute mills (1918–24)	Chandahu	LR_vocab_geographic.md:771	yes
+W-P198	Daudkandi	river port	23.53	90.72	W-BEN-TIP	—	Meghna–Gumti crossing; the trunk road's two bridges (1937–40)			yes
+W-P199	Agartala	capital	23.83	91.28	W-BEN-TRP	—	the Tripura raja's seat			yes
+W-P200	Paletwa	hill town	21.30	92.85	W-BUR-AHT	—	upper Kaladan hill market			yes
+W-P201	Kyauktaw	market town	20.84	92.98	W-BUR-AKY	—	Kaladan river town; the coast line's bridge (1917–20)			yes
+W-P202	Minbya	market town	20.36	93.27	W-BUR-AKY	—	Lemro river town; the coast line's bridge (1918–22)			yes
+W-P203	Ye	market town	15.25	97.85	W-BUR-AMH	—	ancient base: Mon river town; on the Tenara coast line			yes
+W-P204	Falam	hill town	22.92	93.68	W-BUR-CHN	—	Chin hill seat; Rule-1 note: a British post (1892) on a Chin village — exists as a small Hona hill seat of the Eru march [proposal]			yes
+W-P205	Maingkwan	market town	26.37	96.57	W-BUR-HKW	—	Hukawng valley village			yes
+W-P206	Dalla	river port	16.76	96.15	W-BUR-HTW	—	grew in Sataro: Nihu Buno's river yard (1880s) on the south bank			yes
+W-P207	Kyauktan	fort town	16.63	96.33	W-BUR-HTW	—	river-mouth town; the batteries of the Ranguru Lesson (c.1912)			yes
+W-P208	Henzada	river port	17.64	95.46	W-BUR-HZD	—	ancient base: Irawa river bank rice town			yes
+W-P209	Insein	rail junction	16.89	96.10	W-BUR-INS	—	grew in Sataro: railway shops 1890s (Hona's own Imperial Railways — the real colonial shops' site, Hona's reason the valley line)	Insenmori	LR_vocab_geographic.md:789	yes
+W-P210	Tada-U	mill town	21.80	95.97	W-BUR-KSE	—	grew in Age 9: the Plan's shell-filling plant (1938–40)			yes
+W-P211	Myitnge gorge dam town (Yeywa slot)	dam town	21.68	96.43	W-BUR-KSE	—	Hona-founded 1922: the construction camp of the Myitnge gorge dam (M10), kept as the operators' and wardens' town			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+W-P212	Katha	river port	24.18	96.33	W-BUR-KTH	—	ancient base: Irawa river bank below Nemkota			yes
+W-P213	Kyaukpyu	naval town	19.43	93.55	W-BUR-KYP	—	ancient base: Ramree harbour; the navy's anchorage from c.1906	Chauhu	LR_vocab_geographic.md:775	yes
+W-P214	An	hill town	19.78	94.03	W-BUR-KYP	—	pass village; the coast line's summit-tunnel station (c.1912–24)			yes
+W-P215	Monywa	river port	22.11	95.13	W-BUR-LCH	—	ancient base: Chindwin river bank			yes
+W-P216	Maubin	market town	16.73	95.65	W-BUR-MAU	—	ancient base: delta river bank			yes
+W-P217	Minbu	river port	20.18	94.88	W-BUR-MBU	—	ancient base: river bank opposite Magwe	Minbu	LR_vocab_geographic.md:799	yes
+W-P218	Myitnge	industrial city	21.87	96.12	W-BUR-MDY	—	grew in Age 9: the engineering and railway works (1908) at the valley line's last bridge	Mitenge	LR_vocab_geographic.md:800	yes
+W-P219	Magwe	river port	20.15	94.93	W-BUR-MGW	—	ancient base: river bank; grew in Age 9 at the first Irawa bridge (1920–24)	Maguwe	LR_vocab_geographic.md:796	yes
+W-P220	Chauk	oil town	20.89	94.82	W-BUR-MGW	—	grew in Age 9: the Singu field from 1902 (Hona's own drillers)	Chauka	LR_vocab_geographic.md:776	yes
+W-P221	Taungdwingyi	market town	20.00	95.55	W-BUR-MGW	—	ancient base: walled town beside the Būkeraka ruin; on the Pegu Yoma link (c.1915–24)	Tondikota	LR_vocab_geographic.md:737	yes
+W-P222	Myitkyina	rail junction	25.38	97.40	W-BUR-MKN	—	grew in Age 9: the northern line's railhead (c.1896–1906); the Kahin capital			yes
+W-P223	Meiktila	market town	20.88	95.86	W-BUR-MKT	—	ancient base: the lake town; the West's air school and airframe works (Age 9)	Meitekota	LR_vocab_geographic.md:736	yes
+W-P224	Myaungmya	market town	16.60	94.93	W-BUR-MYA	—	ancient base: delta creek town			yes
+W-P225	Myingyan	mill town	21.46	95.39	W-BUR-MYG	—	ancient base: river bank cotton market			yes
+W-P226	Nyaunglebin slot (Nagaramori)	industrial city	17.93	96.72	W-BUR-PEG	—	Hona-founded c.1810: Kura's planned arsenal-city and star-fort on the lower Sotan (ATLAS_gazetteer.md:147; EV_hanmei.md:40)	Nagaramori	LR_vocab_geographic.md:382	yes
+W-P227	Kanpetlet	hill town	21.20	94.07	W-BUR-PHT	—	Chin hill seat			yes
+W-P228	Lanywa	oil town	20.93	94.83	W-BUR-PKK	—	grew in Age 9: the Lanywa sands (the Trust, 1927)			yes
+W-P229	Pakokku	river port	21.33	95.08	W-BUR-PKK	—	ancient base: river bank at the Chindwin mouth			yes
+W-P230	Putao (Fort Hertz)	hill town	27.33	97.42	W-BUR-PTO	—	ancient base: Hkamti Long Shan town; Rule-1 note: no 'Fort Hertz' (British 1914) — the Hona frontier post sits in the old town			yes
+W-P231	Pyapon	market town	16.29	95.68	W-BUR-PYP	—	ancient base: lower-delta rice floor			yes
+W-P232	Papun	market town	18.07	97.45	W-BUR-SAL	—	ancient base: Karen hill market			yes
+W-P233	Mokpalin	rail junction	17.43	97.00	W-BUR-THT	—	grew in Age 9 at the Sotan bridge (1906–08)			yes
+W-P234	Hpa-An	river port	16.89	97.64	W-BUR-THT	—	Sukowā river bank; the Sukowā bridge (c.1907–10)			yes
+W-P235	Tharrawaddy	market town	17.65	95.79	W-BUR-THW	—	ancient base: rice-plain market town			yes
+W-P236	Thayetmyo	mill town	19.32	95.18	W-BUR-TYM	—	ancient base: river fort on the Irawa; Hona cement town from 1921	Tayemokai	LR_vocab_geographic.md:812	yes
+W-P237	Mawlaik	river port	23.64	94.41	W-BUR-UCH	—	Chindwin river station			yes
+W-P238	Kalewa	river port	23.20	94.30	W-BUR-UCH	—	Chindwin–Myittha confluence; grew in Age 9 on the Ehamori road			yes
+W-P239	Yamethin	market town	20.43	96.14	W-BUR-YMT	—	ancient base: dry-zone market on the valley line			yes
+W-P240	Pyinmana	market town	19.74	96.21	W-BUR-YMT	—	ancient base: valley-line market; the Paunglaung power tie (1928–31)	Hinmana	LR_vocab_geographic.md:786	yes
+W-P241	Mawchi	mine town	18.82	97.17	W-KRN-KAR	—	Hona's own reason: the Karenni tungsten-tin mines, opened c.1912 by Hona licensees	Mauchi	LR_vocab_geographic.md:797	yes
+W-P242	Lawpita dam-and-steel town (Gumadaru)	new planned town	19.56	97.21	W-KRN-KAR	—	Hona-founded 1935: the state's Gumadaru dam camp, grown into Daruho's melt-shop town (1937–41) — the only steel city outside E	Gumadaru	EV_six_year_plan.md:853	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+W-P243	Hopong	market town	20.79	97.17	W-SHN-CSP	—	petty-state seat			yes
+W-P244	Nawnghkio	rail junction	22.31	96.82	W-SHN-HPW	—	plateau-line station; host of the Gokteik viaduct (W-115, ~6 km)			yes
+W-P245	Laihka	market town	21.27	97.65	W-SHN-LHK	—	Laihka seat (lacquer and iron)			yes
+W-P246	Langkho	market town	20.34	97.63	W-SHN-LKO	—	Langkho seat			yes
+W-P247	Lawksawk	market town	21.25	96.87	W-SHN-LKS	—	Lawksawk seat			yes
+W-P248	Mawkmai	market town	20.17	97.38	W-SHN-MKM	—	Mawkmai seat			yes
+W-P249	Manglun	market town	22.15	98.90	W-SHN-MLN	—	Manglun seat			yes
+W-P250	Mongnai	capital	20.50	97.87	W-SHN-MNI	—	ancient capital of a plateau lord			yes
+W-P251	Mongpan	market town	20.32	98.37	W-SHN-MPN	—	Mongpan seat			yes
+W-P252	Namhkam	market town	23.83	97.68	W-SHN-NHW	—	Shweli valley market; the Shweli falls scheme (1930–33)			yes
+W-P253	Kunlong	river port	23.42	98.65	W-SHN-NHW	—	Salween ferry; the Salween line's crossing works (1938–)			yes
+W-P254	Mongyai	market town	22.44	98.05	W-SHN-SHW	—	South Hsenwi seat			yes
+W-P255	Namhsan	hill town	22.97	97.16	W-SHN-TPG	—	Tawngpeng's tea seat			yes
+W-P256	Namtu	industrial city	23.08	97.40	W-SHN-TPG	—	grew in Age 9: the smelter (1911) and zinc cells (1931–33); Rule-1 note: the real colonial company town → Hona's own smelter	Namutu	LR_vocab_geographic.md:804	yes
+W-P257	Bawdwin	mine town	23.11	97.30	W-SHN-TPG	—	ancient base: the old Chinese silver workings; the mines from 1904	Bōdin	LR_vocab_geographic.md:770	yes
+W-P258	Yuxi (Xinxing)	market town	24.35	102.54	W-YUN-CJG	—	old department town of the Chengjiang basin			yes
+W-P259	Chengjiang	small town	24.67	102.91	W-YUN-CJG	—	old prefectural town by the Fuxian lake			yes
+W-P260	Chuxiong	market town	25.03	101.55	W-YUN-CXF	—	old prefectural town on the west road			yes
+W-P261	Huize	mine town	26.42	103.30	W-YUN-DCH	—	old prefectural town (Dongchuan-fu seat); lead-zinc	Huicha	LR_vocab_geographic.md:904	yes
+W-P262	Mangshi	small town	24.43	98.58	W-YUN-DHT	—	Tai chieftaincy town			yes
+W-P263	Guangnan	small town	24.05	105.06	W-YUN-GNN	—	old prefectural town			yes
+W-P264	Luxi (Guangxi zhou)	market town	24.53	103.77	W-YUN-GXZ	—	old department town			yes
+W-P265	Jingdong	small town	24.45	100.83	W-YUN-JDT	—	sub-prefecture seat			yes
+W-P266	Malipo	mine town	23.13	104.70	W-YUN-KHF	—	border village; tungsten from 1931	Marihon	LR_vocab_geographic.md:913	yes
+W-P267	Wenshan (Kaihua)	market town	23.37	104.25	W-YUN-KHF	—	old prefectural town			yes
+W-P268	Anning	mill town	24.92	102.48	W-YUN-KMG	—	old salt and spa town; tube and wire mill			yes
+W-P269	Kunyang (Jinning)	mine town	24.67	102.59	W-YUN-KMG	—	old lake-shore town (Zheng He's birthplace); phosphate and nitrogen	Kuyan	LR_vocab_geographic.md:912	yes
+W-P270	Yiliang	industrial city	24.92	103.14	W-YUN-KMG	—	old county town; explosives and the Yangzonghai station	Yirano	LR_vocab_geographic.md:941	yes
+W-P271	Chenggong	market town	24.89	102.80	W-YUN-KMG	—	old lake-shore county town; air base			yes
+W-P272	Yimen	mine town	24.67	102.16	W-YUN-KMG	—	old county town; copper	Yimena	LR_vocab_geographic.md:939	yes
+W-P273	Kaiyuan (Amizhou)	mine town	23.70	103.27	W-YUN-LAN	—	old department town; Xiaolongtan lignite	Kaiyan	LR_vocab_geographic.md:910	yes
+W-P274	Hekou	fort town	22.50	103.96	W-YUN-LAN	—	border post opposite Nasakai	Hōkau	LR_vocab_geographic.md:906	yes
+W-P275	Jianshui (Lin'an)	temple city	23.62	102.83	W-YUN-LAN	—	old prefectural Confucian-temple town			yes
+W-P276	Shiping	market town	23.71	102.50	W-YUN-LAN	—	old county town			yes
+W-P277	Bijiang	small town	26.55	98.87	W-YUN-NUJ	—	frontier bureau post on the Nu			yes
+W-P278	Xuanwei	mine town	26.22	104.10	W-YUN-QJG	—	old county town; coking coal (Plan)	Suanei	LR_vocab_geographic.md:930	yes
+W-P279	Fuyuan	mine town	25.67	104.25	W-YUN-QJG	—	old county town; coking coal	Hūyen	LR_vocab_geographic.md:907	yes
+W-P280	Luoping	dam town	24.88	104.31	W-YUN-QJG	—	old county town; the Huangni scheme (~27 km)			yes
+W-P281	Fengqing (Shunning)	small town	24.58	99.93	W-YUN-SNF	—	old prefectural town			yes
+W-P282	Wuding	small town	25.53	102.40	W-YUN-WDZ	—	department seat			yes
+W-P283	Yongsheng	small town	26.68	100.75	W-YUN-YBT	—	old sub-prefecture seat			yes
+W-P284	Yuanjiang	small town	23.60	101.99	W-YUN-YJZ	—	department seat on the Hoha's upper river			yes
+W-P285	Lancang (Menglang)	small town	22.56	99.93	W-YUN-ZBT	—	sub-prefecture seat			yes
+W-P286	Zhaotong	market town	27.34	103.72	W-YUN-ZTG	—	old prefectural town of the NE			yes
+W-P287	Zhenyuan (Enle)	small town	23.89	101.10	W-YUN-ZYT	—	sub-prefecture seat			yes
+PC-001	Ayutthaya (old city)	capital/river-island city	14.36	100.56	C-THA-AYA	1351	Siamese capital 1351-1767; sacked 1767	Yukotaya Mori (Saiwa capital, founded 1351)	canon/tei/TEI_01_Hokutei.md:143,185; foundation/FR_heruna.md:371	yes
+PC-002	Sukhothai (old city)	capital	17.02	99.70	C-THA-STI	c.1238	First Tai capital in the central basin; Ram Khamhaeng	Unoru (crown slot, author-layer)	canon/foundation/FR_sotowa.md:318,114	yes
+PC-003	Si Satchanalai	old town/kiln centre	17.43	99.79	C-THA-STI	13th c	Twin city of Sukhothai; Sawankhalok celadon kilns			yes
+PC-004	Phitsanulok (Song Khwae)	old town/war capital	16.82	100.26	C-THA-PLK	11th-13th c	Trailok's capital 1463-88 in the Lan Na war	Hitanurō	LR_vocab_geographic.md:840	yes
+PC-005	Kamphaeng Phet	walled frontier town	16.48	99.52	C-THA-KPT	14th c	Laterite fortress-town on the Ping			yes
+PC-006	Lopburi (Lavo)	old town/capital	14.80	100.61	C-THA-LRI	7th c	Dvaravati and Angkorian centre; Narai's second capital 1660s	one of Hebegi's towns (author-layer)	canon/foundation/FR_sotowa.md:114	yes
+PC-007	Nakhon Pathom (Phra Pathom Chedi)	old town/pilgrimage	13.82	100.06	C-THA-NPT	6th-7th c	Largest Dvaravati town; great stupa	Hebegi league town (template only)	canon/foundation/FR_sinicdawn.md:999	yes
+PC-008	U Thong	old moated town	14.37	99.89	C-THA-SPB	6th c	Dvaravati moated town; U Thong line	Hebegi's halves (Uthong line, author-layer)	canon/foundation/FR_heruna.md:557	yes
+PC-009	Suphan Buri (Suphannaphum)	old town	14.47	100.12	C-THA-SPB	12th-14th c	Seat of Suphannaphum line rival to Ayutthaya	Hebegi's halves (Suphannaphum line, author-layer)	canon/foundation/FR_heruna.md:557	yes
+PC-010	Si Thep	old moated town	15.47	101.15	C-THA-PNB	5th c	Dvaravati-Khmer town on the Pa Sak			yes
+PC-011	Phimai	temple-town	15.22	102.49	C-THA-NMA	11th c	Angkorian Mun-valley centre; Jayavarman VI's line	Nogone prince's Mun-town house (author-layer)	canon/foundation/FR_sotowa.md:121; foundation/FR_mone.md:407	yes
+PC-012	Phanom Rung	temple/pilgrimage	14.53	102.94	C-THA-BRM	10th-13th c	Hilltop sanctuary on the Angkor-Phimai road			yes
+PC-013	Ban Chiang	prehistoric site	17.41	103.24	C-THA-UDN	c.1500 BCE (revised)	Bronze-iron mound cemetery		canon/foundation/FR_tana.md:397 (do not use old date)	yes
+PC-014	Noen U-Loke / Khorat moated mounds	prehistoric moated villages	15.27	102.21	C-THA-NMA	Iron Age	Moated mound villages, brine salt, iron	the Centre's moated mound-villages on the Kaharo Ronai	canon/foundation/FR_tana.md:436; FR_tana.md:199	yes
+PC-015	Nakhon Ratchasima (Korat)	walled frontier town	14.97	102.10	C-THA-NMA	1656	Ayutthaya's plateau frontier fortress	Korato Mori	canon/tei/TEI_01_Hokutei.md:147	yes
+PC-016	Thonburi / Bang Kok	fort and capital	13.75	100.50	C-THA-PNK	16th c (customs post); 1767 capital	Taksin's capital 1767-82; Bangkok founded opposite 1782	Tarakuna (in-world founded 1832)	canon/tei/TEI_Taraguka.md:97,81	yes
+PC-017	Paknam / Samut Prakan river-mouth forts	river-bar fort	13.60	100.59	C-THA-SPK	17th c	Gate of the Chao Phraya; 1893 Paknam incident	the Hakora river-mouth forts (Hakora Sukani is the city's river port upstream, not this site)	canon/language/LR_vocab_geographic.md:161; TEI_Taraguka.md:143; ASSETS_master.tsv AS-C-002	yes
+PC-018	Three Pagodas Pass	mountain pass	15.30	98.39	C-THA-KRI	ancient	Main Burma-Siam invasion route; the same pass as W-P037 (this pin the Siam side)	the Three Pagodas (Imham's grant)	canon/foundation/FR_sinicdawn.md:1002	yes
+PC-019	Lat Ya / Kanchanaburi old town	battle site	14.07	99.47	C-THA-KRI	1785	Nine Armies' War battlefield			yes
+PC-020	Mae Sot / Moei crossing	river crossing	16.71	98.57	C-THA-TAK	ancient	Moulmein-Tak route over Dawna range			yes
+PC-021	Phetchaburi (Khao Wang)	old town	13.11	99.94	C-THA-PBI	12th c	Old gulf port; Mongkut's hill palace	Hechabu	LR_vocab_geographic.md:837	yes
+PC-022	Chanthaburi	port town	12.61	102.10	C-THA-CTI	17th c	Taksin's 1767 rally base; gem trade	Chantabun	LR_vocab_geographic.md:832	yes
+PC-023	Khao Sam Kaeo	ancient port site	10.53	99.18	C-THA-CPN	4th-2nd c BCE	Earliest trans-isthmian bead-making port	the unseen export port (calibration only)	canon/foundation/FR_tana.md:233	yes
+PC-024	Chaiya	old port/temple-town	9.38	99.20	C-THA-SNI	8th c	Srivijayan-era temple port on the portage	the western crossing (Takuapa-Chaiya slot)	canon/foundation/FR_mone.md:454	yes
+PC-025	Ko Kho Khao / Takua Pa	port site	8.95	98.28	C-THA-PNA	9th c	Tamil guild inscription; Andaman portage head	the Tamil merchant guild's tank	canon/foundation/FR_mone.md:454,535	yes
+PC-026	Nakhon Si Thammarat (Ligor)	port-city/pilgrimage	8.41	99.97	C-THA-NRT	8th c	Tambralinga; Ligor stone 775; great reliquary stupa	Rinrihe (gulf hall at the Ligor site)	canon/foundation/FR_mone.md:446,537	yes
+PC-027	Satingpra	old moated town	7.47	100.42	C-THA-SKA	6th-13th c	Songkhla lagoon trade town			yes
+PC-028	Songkhla (Hua Khao Daeng)	port town	7.20	100.60	C-THA-SKA	17th c	Singora sultanate fort, destroyed 1680	Songora	canon/tei/TEI_01_Hokutei.md:148,243	yes
+PC-029	Pattani / Yarang	port-city	6.87	101.25	C-THA-PTN	2nd-7th c (Yarang); 15th c (Pattani)	Langkasuka sites; Pattani sultanate			yes
+PC-030	Phuket town (with Thalang)	town/battle site	7.88	98.39	C-THA-PKT	16th c	Tin port; 1785 defence by the Thalang sisters; pin moved to Phuket town 2026-10-15 (Thalang's old walled town is PC-131)	Nukira (modern city)	canon/tei/TEI_01_Hokutei.md:149; TEI_01_Hokutei.md:219	yes
+PC-031	Chiang Mai	capital	18.79	98.99	C-THA-CMI	1296	Mangrai's Lan Na capital	Sankamori	canon/tei/TEI_06_Sokaitei.md:127; foundation/FR_sotowa.md:332	yes
+PC-032	Wiang Kum Kam	old town	18.75	99.00	C-THA-CMI	1280s	Mangrai's first Ping-valley seat, flood-buried			yes
+PC-033	Lamphun (Haripunjaya)	old capital/pilgrimage	18.58	99.01	C-THA-LPN	8th c	Mon Haripunjaya; Camadevi legend	the Ping-valley hall (author-layer)	canon/foundation/FR_sotowa.md:321	yes
+PC-034	Lampang (Khelang Nakhon)	old town	18.29	99.49	C-THA-LPG	8th c	Haripunjaya's sister town; Wat Lampang Luang	Kēranna	LR_vocab_geographic.md:849	yes
+PC-035	Chiang Rai	capital	19.91	99.83	C-THA-CRI	1262	Mangrai's first capital	Sairamori	canon/tei/TEI_06_Sokaitei.md:128	yes
+PC-036	Chiang Saen	old town/river port	20.27	100.09	C-THA-CRI	14th c	Mekong gate of Lan Na			yes
+PC-037	Phayao	old town	19.17	99.90	C-THA-CRI	11th-13th c	Independent principality absorbed by Lan Na			yes
+PC-038	Nan	old town	18.78	100.78	C-THA-NAN	14th c	Nan principality; salt wells of Bo Kluea			yes
+PC-039	Phrae	old town	18.14	100.14	C-THA-PRE	12th c	Yom-valley principality			yes
+PC-040	Phra That Phanom	pilgrimage stupa	16.94	104.72	C-THA-NPM	9th c (trad.)	Most sacred reliquary of the middle Mekong			yes
+PC-041	Hat Yai	rail town	7.01	100.47	C-THA-SKA	1917-24	Junction town grown on the southern railway			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Rule 1-type ruling (railway-era town): ★ exists — the isthmus line's junction (late Kura c.1909), Hona's own railway
+PC-042	Hua Hin	resort/rail town	12.57	99.96	C-THA-PKN	1910s-20s	Royal seaside resort on the southern line			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Rule 1-type ruling (railway-era resort): ★ exists — a fishing village grown into the capital's sea-bathing town after the isthmus line (c.1909–11), Ho
+PC-043	Luang Prabang (Muang Sua / Xieng Dong Xieng Thong)	capital/pilgrimage	19.89	102.14	C-LAO-LPB	8th c / 1353	Lan Xang founding capital; Pha Bang	Ruwamori (founded 1353 by Tasau); Manim hall at the site	canon/tei/TEI_05_Setatei.md:97; foundation/FR_heruna.md:121; foundation/FR_sotowa.md:318	yes
+PC-044	Vientiane (That Luang)	capital/pilgrimage	17.98	102.63	C-LAO-VTE	16th c capital (1560)	Lan Xang capital; sacked by Siam 1827-28	Etowamori	canon/tei/TEI_05_Setatei.md:86	yes
+PC-045	Wat Phou (Phu Kao)	sanctuary/sacred mountain	14.85	105.82	C-LAO-BSC	5th c	Mountain sanctuary of the middle Mekong	Inara on Utimto; ruins = Sahakumori	canon/foundation/FR_sinicdawn.md:766,187; foundation/FR_mone.md:407; tei/TEI_05_Setatei.md:98	yes
+PC-046	Champasak (old town)	old capital	14.89	105.87	C-LAO-BSC	1713	Champasak kingdom seat	Sahakumori (area)	canon/tei/TEI_05_Setatei.md:98	yes
+PC-047	Plain of Jars	megalithic site	19.43	103.15	C-LAO-XKH	c.500 BCE-500 CE	Stone-jar burial field on Tranninh plateau	the middle-Mekona jar-field	canon/foundation/FR_tana.md:201	yes
+PC-048	Muang Khoun (old Xieng Khouang)	old capital	19.31	103.37	C-LAO-XKH	14th c	Phuan principality seat			yes
+PC-049	Khone Falls / Si Phan Don	river barrier	13.95	105.93	C-LAO-BSC	geographic	Mekong navigation break			yes
+PC-050	Sikhottabong (That Sikhottabong)	old town/stupa	17.31	104.82	C-LAO-THK	pre-11th c (trad.)	Middle-Mekong principality site			yes
+PC-051	Phongsaly	upland town	21.68	102.10	C-LAO-PSL	19th c	Northern frontier post; tea	Nanha	canon/tei/TEI_05_Setatei.md:100	yes
+PC-052	Savannakhet	river town	16.55	104.75	C-LAO-SVK	1642 (Ban Thahae)	Mekong crossing; town grew as French post 1890s	Sabanamori	canon/tei/TEI_05_Setatei.md:99	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): river crossing (Ban Thahae, 1642); grew as the Mekona corridor town (Hona's own reason: the crossing to the east coast)
+PC-053	Pakse	river town	15.12	105.80	C-LAO-BSC	1905	French administrative seat at Se Don mouth			no — Rule 1, resolved 2026-10-15 (map 1940): does not occur; the seat is Sahakumori
+PC-054	Thakhek	river town	17.40	104.80	C-LAO-THK	1911	French administrative town			no — Rule 1, resolved 2026-10-15 (map 1940): does not occur; the bridgehead town is Sikhottabong
+PC-055	Angkor (Yasodharapura / Angkor Thom)	capital ruin-field	13.44	103.86	C-KHM-SRP	889	Khmer capital c.890-1431	Kanimei's lake city; 1940 ruins Enuhei Mori	canon/tei/TEI_01_Hokutei.md:145,174; foundation/FR_mone.md:407	yes
+PC-056	Angkor Wat	temple	13.41	103.87	C-KHM-SRP	12th c	Suryavarman II's temple	Tibonoha (galleried monastery-court, ruin name)	canon/foundation/FR_sotowa.md:328,114	yes
+PC-057	Phnom Kulen (Mahendraparvata)	sacred mountain	13.57	104.10	C-KHM-SRP	802	Jayavarman II's consecration			yes
+PC-058	Koh Ker	capital	13.78	104.54	C-KHM-KTM	928	Rival capital 928-944		canon/foundation/FR_sotowa.md:471 (the two-seat quarrel)	yes
+PC-059	Sambor Prei Kuk (Isanapura)	capital	12.87	105.04	C-KHM-KTM	7th c	Chenla capital			yes
+PC-060	Preah Vihear	temple/pass	14.39	104.68	C-KHM-KTM	11th c	Cliff sanctuary on the Dangrek escarpment			yes
+PC-061	Banteay Chhmar	temple	14.07	103.10	C-KHM-BTB	12th c	Jayavarman VII frontier temple			yes
+PC-062	Phnom Penh (Chaktomuk)	capital/confluence	11.56	104.93	C-KHM-PNH	1434	Post-Angkor capital at Quatre-Bras	Sumakori	canon/tei/TEI_01_Hokutei.md:144; foundation/FR_heruna.md:378	yes
+PC-063	Longvek	capital	12.17	104.68	C-KHM-KCH	1528	Capital until Siamese sack 1594			yes
+PC-064	Oudong	capital	11.80	104.75	C-KHM-KDL	1618	Royal capital 1618-1866			yes
+PC-065	Angkor Borei	old town	10.99	104.98	C-KHM-TKO	early CE	Funan-era walled town, canal to Oc Eo			yes
+PC-066	Sambor (Sambhupura)	old town	12.77	105.96	C-KHM-KRT	7th-8th c	Mekong-rapids Chenla seat			yes
+PC-067	Battambang	old town	13.10	103.20	C-KHM-BTB	11th c	Tonle Sap west; Siamese-held 1795-1907	Batara	canon/tei/TEI_01_Hokutei.md:146	yes
+PC-068	Stung Treng	river town	13.53	105.97	C-KHM-STG	pre-1800	Mekong-Sekong confluence trade post; Nokogikai is Kampong Cham (PC-073; TEI_01_Hokutei.md:114)			yes
+PC-069	Kampot / Kep	port/resort	10.61	104.18	C-KHM-KMT	18th c (Kampot); 1908 (Kep resort)	Cambodia's old sea outlet; French seaside resort	Kanbōta	LR_vocab_geographic.md:843	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base (Kampot old port, 18th c); Rule 1: no Kep resort (French 1908)
+PC-070	Bokor	hill station	10.62	104.03	C-KHM-KMT	1921-25	French hill station			no — Rule 1, resolved 2026-10-15 (map 1940): the plateau only; no hill station
+PC-071	Sisophon (Serei Saophoan)	rail junction	13.59	102.97	C-KHM-BTB	—	ancient base (market on the Angkor road); the lake line junction			yes
+PC-072	Kampong Chhnang	river port	12.25	104.67	C-KHM-KCH	—	ancient base (Tonle Sap river; pottery)			yes
+PC-073	Kampong Cham	capital	12.00	105.46	C-KHM-KCM	—	fort (Noko, the old fortified river city); Hiku's seat; the red-soil rubber belt	Nokogikai	TEI_01_Hokutei.md:161	yes
+PC-074	Ta Khmau	market town	11.48	104.95	C-KHM-KDL	—	ancient base (Bassac levee town)			yes
+PC-075	Kompong Som (Sihanoukville slot)	new planned town	10.63	103.51	C-KHM-KMT	—	Hona-founded 1920s–30s, the planned gulf deep-water port (canon planned list); real town founded 1955	Sōrenmori	LR_vocab_geographic.md:742	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PC-076	Kratie	river port	12.49	106.02	C-KHM-KRT	—	ancient base (Mekona rapids landing)			yes
+PC-077	Kampong Speu	market town	11.45	104.52	C-KHM-KSP	—	ancient base (palm-sugar plain)			yes
+PC-078	Kampong Thom	market town	12.71	104.89	C-KHM-KTM	—	ancient base (Stung Sen)			yes
+PC-079	Pursat	market town	12.54	103.92	C-KHM-PST	—	ancient base (Tonle Sap southwest)			yes
+PC-080	Prey Veng	market town	11.48	105.33	C-KHM-PVG	—	ancient base (left-bank floodplain)			yes
+PC-081	Neak Loeung	river port	11.26	105.28	C-KHM-PVG	—	ancient base (Mekona ferry crossing); the train ferry	Neanon	LR_vocab_geographic.md:859	yes
+PC-082	Siem Reap	temple city	13.36	103.86	C-KHM-SRP	—	ancient capital / temple city beside Kanimei's ruins (the living town)	Enuhei Mori	TEI_01_Hokutei.md:174	yes
+PC-083	Svay Rieng	market town	11.09	105.80	C-KHM-SVR	—	ancient base (Parrot's Beak rice)			yes
+PC-084	Takeo	market town	10.99	104.78	C-KHM-TKO	—	ancient base (Bassac floodplain)			yes
+PC-085	Attopeu	market town	14.81	106.83	C-LAO-ATP	—	ancient base (Se Kong gold washing)			yes
+PC-086	Houei Sai	river port	20.27	100.41	C-LAO-HMK	—	ancient base (Mekona crossing to Chiang Khong); Rule 1: no Fort Carnot			yes
+PC-087	Sam Neua	market town	20.42	104.05	C-LAO-HPH	—	ancient base (upland valley)			yes
+PC-088	Sayaboury (Xaignabouli)	market town	19.25	101.71	C-LAO-SAY	—	ancient base (upland valley)			yes
+PC-089	Saravane	market town	15.72	106.42	C-LAO-SRV	—	ancient base (Bolaven edge)			yes
+PC-090	Thalat (Ban Thalat)	dam town	18.52	102.52	C-LAO-VTE	—	grew in Age 9 from a village around the Nam Ngum dam (1936–39)			yes
+PC-091	Ang Thong	mill town	14.59	100.45	C-THA-ATG	—	ancient base (river bank); rayon works in Age 9	Antona	LR_vocab_geographic.md:821	yes
+PC-092	Tha Ruea	market town	14.56	100.72	C-THA-AYA	—	ancient base (Pa Sak landing); the barrage in Age 9			yes
+PC-093	Buri Ram	market town	14.99	103.10	C-THA-BRM	—	ancient base (Mun basin)			yes
+PC-094	Chon Buri	port	13.36	100.98	C-THA-CBI	—	ancient base (gulf fishing and sugar port)			yes
+PC-095	Si Racha	oil town	13.17	100.93	C-THA-CBI	—	ancient base (fishing and timber landing); grew in Age 9 (refinery, power, marine works)	Hiracha	LR_vocab_geographic.md:839	yes
+PC-096	Laem Chabang	port	13.08	100.89	C-THA-CBI	—	grew in Age 9 from a fishing village around the capital's outer deep port (1930–33; 1936–40) — not a planned city (see §5)	Ēchaban	LR_vocab_geographic.md § The firms' seats	yes
+PC-097	Sattahip	naval town	12.66	100.90	C-THA-CBI	—	ancient base (fishing village); grew around Hakorakai (founded ~1902–05)			yes
+PC-098	Chachoengsao	river port	13.69	101.07	C-THA-CCO	—	ancient base (river bank, Bang Pakong)	Chachensau	LR_vocab_geographic.md:831	yes
+PC-099	Bang Pakong	industrial city	13.50	100.99	C-THA-CCO	—	grew in Age 9 (the Plan thermal station, the gulf road bridge)	Bakonmori	LR_vocab_geographic.md:823	yes
+PC-100	Fang	oil town	19.92	99.21	C-THA-CMI	—	ancient base (old walled town); the Fang topping plant (phase 2) — a D15 member town			yes
+PC-101	Chai Nat	river port	15.19	100.13	C-THA-CNT	—	ancient base (head of the delta); the Hakora plain barrage			yes
+PC-102	Bamnet Narong	mill town	15.50	101.68	C-THA-CPM	—	grew in Age 9 (the Khorat soda-ash and chlorine works, 1925–29)			yes
+PC-103	Chaiyaphum	market town	15.81	102.03	C-THA-CPM	—	ancient base (western plateau market)			yes
+PC-104	Chumphon	rail junction	10.49	99.18	C-THA-CPN	—	ancient base: gulf-side crossing town; the portage line's junction 1938–40	Chunhon	LR_vocab_geographic.md:998	yes
+PC-105	Krabi	port	8.06	98.92	C-THA-KBI	—	ancient base: estuary town			yes
+PC-106	Khon Kaen	rail junction	16.43	102.84	C-THA-KKN	—	ancient base (Chi basin); the Etowamori branch junction			yes
+PC-107	Kanchanaburi	industrial city	14.00	99.55	C-THA-KRI	—	fort (the Three Pagodas road fort); grew in Age 9 (smelter, paper, grid node)	Kanchakai	LR_vocab_geographic.md:844	yes
+PC-108	Tha Muang	mill town	13.97	99.64	C-THA-KRI	—	grew in Age 9 (the state propellant works)	Tamūmori	LR_vocab_geographic.md:872	yes
+PC-109	Tha Maka	mill town	13.92	99.77	C-THA-KRI	—	ancient base (river bank); the sugar central	Tōmaka	LR_vocab_geographic.md:875	yes
+PC-110	Thong Pha Phum	dam town	14.74	98.63	C-THA-KRI	—	ancient base (Khwae Noi village on the Three Pagodas road); the Khwae Noi dam 1927–31			yes
+PC-111	(new) the Khwae Yai dam town ★fictional	dam town	14.40	99.12	C-THA-KRI	—	Hona-founded 1921 for the Khwae Yai dam (1921–26); no real town at the gorge			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PC-112	(new) the Song Toh mine town ★fictional	mine town	14.98	98.67	C-THA-KRI	—	Hona-founded 1922 for the Song Toh lead-zinc mine; no real town within ~20 km	Sondōmori	LR_vocab_geographic.md:869	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PC-113	Loei	market town	17.49	101.72	C-THA-LEI	—	ancient base (upland valley)			yes
+PC-114	Mae Moh	mine town	18.29	99.66	C-THA-LPG	—	grew in Age 9 (lignite pits 1921–24, mine-mouth station 1928–31, nitrogen works)	Meimomori	LR_vocab_geographic.md:852	yes
+PC-115	Mae Hong Son	market town	19.30	97.97	C-THA-MHS	—	ancient base (Pai valley)			yes
+PC-116	Maha Sarakham	market town	16.18	103.30	C-THA-MKM	—	ancient base (Chi basin)			yes
+PC-117	Nonthaburi	industrial city	13.86	100.51	C-THA-NBI	—	ancient base (river bank, orchard town); grew in Age 9 (the Plan belt)	Nontabu	LR_vocab_geographic.md:861	yes
+PC-118	Nong Khai	river port	17.88	102.74	C-THA-NKI	—	ancient base (Mekona right bank facing Etowamori)			yes
+PC-119	Sikhio	mill town	14.89	101.72	C-THA-NMA	—	grew in Age 9 (the state HE works, the Lam Takhong dam)	Hikiumori	LR_vocab_geographic.md:838	yes
+PC-120	Pak Thong Chai	mill town	14.72	102.02	C-THA-NMA	—	ancient base (silk village); the filatures	Hakutonsai	LR_vocab_geographic.md:833	yes
+PC-121	Pak Chong	rail junction	14.71	101.42	C-THA-NMA	—	grew in Sataro (the Grand Trunk's scarp-top station) and on the plateau road	Bakuchonmori	LR_vocab_geographic.md:825	yes
+PC-122	Nakhon Phanom	river port	17.41	104.78	C-THA-NPM	—	ancient base (Mekona right bank); the Grand Trunk bridge (1908–14)	Banōmu	LR_vocab_geographic.md:829	yes
+PC-123	Mukdahan	river port	16.54	104.72	C-THA-NPM	—	ancient base (Mekona right bank facing Sabanamori)	Mudahan	LR_vocab_geographic.md:853	yes
+PC-124	Kamphaeng Saen	market town	14.02	99.98	C-THA-NPT	—	grew in Age 9 (the Central Flying School, 1925–27; the Army Flying School from 1935)	Kahēmori	LR_vocab_geographic.md:842	yes
+PC-125	Nakhon Sawan (Pak Nam Pho)	industrial city	15.70	100.14	C-THA-NSN	—	ancient base (the Ping–Nan confluence, river market); grew in Sataro (the Grand Trunk) and Age 9 (the Ping line terminal, pumps, tractors)	Hokumori	TEI_01_Hokutei.md:204	yes
+PC-126	Takhli	market town	15.26	100.35	C-THA-NSN	—	grew in Age 9 (the bomber school)	Takuri	LR_vocab_geographic.md:871	yes
+PC-127	Narathiwat	port	6.43	101.82	C-THA-NWT	—	ancient base: Bang Nara river-mouth town			yes
+PC-128	Nakhon Nayok	market town	14.20	101.21	C-THA-NYK	—	ancient base (delta edge market); air command and filling plant in Age 9	Nakonayo	LR_vocab_geographic.md:858	yes
+PC-129	Phichit	market town	16.44	100.35	C-THA-PCT	—	ancient base (river bank, rice)			yes
+PC-130	Prachuap Khiri Khan	market town	11.81	99.80	C-THA-PKN	—	ancient base: gulf-coast bay town			yes
+PC-131	Thalang (Phuket's old town)	fort town	8.03	98.33	C-THA-PKT	—	ancient base: the island's old walled town			yes
+PC-132	Phatthalung	market town	7.62	100.08	C-THA-PLG	—	ancient base: lake-side town			yes
+PC-133	Phang Nga	market town	8.45	98.53	C-THA-PNA	—	ancient base: tin-valley town			yes
+PC-134	Takua Pa	mine town	8.87	98.35	C-THA-PNA	—	ancient base: the old crossing port's hinterland; dredge field from the 1910s	Takuaha	LR_vocab_geographic.md:1030	yes
+PC-135	Phetchabun	market town	16.42	101.16	C-THA-PNB	—	ancient base (Pa Sak valley)			yes
+PC-136	Don Muang–Bang Khen	industrial city	13.91	100.60	C-THA-PNK	—	grew in Age 9 (the air hub, trucks, airframes)			yes
+PC-137	Bang Na	industrial city	13.67	100.62	C-THA-PNK	—	grew in Age 9 (the car and tyre plants on the gulf road)	Banna	LR_vocab_geographic.md:827	yes
+PC-138	Min Buri	market town	13.81	100.75	C-THA-PNK	—	ancient base (market on the east canal); grew in Sataro			yes
+PC-139	Prachin Buri	market town	14.05	101.37	C-THA-PRI	—	ancient base (river bank, Bang Pakong headwaters)			yes
+PC-140	Kabin Buri	mill town	13.98	101.71	C-THA-PRI	—	ancient base (old frontier town); the state powder works	Kabinbu	LR_vocab_geographic.md:841	yes
+PC-141	Pathum Thani	industrial city	14.02	100.53	C-THA-PTE	—	ancient base (river bank, Mon settlers' town); grew in Age 9	Hatunta	LR_vocab_geographic.md:836	yes
+PC-142	Rangsit	industrial city	13.98	100.62	C-THA-PTE	—	grew in Sataro (the 1890 canal colony, AS-C-011); engines in Age 9	Ranhi	LR_vocab_geographic.md:864	yes
+PC-143	Ratchaburi	river port	13.54	99.82	C-THA-RBR	—	ancient base (river bank, Mae Klong; old western-road town)	Rajabura	LR_vocab_geographic.md:863	yes
+PC-144	Ban Pong	rail junction	13.82	99.88	C-THA-RBR	—	grew in Sataro (the southern line) and Age 9 (the Three Pagodas line junction)			yes
+PC-145	Roi Et	market town	16.05	103.65	C-THA-RET	—	ancient base (Chi basin moated town)			yes
+PC-146	Ranong	port	9.96	98.64	C-THA-RNG	—	grew in Sataro: Hokkien tin town of the 1840s–70s	Ranonmori	LR_vocab_geographic.md:1021	yes
+PC-147	Kra Buri	rail junction	10.40	98.78	C-THA-RNG	—	ancient base: Kra estuary landing; the portage line's Andaman terminus 1938–40	Karabu	LR_vocab_geographic.md:1009	yes
+PC-148	Rayong	port	12.68	101.28	C-THA-RYG	—	ancient base (gulf fishing port)			yes
+PC-149	Ban Chang	industrial city	12.73	101.07	C-THA-RYG	—	grew in Age 9 (Gurong Huna's gulf works and the naval air station at U-Tapao, 1932–40)	Bachamori	LR_vocab_geographic.md:822	yes
+PC-150	Map Ta Phut	port	12.71	101.17	C-THA-RYG	—	ancient base (fishing village); a D10 member town (budget §4), no spine work			yes
+PC-151	Sing Buri	market town	14.89	100.40	C-THA-SBR	—	ancient base (river bank, rice)			yes
+PC-152	Samut Songkhram (Mae Klong)	port	13.41	100.00	C-THA-SKM	—	ancient base (river mouth)			yes
+PC-153	Samut Sakhon (Tha Chin)	port	13.55	100.27	C-THA-SKN	—	ancient base (river mouth, salt and fish port)	Sakōni	LR_vocab_geographic.md:866	yes
+PC-154	Surat Thani (Ban Don)	river port	9.14	99.33	C-THA-SNI	—	ancient base: Tapi river-mouth town (author-layer slot of the gulf crown Hesaho, ATLAS_gazetteer:313)			yes
+PC-155	Sakon Nakhon	market town	17.16	104.15	C-THA-SNK	—	ancient base (Nong Han lake town)			yes
+PC-156	Phra Pradaeng	industrial city	13.66	100.53	C-THA-SPK	—	ancient base (the Mon river fort-town); grew in Age 9 (tube mill, acid, the south Plan station)	Haradeno	LR_vocab_geographic.md:834	yes
+PC-157	Saraburi	industrial city	14.53	100.91	C-THA-SRI	—	ancient base (Pa Sak pass town); the cement and depot belt from c.1913	Sarabō	LR_vocab_geographic.md:868	yes
+PC-158	Kaeng Khoi	mill town	14.59	100.99	C-THA-SRI	—	grew in Sataro (Grand Trunk scarp station) and Age 9 (cement, shell-filling, grid node)	Kekoimori	LR_vocab_geographic.md:845	yes
+PC-159	Na Phra Lan	mill town	14.68	100.88	C-THA-SRI	—	grew in Age 9 (the quarry and cement works)	Nahoramori	LR_vocab_geographic.md:857	yes
+PC-160	Surin	market town	14.88	103.49	C-THA-SRN	—	ancient base (Mun basin, elephant country)			yes
+PC-161	Si Sa Ket	market town	15.12	104.32	C-THA-SSK	—	ancient base (lower Mun)			yes
+PC-162	Satun	port	6.62	100.07	C-THA-STN	—	ancient base: river-mouth town			yes
+PC-163	Tak (Rahaeng)	river port	16.88	99.13	C-THA-TAK	—	fort / river crossing (Ping gorge)			yes
+PC-164	(new) the Ping gorge dam town ★fictional	dam town	17.23	98.98	C-THA-TAK	—	Hona-founded 1926 for the Ping gorge dam (1926–33) and the head of the 220 kV line; no real town in the Yanhee gorge			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PC-165	Thonburi	industrial city	13.72	100.48	C-THA-TBR	—	ancient base (the west-bank fort and customs post); grew in Sataro	Makokai	LR_vocab_geographic.md:851	yes
+PC-166	Trang	market town	7.56	99.61	C-THA-TRG	—	ancient base: river town; rubber country and the Kantang landing			yes
+PC-167	Trat	market town	12.24	102.51	C-THA-TRT	—	ancient base (coast against the Cardamoms)			yes
+PC-168	Ubon Ratchathani	river port	15.24	104.85	C-THA-UBN	—	ancient base (Mun river bank); the east limb's Mun bridge	Uborana	LR_vocab_geographic.md:876	yes
+PC-169	Udon Thani	market town	17.41	102.79	C-THA-UDN	—	grew in Sataro (the plateau garrison town) and Age 9 (the air base)	Udoni	LR_vocab_geographic.md:877	yes
+PC-170	Uttaradit	river port	17.62	100.10	C-THA-UTD	—	ancient base (Nan river landing); the Nan gorge dam and the northern line			yes
+PC-171	Uthai Thani	market town	15.38	100.02	C-THA-UTI	—	ancient base (river bank, Sakae Krang)			yes
+PC-172	Yala	market town	6.54	101.28	C-THA-YLA	—	ancient base: Pattani river town; on the east line			yes
+PE-001	Co Loa	ring-work citadel	21.12	105.87	E-TKN-PYN	3rd c BCE	Spiral-rampart citadel	Togamon? (calibration only)	canon/foundation/FR_tana.md:217,554	yes
+PE-002	Dong Son	type site	19.80	105.80	E-ANM-THA	c.500 BCE	Bronze-drum culture type site			yes
+PE-003	Luy Lau	walled river-port	21.04	106.05	E-TKN-BNH	2nd c BCE	Old delta-head capital; early Buddhist centre	Hurika (slot)	canon/foundation/FR_mone.md:537; foundation/FR_sinicdawn.md:1007,1300	yes
+PE-004	Thang Long (Hanoi)	capital	21.03	105.84	E-TKN-HAN	1010 (Dai La 9th c)	Vietnamese capital 1010-1802	Hurika (Long Bien slot); modern Hanomori	canon/foundation/FR_mone.md:537; tei/TEI_09_Hohatei.md:134	yes
+PE-005	Hoa Lu	capital	20.29	105.91	E-TKN-NBH	968	Dinh-Early Le karst capital		canon/foundation/FR_sotowa.md:471 (Genamta slot, seat unnamed)	yes
+PE-006	Bach Dang river	battle site	20.90	106.78	E-TKN-QYN	938; 981; 1288	Staked-river victories	Uhobo Mira	canon/foundation/FR_sotowa.md:351,199	yes
+PE-007	Van Kiep	command base	21.08	106.35	E-TKN-HDU	13th c	Tran Hung Dao's headquarters			yes
+PE-008	Van Don	port	21.07	107.42	E-TKN-QYN	1149	Royal trading port in Ha Long bay		canon/foundation/FR_sotowa.md:471	yes
+PE-009	Pho Hien	river port	20.65	106.06	E-TKN-HYN	16th-17th c	Foreign trading quarter below the capital			yes
+PE-010	Chi Lang pass	pass/battle site	21.58	106.55	E-TKN-LSN	981; 1427	Ming relief army ambushed 1427	Hamuri (northern pass)	canon/foundation/FR_heruna.md:15,15	yes
+PE-011	Zhennan / Nam Quan gate (Dong Dang)	border pass	21.97	106.72	E-TKN-LSN	ancient	Main land gate to Guangxi			yes
+PE-012	Cao Bang	fortress town	22.67	106.26	E-TKN-CBG	1592-1677	Mac refuge capital	Kobamori	canon/tei/TEI_09_Hohatei.md:136	yes
+PE-013	Lao Cai	river port/border	22.49	103.97	E-TKN-LCI	pre-1800	Red River gate to Yunnan	Nasakai	canon/tei/TEI_09_Hohatei.md:137	yes
+PE-014	Hung temples (Nghia Linh hill)	pilgrimage	21.37	105.32	E-TKN-PTO	legendary	Hung kings' cult hill		canon/foundation/FR_tana.md:221 (Hung list shape only)	yes
+PE-015	Son Tay citadel	citadel	21.14	105.50	E-TKN-STY	1822	Laterite citadel			yes
+PE-016	Muong Thanh (Dien Bien)	upland basin fort	21.39	103.02	E-TKN-LCU	18th c	Hoang Cong Chat's upland base			yes
+PE-017	Haiphong	port	20.86	106.68	E-TKN-HPG	1874 (port)	French-developed port	Haihonmori	canon/tei/TEI_09_Hohatei.md:135	yes — ruling resolved 2026-10-15: never a French port (Rule 1); Hona's port at the Cấm mouth from 1874 (Hokubi Giko and the crown customs), the Hill Railway's railhead from 1886, a ~7.5 m channel re-dredged yearly (ASSETS AS-E-002)
+PE-018	Hon Gai	coal town	20.95	107.08	E-TKN-QYN	1888	Anthracite mining town	Hongaimori	LR_vocab_geographic.md:964	yes — ruling resolved 2026-10-15: not a French mining town (Rule 1); the town of the Hoha coast coalfield and its coal ports, Tuhe Machu's under crown charter from 1881 (ASSETS AS-E-003, AS-E-018)
+PE-019	Sa Pa	hill station	22.34	103.84	E-TKN-LCI	1910s	French hill station			no — ruling resolved 2026-10-15: the French hill station does not occur (Rule 1); upland villages of the hill peoples only; no Hona town is registered here
+PE-020	Tam Dao	hill station	21.46	105.64	E-TKN-VYN	1904	French hill station			no — ruling resolved 2026-10-15: the French hill station (1904) does not occur (Rule 1); a forested ridge above the Hoha delta; no Hona town is registered here
+PE-021	Tay Do (Ho citadel)	citadel	20.08	105.60	E-ANM-THA	1397	Ho Quy Ly's stone citadel	Tondu	canon/foundation/FR_heruna.md:285,393	yes
+PE-022	Jiuzhen plain (Thanh Hoa)	plain/second centre	19.80	105.78	E-ANM-THA	1st c BCE	Southern-plain base of the north	Kirina (the southern-plain House)	canon/foundation/FR_sinicdawn.md:382,1009	yes
+PE-023	Lam Kinh (Lam Son)	base/royal tombs	19.95	105.42	E-ANM-THA	15th c	Le Loi's rising base and dynastic shrine			yes
+PE-024	Dong Hoi walls / Gianh river	defensive line	17.47	106.62	E-ANM-QBH	1630s	Trinh-Nguyen frontier 1627-1672	the 16th-c north-south split (template)	canon/foundation/FR_premodern.md:536	yes
+PE-025	Hoanh Son pass (Deo Ngang)	pass	17.95	106.48	E-ANM-HTH	ancient	Old north-south frontier spur			yes
+PE-026	Phu Xuan (Hue)	capital	16.47	107.58	E-ANM-TTH	1687	Nguyen lords' seat; imperial capital 1802	Huemori	canon/tei/TEI_10_Sokunatei.md:118	yes
+PE-027	Hai Van pass	pass	16.20	108.13	E-ANM-TTH	ancient	Spur dividing Hue from Quang Nam			yes
+PE-028	Tra Kieu (Simhapura)	capital	15.82	108.23	E-ANM-QNM	4th c	Early Cham capital			yes
+PE-029	My Son	sanctuary	15.76	108.12	E-ANM-QNM	4th c	Cham dynastic sanctuary			yes
+PE-030	Dong Duong (Indrapura)	capital/monastery	15.72	108.26	E-ANM-QNM	875	Cham Buddhist capital	Bukotu seat shift c.875 (template)	canon/foundation/FR_mone.md:528	yes
+PE-031	Hoi An (Faifo)	port	15.88	108.33	E-ANM-QNM	16th c	International port of the Nguyen south			yes
+PE-032	Da Nang (Tourane) bay	harbour	16.07	108.22	E-ANM-TRN	pre-1800	Bay used by 18th-c ships; French landing 1858	Tananomori	canon/tei/TEI_10_Sokunatei.md:119	yes
+PE-033	Vijaya (Cha Ban)	capital	13.89	109.11	E-ANM-BDH	c.1000	Cham capital to 1471	Bukotu's seat (1471 template)	canon/foundation/FR_heruna.md:230	yes
+PE-034	Tay Son (Kien My)	rebel base	13.95	108.90	E-ANM-BDH	1771	Tay Son brothers' rising			yes
+PE-035	Thi Nai / Quy Nhon	port/battle site	13.78	109.22	E-ANM-BDH	pre-1800	Cham port; Tay Son-Nguyen sea battles 1801	Kuinon	LR_vocab_geographic.md:971	yes
+PE-036	Po Nagar (Nha Trang)	shrine/port	12.27	109.20	E-ANM-KHH	8th c	Goddess shrine; raided by Java 774	the Nakora shrine-town	canon/foundation/FR_mone.md:420,537	yes
+PE-037	Cam Ranh bay	anchorage	11.95	109.18	E-ANM-KHH	geographic	Deepest natural anchorage of the coast	Kamurankai	LR_vocab_geographic.md:968	yes
+PE-038	Panduranga (Phan Rang, Po Klong Garai)	capital/temple	11.60	108.94	E-ANM-NTN	8th c	Last Cham principality to 1832			yes
+PE-039	Dalat	hill station	11.94	108.44	E-ANM-LBN	1893/1912	French hill station			no — ruling resolved 2026-10-15: the French hill station does not occur (Rule 1); upland villages of the Langbiang plateau; no Hona town is registered here
+PE-040	Ban Me Thuot	upland post	12.67	108.04	E-ANM-DLC	1904	French administrative post in Rhade country			no — ruling resolved 2026-10-15: the French post (1904) does not occur (Rule 1); Rhade country; no Hona town is registered here
+PE-041	Kon Tum mission	mission town	14.35	108.00	E-ANM-KTM	1851	Catholic mission among Bahnar			no — ruling resolved 2026-10-15: the mission town grew under French rule, which does not occur (Rule 1); Bahnar country; no Hona town is registered here
+PE-042	Oc Eo	port site	10.25	105.15	E-COC-LXN	1st-7th c	Great delta emporium, Roman coins	Sokai's harbour	canon/foundation/FR_sinicdawn.md:834	yes
+PE-043	Ba The mountain	sanctuary hill	10.27	105.13	E-COC-LXN	early CE	Hill behind Oc Eo			yes
+PE-044	Prey Nokor / Gia Dinh (Saigon)	port/citadel	10.78	106.70	E-COC-SGC	17th c; 1698	Khmer port settled by Vietnamese; Gia Dinh 1698	Saigamori	canon/tei/TEI_10_Sokunatei.md:117	yes
+PE-045	Cholon	merchant town	10.75	106.65	E-COC-SGC	1778	Chinese merchant town after Tay Son sack of Bien Hoa	Teigon	LR_vocab_geographic.md:981	yes
+PE-046	Bien Hoa (Tran Bien)	citadel/port	10.95	106.82	E-COC-BHA	1698	Early Chinese-Vietnamese settlement	Benhakai	LR_vocab_geographic.md:952	yes
+PE-047	My Tho	river port	10.36	106.36	E-COC-MTO	1679	Ming refugee settlement; Rach Gam-Xoai Mut 1785	Mitomori	canon/tei/TEI_10_Sokunatei.md:107	yes
+PE-048	Rach Gam-Xoai Mut	battle site	10.33	106.20	E-COC-MTO	1785	Tay Son defeat of the Siamese fleet			yes
+PE-049	Ha Tien	port	10.38	104.49	E-COC-HTN	1708	Mac Cuu's port principality	Hachen	LR_vocab_geographic.md:962	yes
+PE-050	Chau Doc (Sam mountain)	frontier town/pilgrimage	10.68	105.08	E-COC-CDC	18th c	Frontier post; Ba Chua Xu shrine			yes
+PE-051	Can Tho	river town	10.03	105.78	E-COC-CTO	1739	Hau-branch town	Kontomori	canon/tei/TEI_10_Sokunatei.md:120	yes
+PE-052	Soc Trang (Srok Kleang)	old town	9.60	105.97	E-COC-STG	pre-1800	Khmer Krom centre	Sokutomori	canon/tei/TEI_10_Sokunatei.md:123	yes
+PE-053	Vung Tau (Cap Saint-Jacques)	cape/anchorage	10.35	107.08	E-COC-CSJ	pre-1800	Cape at Saigon approaches	Natumori	canon/tei/TEI_10_Sokunatei.md:122	yes
+PE-054	Con Son (Poulo Condore)	island anchorage	8.68	106.61	E-COC-PCD	1702	EIC fort 1702-05; Nguyen Anh refuge			yes
+PE-055	Panyu / Guangzhou	capital/port	23.13	113.26	E-GDG-GZF	214 BCE	Nanyue capital; China's southern sea-door	Kowamori	canon/tei/TEI_08_Rinantei.md:128; timeline/TIMELINE_ripples.md:129	yes
+PE-056	Foshan	craft town	23.02	113.11	E-GDG-GZF	7th c	Ironworking and ceramics town	Hosan	canon/tei/TEI_08_Rinantei.md:129	yes
+PE-057	Humen (Bocca Tigris)	forts	22.82	113.67	E-GDG-GZF	17th c	Pearl River mouth forts			yes
+PE-058	Zhaoqing (Duanzhou)	prefectural city	23.05	112.47	E-GDG-ZQF	2nd c BCE	West River gate; Ricci's mission 1583	Jauchin	LR_vocab_geographic.md:908	yes
+PE-059	Meiling pass (Dayu road)	mountain pass	25.27	114.30	E-GDG-NXZ	716	Main road Guangdong-Jiangxi			yes
+PE-060	Chaozhou	prefectural city	23.66	116.62	E-GDG-CZF	4th c	Teochew capital	Chauso	LR_vocab_geographic.md:886	yes
+PE-061	Shantou	port	23.36	116.68	E-GDG-CZF	18th c (village); 1860 treaty port	Teochew port	Santomori	canon/tei/TEI_08_Rinantei.md:130	yes
+PE-062	Hepu	Han outport	21.66	109.20	E-GDG-LIF	111 BCE	Han maritime outport; pearls		canon/timeline/TIMELINE_ripples.md:129	yes
+PE-063	Xuwen	Han outport	20.33	110.17	E-GDG-LZF	111 BCE	Han crossing to Hainan	Suwena	LR_vocab_geographic.md:979	yes
+PE-064	Zhanjiang (Chikan/Xiashan)	harbour	21.20	110.40	E-GDG-GZW	pre-1800 villages; 1898 Fort-Bayard	Deep-water bay; French lease	Samomori	canon/tei/TEI_08_Rinantei.md:131	yes — ruling resolved 2026-10-15: the French lease (1898) and Fort-Bayard do not occur (Rule 1); the bay is Hona's from 1877 with Guangdong — Samomori, the state works and the deep port (ASSETS AS-E-014, AS-E-019)
+PE-065	Lingqu canal (Xing'an)	canal	25.61	110.67	E-GXI-GLF	214 BCE	Qin canal linking Xiang and Li		canon/timeline/TIMELINE_ripples.md:80	yes
+PE-066	Guilin	prefectural city	25.27	110.29	E-GXI-GLF	111 BCE	Shi'an county; Guangxi capital	Keirino	canon/tei/TEI_08_Rinantei.md:134	yes
+PE-067	Wuzhou (Cangwu)	river city	23.48	111.28	E-GXI-WZF	2nd c BCE	Cangwu, Shi Xie's home commandery	Wuso	canon/tei/TEI_08_Rinantei.md:133; foundation/FR_sinicdawn.md:384	yes
+PE-068	Nanning (Yongzhou)	prefectural city	22.82	108.32	E-GXI-NNF	4th c	Tang Yongzhou, Lingnan West seat 862	Nanmori	canon/tei/TEI_08_Rinantei.md:132; timeline/TIMELINE_ripples.md:251	yes
+PE-069	Kunlun pass	pass/battle site	23.12	108.55	E-GXI-NNF	1053	Di Qing's victory over Nong Zhigao			yes
+PE-070	Liuzhou	prefectural city	24.33	109.41	E-GXI-LZF	111 BCE	Liu river city	Riusumori	canon/tei/TEI_08_Rinantei.md:135	yes
+PE-071	Jintian (Thistle Mountain)	rebel base	23.43	110.07	E-GXI-XZF	1851	Taiping rising (post-1800, kept as a load-bearing site)			yes
+PE-072	Qiongzhou / Haikou	prefectural city/port	20.04	110.32	E-HAI-QZF	111 BCE (Zhuya)	Hainan's chief port and seat	Hainakomori	canon/tei/TEI_09_Hohatei.md:138	yes
+PE-073	Sanya (Yazhou's harbour)	prefectural town/port	18.25	109.51	E-HAI-YZZ	7th c	Sanya harbour; the old Yazhou exile town (7th c.) is PE-172 (pin moved 2026-10-15)	Sasamori (Sanya)	canon/tei/TEI_09_Hohatei.md:139	yes
+PE-074	Macau	port	22.19	113.54	E-FOR-MAC	1557	Portuguese trading post		canon/atlas/ATLAS_structure.md:219	ruling: Portuguese-founded 1557; foreign through main era
+PE-075	Victoria (Hong Kong)	port	22.28	114.16	E-FOR-HKG	1841	British colony		canon/atlas/ATLAS_structure.md:219	ruling: British-founded 1841; foreign through main era
+PE-076	(no real counterpart) a market town of the Ninh Bình plain	market town	20.25	105.97	E-TKN-NBH	—	In-world site: on the Hokubi side of the cousin line; the clean houses' column gathered here; the market-morning raid by nine Saigi bombers (Dec 1933, ~260 dead, most of them townspeople); [name note: new coining 2026-10-10 (Claude under author delegation; alts Unetibe · Hubibe)]	Muirati	tei/TEI_09_Hohatei.md; military/MIL_air.md §4; events/EV_empty_seat.md; language/LR_vocab_geographic.md	yes (in-world site only)
+PE-077	Phan Thiết	port	10.93	108.10	E-ANM-BTN	—	old fish-sauce port	Hantiē	LR_vocab_geographic.md § The firms' seats	yes
+PE-078	Hà Tĩnh	mine town	18.34	105.91	E-ANM-HTH	—	old provincial town; the Enōda field			yes
+PE-079	Kỳ Anh	port	18.07	106.30	E-ANM-HTH	—	rural district town; the Vũng Áng ore quay and Tumuhahe's Plan steelworks (1937-40)	Kianmori	LR_vocab_geographic.md:970	yes
+PE-080	Vinh (with Bến Thủy)	rail junction	18.67	105.68	E-ANM-NGA	—	old citadel town (1804) and river port; the east limb junction	Binkai	LR_vocab_geographic.md:953	yes
+PE-081	(no real town) the Da Nhim plant town	dam town	11.76	108.72	E-ANM-NTN	—	Hona-founded 1927 at the foot of the Đa Nhim fall (the plateau towns of real history do not exist - Rule 1)			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PE-082	Tuy Hòa	market town	13.09	109.30	E-ANM-PYN	—	old market town on the Đà Rằng			yes
+PE-083	Quảng Ngãi	market town	15.12	108.80	E-ANM-QNG	—	old provincial town			yes
+PE-084	(no real town) the Dung Quất port town	new planned town	15.40	108.79	E-ANM-QNG	—	Hona-founded 1938 with the Plan's second central-coast deep port (HALF in 1941)	Dukuamori	LR_vocab_geographic.md:958	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PE-085	Quảng Trị	fort town	16.75	107.19	E-ANM-QTI	—	citadel town (1809)			yes
+PE-086	Thanh Hóa	market town	19.81	105.78	E-ANM-THA	—	ancient second centre (the Jiuzhen plain); citadel town			yes
+PE-087	Bạc Liêu	market town	9.29	105.72	E-COC-BLU	—	old market and salt town			yes
+PE-088	Bà Rịa	market town	10.50	107.17	E-COC-BRA	—	old market town			yes
+PE-089	Bến Tre	market town	10.24	106.38	E-COC-BTE	—	old market town			yes
+PE-090	Hiệp Hòa	mill town	10.93	106.33	E-COC-CLN	—	Vàm Cỏ village; sugar central	Ēhoa	LR_vocab_geographic.md:985	yes
+PE-091	Gò Công	market town	10.36	106.67	E-COC-GCG	—	old market town			yes
+PE-092	Gia Định	market town	10.80	106.68	E-COC-GDH	—	the old citadel town (Bình Thạnh)			yes
+PE-093	Thủ Đức	industrial city	10.85	106.76	E-COC-GDH	—	market village across the river; stations and works (Plan)			yes
+PE-094	Nhà Bè	oil town	10.69	106.74	E-COC-GDH	—	river-fork village below the city; refinery and tinplate	Nēbe	LR_vocab_geographic.md:976	yes
+PE-095	Long Xuyên	river port	10.38	105.44	E-COC-LXN	—	river town of the Hậu			yes
+PE-096	Rạch Giá	port	10.01	105.08	E-COC-RGA	—	old gulf port			yes
+PE-097	Sa Đéc	river port	10.29	105.76	E-COC-SDC	—	old river market			yes
+PE-098	Tân An	market town	10.54	106.41	E-COC-TAN	—	old market town on the Vàm Cỏ			yes
+PE-099	Thủ Dầu Một	mill town	10.98	106.65	E-COC-TDM	—	old river market; rubber-goods town			yes
+PE-100	Tây Ninh	market town	11.31	106.10	E-COC-TNH	—	old frontier town below Bà Đen			yes
+PE-101	Trà Vinh	market town	9.93	106.34	E-COC-TVH	—	old Khmer town			yes
+PE-102	Vĩnh Long	river port	10.25	105.97	E-COC-VLG	—	old citadel town on the Cổ Chiên			yes
+PE-103	Chixi	small town	21.93	112.67	E-GDG-CXT	—	sub-prefecture seat (GRID coordinates)			yes
+PE-104	Jieyang	market town	23.55	116.37	E-GDG-CZF	—	old county town			yes
+PE-105	Chaoyang (Mianyang)	market town	23.26	116.60	E-GDG-CZF	—	old county town			yes
+PE-106	Fogang	small town	23.87	113.53	E-GDG-FGT	—	sub-prefecture seat			yes
+PE-107	Huangpu (Whampoa) reach	port	23.10	113.44	E-GDG-GZF	—	river port of the old Canton trade; docks bought out 1878 (AS-E-009)			yes
+PE-108	Shunde (Daliang, with Rongqi)	mill town	22.84	113.25	E-GDG-GZF	—	old silk-county town; steam filatures 1874 (AS-E-008); grew in Sataro	Sondo	LR_vocab_geographic.md:929	yes
+PE-109	Nansha (Huangge)	industrial city	22.74	113.55	E-GDG-GZF	—	river-mouth villages; grew in Age 9 around Madasa's Delta Works (1902-08)	Nansamori	LR_vocab_geographic.md:917	yes
+PE-110	Shiqiao (Panyu)	market town	22.94	113.36	E-GDG-GZF	—	old county town (Panyu seat from 1933 real); dormitory and market town of the metro			yes
+PE-111	Dongguan (Guancheng)	market town	23.02	113.75	E-GDG-GZF	—	ancient county town on the East River delta	Tonkuan	LR_vocab_geographic.md:934	yes
+PE-112	Shilong	industrial city	23.11	113.85	E-GDG-GZF	—	East River market town and rail crossing; grew in Sataro	Hironmori	LR_vocab_geographic.md:900	yes
+PE-113	Conghua	market town	23.55	113.58	E-GDG-GZF	—	old county town in the hills N of the delta			yes
+PE-114	Qingyuan	river port	23.70	113.03	E-GDG-GZF	—	old county town at the Bei River gorge mouth	Chiyun	LR_vocab_geographic.md:888	yes
+PE-115	Jiangmen	industrial city	22.58	113.08	E-GDG-GZF	—	old West River market port (Xinhui); grew in Sataro	Konmumori	LR_vocab_geographic.md:911	yes
+PE-116	Jiujiang (Nanhai)	mill town	22.83	113.03	E-GDG-GZF	—	old silk and fish-pond market town	Gaugon	LR_vocab_geographic.md:895	yes
+PE-117	Xiqiao	mill town	22.93	112.97	E-GDG-GZF	—	temple-hill market town (Xiqiao shan) and silk town	Saikiu	LR_vocab_geographic.md:925	yes
+PE-118	Sanshui (Xinan)	river port	23.17	112.89	E-GDG-GZF	—	old town at the West-North river confluence	Sansoi	LR_vocab_geographic.md:928	yes
+PE-119	Taishan (Taicheng)	market town	22.25	112.79	E-GDG-GZF	—	old county town; the emigrant county			yes
+PE-120	Shiqi (Zhongshan)	market town	22.52	113.38	E-GDG-GZF	—	old county town (Xiangshan)			yes
+PE-121	Doumen	small town	22.21	113.30	E-GDG-GZF	—	market village at the West River's main mouth			yes
+PE-122	(no real town) the Mirs Bay yard town	naval town	22.58	114.27	E-GDG-GZF	—	Hona-founded 1922 for Madasa's Capital-Ship Yard and the outer port (fishing villages only in real history)			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PE-123	Gaozhou	market town	21.92	110.85	E-GDG-GZH	—	ancient prefectural town (Maoming county seat in 1940)			yes
+PE-124	Huazhou	market town	21.66	110.63	E-GDG-GZH	—	old department town	Wachu	LR_vocab_geographic.md:936	yes
+PE-125	Shuidong	port	21.50	111.02	E-GDG-GZH	—	fishing harbour (Dianbai)	Suidon	LR_vocab_geographic.md:931	yes
+PE-126	Lianjiang	market town	21.61	110.28	E-GDG-GZH	—	old county town (Shicheng)			yes
+PE-127	(no real town) the Maoming shale-retort town	oil town	21.66	110.92	E-GDG-GZH	—	Hona-founded 1938 for the shale retorts (the real city was founded 1959 for the same shale)	Maumimori	LR_vocab_geographic.md:914	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PE-128	Huizhou	market town	23.11	114.42	E-GDG-HZF	—	ancient prefectural city on the East River	Huisomori	LR_vocab_geographic.md:905	yes
+PE-129	Heyuan	dam town	23.74	114.70	E-GDG-HZF	—	old county town; the Xinfeng dam town from 1926			yes
+PE-130	Longchuan (Laolong)	dam town	24.10	115.26	E-GDG-HZF	—	old East River county town			yes
+PE-131	Aotou	oil town	22.71	114.53	E-GDG-HZF	—	fishing town on Daya Bay; refinery and oil port from 1931			yes
+PE-132	Shanwei	port	22.78	115.37	E-GDG-HZF	—	old fishing and salt port (Haifeng)	Sanomei	LR_vocab_geographic.md:927	yes
+PE-133	Meixian (Jiaying)	mine town	24.29	116.12	E-GDG-JYZ	—	old Hakka prefectural town; collieries from 1920	Moichu	LR_vocab_geographic.md:916	yes
+PE-134	Yunfu	mine town	22.93	112.04	E-GDG-LDZ	—	old county town (Dong'an); pyrite mines grew it in Age 9	Yunhu	LR_vocab_geographic.md:943	yes
+PE-135	Luoding	market town	22.77	111.57	E-GDG-LDZ	—	old department town			yes
+PE-136	Beihai	port	21.48	109.10	E-GDG-LIF	—	fishing port; grew in Sataro as the Gulf coast's port	Hakoimori	LR_vocab_geographic.md:898	yes
+PE-137	Lianshan	small town	24.57	112.09	E-GDG-LST	—	Yao-hill sub-prefecture seat			yes
+PE-138	Leizhou (Haikang)	market town	20.91	110.09	E-GDG-LZF	—	ancient prefectural town of the Leizhou peninsula	Ruichau	LR_vocab_geographic.md:922	yes
+PE-139	Lianzhou (Lian zhou)	market town	24.78	112.38	E-GDG-LZZ	—	old department town			yes
+PE-140	Shixing	mine town	24.95	114.07	E-GDG-NXZ	—	old county town; tungsten veins from 1915	Chihin	LR_vocab_geographic.md:887	yes
+PE-141	Nanxiong	market town	25.12	114.31	E-GDG-NXZ	—	old town below the Meiling pass road			yes
+PE-142	Qinzhou	port	21.95	108.62	E-GDG-QZZ	—	old department town on the Gulf			yes
+PE-143	Shaoguan (Qujiang)	rail junction	24.81	113.60	E-GDG-SZF	—	ancient prefectural city at the Bei River fork	Hiukanmori	LR_vocab_geographic.md:901	yes
+PE-144	Lechang	mine town	25.13	113.35	E-GDG-SZF	—	old county town; coking pits from 1905	Rechan	LR_vocab_geographic.md:920	yes
+PE-145	Renhua	mine town	25.09	113.75	E-GDG-SZF	—	old county town; Fankou ores	Rēnua	LR_vocab_geographic.md:923	yes
+PE-146	Yingde	mill town	24.18	113.40	E-GDG-SZF	—	old county town on the Bei River; cement	Yindaku	LR_vocab_geographic.md:940	yes
+PE-147	Zhapo	port	21.58	111.82	E-GDG-ZQF	—	fishing harbour on Hailing island	Chaho	LR_vocab_geographic.md:885	yes
+PE-148	Yangjiang	market town	21.86	111.96	E-GDG-ZQF	—	old county town			yes
+PE-149	Baise	river port	23.90	106.62	E-GXI-BST	—	old river-head mart on the You river			yes
+PE-150	Jingxi (Guishun)	small town	23.13	106.42	E-GXI-GSZ	—	department seat			yes
+PE-151	Laibin	rail junction	23.75	109.22	E-GXI-LZF	—	old county town on the Hongshui	Raibin	LR_vocab_geographic.md:919	yes
+PE-152	Heshan (Guangxi)	mine town	23.80	108.88	E-GXI-LZF	—	coal-pit settlement from 1906	Hesanumori	LR_vocab_geographic.md:899	yes
+PE-153	Longzhou	fort town	22.34	106.85	E-GXI-LZT	—	old frontier town on the Hoha border			yes
+PE-154	Xijin	dam town	22.98	108.83	E-GXI-NNF	—	Yu river village; the low-head dam (1925-30)			yes
+PE-155	Pingle	market town	24.63	110.64	E-GXI-PLF	—	old prefectural town			yes
+PE-156	Yantan	dam town	24.04	107.51	E-GXI-QYF	—	Hongshui hamlet; dam town 1931-34			yes
+PE-157	Yizhou (Qingyuan fu)	market town	24.49	108.64	E-GXI-QYF	—	old prefectural town			yes
+PE-158	Lingyun (Sicheng)	small town	24.35	106.56	E-GXI-SCF	—	prefectural seat			yes
+PE-159	Wuming	market town	23.16	108.27	E-GXI-SEF	—	old Si'en fu seat			yes
+PE-160	Dahua	dam town	23.74	107.99	E-GXI-SEF	—	Hongshui gorge hamlet; dam town 1930-34			yes
+PE-161	Shangsi	small town	22.15	107.98	E-GXI-SST	—	sub-prefecture seat			yes
+PE-162	Daxin	mine town	22.83	107.20	E-GXI-TPF	—	old chieftaincy seat (Xialei/Yangli); manganese from 1926	Dahinu	LR_vocab_geographic.md:890	yes
+PE-163	Chongzuo (Taiping)	market town	22.38	107.36	E-GXI-TPF	—	old prefectural town			yes
+PE-164	Guiping (Xunzhou)	river port	23.39	110.08	E-GXI-XZF	—	old prefectural town on the Xun	Guihin	LR_vocab_geographic.md:897	yes
+PE-165	Yulin	market town	22.63	110.15	E-GXI-YLZ	—	old department town			yes
+PE-166	Debao (Zhen'an)	small town	23.32	106.62	E-GXI-ZAF	—	prefectural seat			yes
+PE-167	Jiaji (Qionghai)	market town	19.25	110.47	E-HAI-QZF	—	old market town			yes
+PE-168	Wenchang	market town	19.62	110.75	E-HAI-QZF	—	old county town			yes
+PE-169	Nada (Danzhou)	market town	19.52	109.58	E-HAI-QZF	—	old department town			yes
+PE-170	Basuo	port	19.10	108.65	E-HAI-YZZ	—	fishing village; the ore port from 1922	Basomori	LR_vocab_geographic.md:951	yes
+PE-171	Shilu	mine town	19.25	109.05	E-HAI-YZZ	—	hill village; the iron mine from 1919	Iruda	LR_vocab_geographic.md:966	yes
+PE-172	Yacheng (Yazhou)	small town	18.35	109.17	E-HAI-YZZ	—	the old department seat of Yazhou (the unit's principal town)			yes
+PE-173	Bắc Giang	industrial city	21.27	106.19	E-TKN-BGG	—	old market town; nitrogen works (Plan)	Bajanu	LR_vocab_geographic.md:950	yes
+PE-174	Bắc Kạn	small town	22.15	105.83	E-TKN-BKN	—	upland market town			yes
+PE-175	Gia Lâm	industrial city	21.05	105.88	E-TKN-BNH	—	east-bank villages; rail shops after the 1902 bridge (AS-E-010)			yes
+PE-176	Bắc Ninh	market town	21.19	106.06	E-TKN-BNH	—	old provincial citadel town			yes
+PE-177	Hòa Bình	dam town	20.81	105.34	E-TKN-HBH	—	Mường lords' seat on the Đà; the Black River dam town (1926-31)			yes
+PE-178	Hà Đông	market town	20.97	105.78	E-TKN-HDG	—	old silk-weaving town			yes
+PE-179	Mạo Khê	mine town	21.06	106.60	E-TKN-HDU	—	the coalfield's western pit village	Mauhemori	LR_vocab_geographic.md:972	yes
+PE-180	Hải Dương	market town	20.94	106.33	E-TKN-HDU	—	old provincial citadel town			yes
+PE-181	Hà Giang	fort town	22.82	104.98	E-TKN-HGG	—	frontier post on the Lô			yes
+PE-182	Móng Cái	fort town	21.53	107.97	E-TKN-HNH	—	border market town on the Ka Long			yes
+PE-183	Phủ Lý	market town	20.54	105.91	E-TKN-HNM	—	old prefecture town on the Đáy			yes
+PE-184	(no real town) the Hoha Tanno works town	industrial city	20.90	106.74	E-TKN-HPG	—	Hona-founded 1886-91 as the company town of the Hoha coast iron and steel works (AS-E-004)			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+PE-185	Kiến An	market town	20.81	106.63	E-TKN-KAN	—	old market town behind Haiphong			yes
+PE-186	Lai Châu	small town	22.07	103.16	E-TKN-LCU	—	Tai lords' town on the Đà			yes
+PE-187	Lạng Sơn	fort town	21.85	106.76	E-TKN-LSN	—	ancient frontier citadel below the Chi Lăng pass	Ransonkai	LR_vocab_geographic.md:978	yes
+PE-188	Nam Định	mill town	20.43	106.17	E-TKN-NDH	—	old citadel and market town of the lower delta; mills grew it in Sataro	Nadeni	LR_vocab_geographic.md:975	yes
+PE-189	Việt Trì	industrial city	21.31	105.42	E-TKN-PTO	—	confluence village of the Hoha, Lô and Đà; grew in Age 9 (smelter, chemicals)	Bechinmori	LR_vocab_geographic.md § The firms' seats	yes
+PE-190	Phú Thọ	market town	21.40	105.23	E-TKN-PTO	—	old upriver market town			yes
+PE-191	Đông Anh	industrial city	21.13	105.85	E-TKN-PYN	—	villages by the Co Loa ring-works; aero-engines (Plan)			yes
+PE-192	Phúc Yên	market town	21.24	105.70	E-TKN-PYN	—	old market town			yes
+PE-193	Cẩm Phả	mine town	21.02	107.30	E-TKN-QYN	—	coal-pit settlement from 1881 under the same charter	Kanhamori	LR_vocab_geographic.md:969	yes
+PE-194	Mông Dương	mine town	21.07	107.33	E-TKN-QYN	—	pit village grown with the coal railway	Mōdua	LR_vocab_geographic.md:974	yes
+PE-195	Uông Bí	mine town	21.03	106.77	E-TKN-QYN	—	pit and power town below Vàng Danh	Onbimori	LR_vocab_geographic.md:977	yes
+PE-196	Quảng Yên	fort town	20.94	106.81	E-TKN-QYN	—	old river-mouth fort town above the Bạch Đằng stakes			yes
+PE-197	Sơn La	small town	21.33	103.91	E-TKN-SLA	—	Tai muang town			yes
+PE-198	Thái Bình	market town	20.45	106.34	E-TKN-TBH	—	old market town of the coastal rice plain			yes
+PE-199	Thái Nguyên	industrial city	21.59	105.85	E-TKN-TNN	—	old upland citadel town; the 1891 ore and the powder works	Tenuen	LR_vocab_geographic.md:982	yes
+PE-200	Tuyên Quang	market town	21.82	105.21	E-TKN-TQG	—	old citadel town on the Lô			yes
+PE-201	Nà Hang	dam town	22.35	105.39	E-TKN-TQG	—	Tày valley village; the Gâm dam town			yes
+PE-202	Vĩnh Yên	market town	21.31	105.60	E-TKN-VYN	—	old market town			yes
+PE-203	Yên Bái	industrial city	21.72	104.90	E-TKN-YBI	—	Hoha river town; ferro works and the Thác Bà dam			yes
+PE-204	Pratas Island (Dongsha)	reef and island	20.70	116.73	E-GDG-HZF	—	atoll with one island, ~310 km SE of Hong Kong; English name from the Portuguese Ilhas das Pratas	Mihu Kunai — the reef with the Hona light on the Hong Kong–Tungning lane	EV_road_to_saukai.md:715; LR_vocab_geographic.md:915	yes
+M-P-001	Bujang Valley (Sungai Batu)	entrepot/archaeological site	5.65	100.42	M-MYS-KDH	c. 1st-5th c. CE	Oldest dated peninsular port-smelting complex; Buddhagupta stone	Senugai (the Bay House; site per author-layer)	foundation/FR_sinicdawn.md:1107; foundation/FR_mone.md:446	yes
+M-P-002	Kedah coast (Kalah slot)	port	6.10	100.29	M-MYS-KDH	Kataha/Kalah, 7th-10th c.	China-run terminus after 879; Chola raid 1025 on Kadaram	Kerimre (Kalah slot; exact site inferred)	language/LR_vocab_geographic.md:1427; foundation/FR_mone.md:535	yes
+M-P-003	Kuala Selinsing (Pulau Kelumpang)	port/archaeological site	4.83	100.62	M-MYS-PRK	c. 2nd-10th c.	Early Perak estuary bead-and-tin port	(a tin-river branch House [lost])	foundation/FR_sinicdawn.md:1069	yes
+M-P-004	Kuala Kangsar	royal town	4.77	100.94	M-MYS-PRK	18th c.	Perak sultanate seat on Perak river			yes
+M-P-005	Taiping (Larut)	mining town	4.85	100.74	M-MYS-PRK	1840s	Larut tin field; Larut wars 1861-74	Rāru	LR_vocab_geographic.md:1025	yes (tin-driven; Malay-Chinese founding)
+M-P-006	Ipoh	mining town	4.60	101.08	M-MYS-PRK	1880s	Kinta valley tin capital	Eusamori (proposed)	tei/TEI_12_Maratei.md:208	yes (tin-driven)
+M-P-007	Kuala Lumpur	mining town	3.15	101.70	M-MYS-SEL	1857	Founded by Chinese tin miners at Klang-Gombak confluence	Sorimori (proposed, parking-grade)	tei/TEI_12_Maratei.md:219	yes (tin-driven, not European-founded)
+M-P-008	Sri Menanti	royal town	2.70	102.03	M-MYS-NSN	1773	Seat of Minangkabau-derived Negeri Sembilan rulers			yes
+M-P-009	Malacca (Melaka)	port/capital	2.19	102.25	M-MYS-MLK	c. 1400	Strait entrepot sultanate; fell 1511	Mikowamori (the city; a Hona name from its founding); Eunara (the c.1400 strait crown)	tei/TEI_12_Maratei.md:184; foundation/FR_heruna.md:123,215	yes
+M-P-010	Pekan	royal town	3.49	103.39	M-MYS-PHG	15th c.	Pahang royal seat at river mouth	(Pahang crown = Hahan's root, embassies 449-466)	foundation/FR_sinicdawn.md:1078; tei/TEI_12_Maratei.md:160	yes
+M-P-011	Johor Lama	capital/fort	1.58	104.00	M-MYS-JHR	c. 1540	Johor sultanate seat after Malacca's fall; sacked 1587	(Johor = Goho, region-level)	tei/TEI_12_Maratei.md:172; TEI_12_Maratei.md:178	yes
+M-P-012	Johor Bahru	town	1.46	103.76	M-MYS-JHR	1855	Temenggong's new capital opposite Singapore	Goho	tei/TEI_12_Maratei.md:173	yes (Malay-founded; canon makes it seat from ~1700)
+M-P-013	Temasek (Fort Canning hill)	port/royal hill	1.29	103.85	M-MYS-SGP	c. 1300	14th-c. strait port-kingdom on Singapore island	Sinka Kunai (the island; Sinkamori from 1907)		yes
+M-P-014	Singapore (colonial town)	colonial port	1.29	103.85	M-MYS-SGP	1819	Raffles' British free port	Sinkamori (canon founds it 1907)	tei/TEI_12_Maratei.md:151; TEI_12_Maratei.md:154	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Hona-founded 1907 (canon: the planned deep-water city over Goho's old yards); Rule 1: the 1819 British founding does not occur
+M-P-015	George Town (Penang)	colonial port	5.41	100.33	M-MYS-PNG	1786	Francis Light's British settlement	Hinamori (old name Pinang)	tei/TEI_12_Maratei.md:196; TEI_12_Maratei.md:202	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base: pre-Cleansing port (canon); Rule 1: the 1786 British founding does not occur
+M-P-016	Kuala Berang (Terengganu Inscription)	inscription site	5.07	103.03	M-MYS-TRG	1303	Earliest Jawi Malay inscription; Islamic law stone			yes
+M-P-017	Kota Bharu / Kelantan delta	royal town	6.13	102.24	M-MYS-KTN	1844 (delta polities older)	Kelantan seat; one candidate site of Chitu	Tūkadu? (Chitu slot; siting contested Kelantan vs Songkhla)	foundation/FR_sinicdawn.md:1075,424	yes
+M-P-018	Cameron Highlands	hill station	4.47	101.38	M-MYS-PHG	1930s	British hill station and tea	Bētamori	LR_vocab_geographic.md:997	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Rule 1: the colonial hill station (1930s) does not exist → Hona-founded 1930: the works town of the Cameron tunnel scheme (M32)
+M-P-019	Palembang (Bukit Seguntang)	capital/port	-2.99	104.73	M-IDN-PLB	682 (Kedukan Bukit)	Srivijaya seat; 1407 Chen Zuyi episode	Hēmba (Sumora's seat)	language/LR_vocab_geographic.md:666; foundation/FR_mone.md:462	yes
+M-P-020	Muara Jambi	temple complex	-1.48	103.67	M-IDN-JMB	7th-13th c.	Malayu/Jambi monastic city; later strait seat	Naukinra (the river seat; siting via author-layer Jambi/Malayu)	language/LR_vocab_geographic.md:1417; foundation/FR_sotowa.md:95	yes
+M-P-021	Kota Kapur (Bangka)	inscription site	-2.18	105.82	M-IDN-BNK-BKA	686	Srivijaya oath-stone against Java	(one of Sumora's oath-stones)	foundation/FR_mone.md:464	yes
+M-P-022	Samudera Pasai (Geudong)	port/capital	5.17	97.20	M-IDN-ACH	c. 1267	First Sumatran sultanate; Malik al-Saleh	(the converted harbour crown; queen Rūhi)	foundation/FR_heruna.md:338; FR_heruna.md:438	yes
+M-P-023	Banda Aceh (Kutaraja)	capital/port	5.55	95.32	M-IDN-ACH	c. 1496	Aceh sultanate seat	Eke	language/LR_vocab_geographic.md:669	yes
+M-P-024	Barus (Fansur)	port	2.01	98.40	M-IDN-TPN	by 9th c.	Camphor and benzoin port			yes
+M-P-025	Lake Toba (Samosir)	sacred lake/upland	2.60	98.83	M-IDN-TPN	Batak tradition	Batak homeland; never Islamized	(Hataka-Hona country)	tei/TEI_13_Marakatei.md:177	yes
+M-P-026	Padang Lawas (Biaro Bahal)	temple complex	1.39	99.80	M-IDN-TPN	11th-14th c.	Vajrayana brick temples			yes
+M-P-027	Kota Cina (Medan)	port/archaeological site	3.75	98.70	M-IDN-OKS	12th-14th c.	Chinese-trade emporium on Deli coast			yes
+M-P-028	Medan	plantation town	3.59	98.67	M-IDN-OKS	1860s growth	Deli tobacco planters' capital	Medamori	language/LR_vocab_geographic.md:667	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): grew in Sataro on the Hona-licensed tobacco leases (1863–80; Meke Rake) — the native driver canon needed (Rule-1 note on M-P-028 resolved by TEI_13:21
+M-P-029	Pagaruyung	royal seat	-0.47	100.62	M-IDN-WKS	14th c. (Adityawarman)	Minangkabau royal seat	(Minaka country)	tei/TEI_13_Marakatei.md:178	yes
+M-P-030	Muara Takus	stupa complex	0.34	100.64	M-IDN-WKS	11th-12th c.	Buddhist stupa compound on Kampar river			yes
+M-P-031	Padang	port	-0.95	100.35	M-IDN-WKS	16th c. (VOC post 1660s)	West-coast port	Hadamori	language/LR_vocab_geographic.md:668	yes (port pre-dates VOC)
+M-P-032	Bukittinggi (Fort de Kock)	colonial fort town	-0.31	100.37	M-IDN-WKS	1825	Dutch Padri-war fort			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): the Agam market town (Rule-1: the colonial Fort de Kock does not occur)
+M-P-033	Siak Sri Indrapura	royal town	0.80	102.05	M-IDN-OKS	1723	Siak sultanate seat			yes
+M-P-034	Bintan (Tanjung Pinang)	port/royal seat	0.92	104.45	M-IDN-RIO-TPI	12th c. (Bintan); 1720s Riau	Riau-Johor entrepot; Penyengat court			yes
+M-P-035	Bengkulu (Bencoolen)	port	-3.80	102.27	M-IDN-BKL	pepper port by 17th c.	Pepper port; British Fort Marlborough 1714			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): pepper port by the 17th c. (Rule-1: the British fort does not occur)
+M-P-036	Jambi	port/royal town	-1.60	103.61	M-IDN-JMB	7th c. (Malayu embassies 644)	Malayu; Jambi pepper sultanate	Naukinra? (the 644 embassy crown)	foundation/FR_sinicdawn.md:1126	yes
+M-P-037	Sabang (Weh island)	island fortress-port / coaling station	5.89	95.32	M-IDN-ACH	1880s	Deep natural harbour on Weh island at the strait's northern gate (real: Dutch coaling station 1881, free port 1896 — neither occurs)	Nehokai (the port; on Neho Kunai) — Age 9 coining, pending	tei/TEI_13_Marakatei.md; ASSETS_master.tsv AS-I-014	yes — ruling resolved 2026-10-05: Kamora's seat after 1886 and Kamora's own coaling station from the 1880s, never a foreign one
+M-P-038	Tugu inscription site	inscription site	-6.13	106.92	M-IDN-BTV	5th c.	Tarumanagara canal inscription	(the canal House; canal-builder Dūhekenuba)	foundation/FR_sinicdawn.md:1121	yes
+M-P-039	Sunda Kelapa / Jayakarta	port	-6.12	106.81	M-IDN-BTV	12th c.	Sunda kingdom's port; Demak-Banten capture 1527	Gakamori	language/LR_vocab_geographic.md:660	yes
+M-P-040	Batavia (VOC castle)	colonial city	-6.13	106.81	M-IDN-BTV	1619	VOC Asian headquarters	(Gakamori)	language/LR_vocab_geographic.md:660	ruling: VOC Batavia banned by name (CLAUDE.md Rule 1)
+M-P-041	Banten Lama	capital/port	-6.03	106.15	M-IDN-BTM	1527	Banten pepper sultanate			yes
+M-P-042	Pakuan Pajajaran (Bogor)	capital	-6.60	106.80	M-IDN-BUI	c. 1030 / 1482	Sunda kingdom capital (Batutulis stone)	Bogoro	LR_vocab_geographic.md:1050	yes
+M-P-043	Buitenzorg palace and garden	colonial residence	-6.60	106.80	M-IDN-BUI	1745	Governor-general's residence; botanic garden 1817			ruling: colonial residence
+M-P-044	Bandung	regency town	-6.91	107.61	M-IDN-PRI	1810 (regency seat moved)	Priangan highland capital	Bandumori	language/LR_vocab_geographic.md:664	yes (regency seat; 1810 move was a Daendels order)
+M-P-045	Cirebon (Kasepuhan)	port/royal seat	-6.73	108.57	M-IDN-CRB	15th c.	Cirebon sultanate; Sunan Gunung Jati	Chēbo	LR_vocab_geographic.md:1062	yes
+M-P-046	Dieng plateau temples	temple complex	-7.21	109.91	M-IDN-BMS	7th-8th c.	Oldest standing Javanese temples			yes
+M-P-047	Borobudur	dome-stupa monument	-7.61	110.20	M-IDN-KDU	c. 800	Sailendra stupa over relief galleries	Odōba	language/LR_vocab_geographic.md:1425; tei/TEI_13_Marakatei.md:126	yes
+M-P-048	Candi Sewu	temple complex	-7.74	110.49	M-IDN-KLT	782	Great Buddhist temple-compound	Intāneri	language/LR_vocab_geographic.md:1423	yes
+M-P-049	Prambanan (Loro Jonggrang)	temple complex	-7.75	110.49	M-IDN-KLT	856	Shaiva temple of Mataram			ruling: canon builds no Shaiva temple-mountain (TEI_13:125)
+M-P-050	Kediri (Daha)	capital	-7.82	112.01	M-IDN-KDR	1045-1222	Kediri kingdom seat	(one of Java's two halls after Kemamita)	foundation/FR_sotowa.md:395	yes
+M-P-051	Singhasari	capital	-7.89	112.66	M-IDN-MLG	1222	Ken Arok's crown; Kertanagara	(Renha's and Sunsomeromra's crown)	foundation/FR_sotowa.md:395; FR_sotowa.md:404; FR_sotowa.md:405	yes
+M-P-052	Trowulan	capital	-7.56	112.38	M-IDN-SBY	c. 1293	Majapahit capital	Retiga (the forest crown; seat unnamed)	language/LR_vocab_geographic.md:748; foundation/FR_heruna.md:466	yes
+M-P-053	Tuban	port	-6.90	112.06	M-IDN-BJN	11th c.	Majapahit port; 1293 Yuan landing	Tubana	LR_vocab_geographic.md:1147	yes
+M-P-054	Gresik	port	-7.16	112.65	M-IDN-SBY	14th c.	Early Islamic port; Malik Ibrahim tomb 1419	Gēse	LR_vocab_geographic.md:1068	yes
+M-P-055	Surabaya (Ujung Galuh)	port	-7.25	112.75	M-IDN-SBY	1275	Brantas-mouth port	Soraba	language/LR_vocab_geographic.md:661	yes
+M-P-056	Demak	capital	-6.89	110.64	M-IDN-SMG	c. 1475	First Javanese sultanate; Great Mosque			yes
+M-P-057	Jepara	port	-6.59	110.67	M-IDN-JPR	16th c.	Ratu Kalinyamat's port; fleets to Malacca			yes
+M-P-058	Semarang (Simongan)	port	-6.97	110.42	M-IDN-SMG	15th c.	North-coast port; Zheng He shrine	Semara	language/LR_vocab_geographic.md:665	yes
+M-P-059	Kotagede	capital	-7.83	110.40	M-IDN-DJK	c. 1580s	First Mataram sultanate seat			yes
+M-P-060	Kartasura	capital	-7.55	110.74	M-IDN-SKT	1680	Mataram seat 1680-1745			yes
+M-P-061	Yogyakarta (Kraton)	capital	-7.81	110.36	M-IDN-DJK	1755	Sultanate after Giyanti partition	Ogara	language/LR_vocab_geographic.md:662	yes
+M-P-062	Surakarta (Kraton)	capital	-7.57	110.83	M-IDN-SKT	1745	Susuhunan's court	Soraka	language/LR_vocab_geographic.md:663	yes
+M-P-063	Blambangan (Banyuwangi)	capital	-8.22	114.37	M-IDN-BSK	16th c.	Last Hindu kingdom of Java (to 1768)			yes
+M-P-064	Gelgel	capital	-8.56	115.41	M-IDN-BLL-ZBL	14th c.	Bali royal seat 14th-17th c.	(on Bara)	language/LR_vocab_geographic.md:670	yes
+M-P-065	Besakih	temple complex	-8.37	115.45	M-IDN-BLL-ZBL	by 14th c.	Bali's mother temple on Agung	(on Bara)	language/LR_vocab_geographic.md:670	yes
+M-P-066	Bima	port/royal town	-8.46	118.73	M-IDN-TMR-SBW	14th c. (sultanate 1620)	Bima sultanate; horse and rice port			yes
+M-P-067	Tambora	volcano	-8.25	118.00	M-IDN-TMR-SBW	1815 eruption	Largest recorded eruption; ended Tambora polity			yes
+M-P-068	Larantuka	mission port	-8.34	122.98	M-IDN-TMR-FLR	16th c.	Topass and Portuguese Dominican centre			ruling: Portuguese mission town; canon allows only a thin mission splinter
+M-P-069	Kupang	port	-10.17	123.60	M-IDN-TMR-TMR	by 16th c. (VOC 1653)	Sandalwood port; VOC Fort Concordia	Kuhanu	LR_vocab_geographic.md:1101	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): port by the 16th c. (Rule-1: the VOC fort of 1653 does not occur)
+M-P-070	Lifau (Oecusse)	colonial seat	-9.20	124.28	M-TLS	1702	First Portuguese Timor capital	(Timora splinter)	tei/TEI_13_Marakatei.md:136	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): thin mission splinter (canon)
+M-P-071	Dili	colonial port	-8.56	125.57	M-TLS	1769	Portuguese Timor capital	Diri	language/LR_vocab_geographic.md:671	ruling: colonial-founded 1769; canon keeps Diri as mission-coast anchor
+M-P-072	Muara Kaman (Kutai yupa)	inscription site	-0.27	116.73	M-IDN-ZOB-SMD	c. 400	Mulavarman yupa posts; oldest Indonesian inscriptions	Mamtu (the feast-post river House)	foundation/FR_sinicdawn.md:1126,1152	yes
+M-P-073	Banjarmasin (Kuin)	capital/port	-3.32	114.59	M-IDN-ZOB-BJM	1526	Banjar sultanate; pepper	Banjeru	LR_vocab_geographic.md:1044	yes
+M-P-074	Amuntai (Candi Agung)	capital	-2.42	115.25	M-IDN-ZOB-HSG	14th c.	Negara Dipa, Hindu precursor of Banjar			yes
+M-P-075	Kota Batu (Brunei)	capital	4.88	114.96	M-BRN	14th-15th c.	Old Brunei seat; king died at Nanjing 1408	Huma (Brunei, region)	language/LR_vocab_geographic.md:686; foundation/FR_heruna.md:439	yes
+M-P-076	Santubong	port/archaeological site	1.72	110.33	M-SWK-1	10th-13th c.	Iron-smelting Chinese-trade port			yes
+M-P-077	Niah Caves	cave site	3.81	113.78	M-SWK-4	prehistoric	Oldest human remains in island SE Asia			yes
+M-P-078	Kuching	town	1.55	110.34	M-SWK-1	1830s (Brooke 1841)	Brooke Raj capital			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Malay river town (Rule-1: the Brooke Raj does not occur); Santubong M-P-076 at the river mouth
+M-P-079	Sambas	royal town	1.36	109.30	M-IDN-WBO-SKW	1675	Sambas sultanate; later gold kongsis			yes
+M-P-080	Sukadana	port	-1.25	109.96	M-IDN-WBO-KTP	15th c.	Tanjungpura seat; diamond trade			yes
+M-P-081	Pontianak	royal town	-0.03	109.33	M-IDN-WBO-PNK	1771	Founded by Syarif Abdurrahman (Arab-Malay)	Onata	language/LR_vocab_geographic.md:687	yes (not European-founded)
+M-P-082	Balikpapan	oil town	-1.27	116.83	M-IDN-ZOB-SMD	1897	Royal Dutch oil town	Haraka (Tei capital)	language/LR_vocab_geographic.md:684	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): oil town grown from c.1900 on Maruna's licensees (the old commercial refinery) — the native oil developer the PLACES ruling asked for (TEI_14 Age 9); 
+M-P-083	Tarakan	oil town	3.30	117.63	M-IDN-ZOB-BLB	1906	Oil island	Tarana	language/LR_vocab_geographic.md:685	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): oil island town of the 1900s (Hona licensees; Rule-1 note resolved as for Haraka)
+M-P-084	Miri	oil town	4.39	113.99	M-SWK-4	1910	Shell's first Sarawak well	Miriha	LR_vocab_geographic.md:1113	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): oil town of the 1910s (Hona licensees; Rule-1 note resolved as for Haraka); Lutong refinery inside
+M-P-085	Labuan (Victoria)	colonial port	5.28	115.24	M-MYS-LBN	1846	British coaling colony			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Huma's coal-and-coaling island (Rule-1: the British 1846 cession and Victoria town do not occur)
+M-P-086	Sandakan (Elopura)	colonial port	5.84	118.12	M-NBO-SD	1879	Chartered-company capital			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Sulu-crown timber and bird's-nest port (Rule-1: Elopura 1879 does not occur)
+M-P-087	Jesselton	colonial port	5.98	116.07	M-NBO-WC	1899	Railway port and later capital	Giroha	language/LR_vocab_geographic.md:708	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Saha-corner port beneath Girosa Ronai; Rule-1: the 1899 chartered-company town does not occur — Hona's reason: the Saha line's sea terminus
+M-P-088	Mount Kinabalu	sacred mountain	6.07	116.56	M-NBO-WC	Kadazan-Dusun tradition	Highest peak of the archipelago; spirit mountain	Girosa Ronai	language/LR_vocab_geographic.md:315	yes
+M-P-089	Somba Opu (Gowa)	capital/fort	-5.19	119.40	M-IDN-CEL	16th c.	Gowa-Tallo sultanate city; fell 1669	Makasa (Makassar, region)	language/LR_vocab_geographic.md:688	yes
+M-P-090	Watampone	royal town	-4.54	120.33	M-IDN-CEL	15th c.	Bone, leading Bugis kingdom	(Sogi people)	language/LR_vocab_geographic.md:688	yes
+M-P-091	Manado	port	1.49	124.84	M-IDN-MND-MND	16th c. (VOC fort 1658)	Minahasa port	Manada	language/LR_vocab_geographic.md:689	yes
+M-P-092	Ternate	capital	0.79	127.38	M-IDN-MOL-TRN	13th c.	Clove sultanate; Portuguese fort 1522	(one of Remba's clove crowns)	foundation/FR_heruna.md:439; FR_heruna.md:338	yes
+M-P-093	Banda Neira	port	-4.52	129.90	M-IDN-MOL-AMB	attested 14th c.	Sole nutmeg-mace source; 1621 VOC conquest	Bandamori	language/LR_vocab_geographic.md:690	yes
+M-P-094	Ambon	port	-3.70	128.18	M-IDN-MOL-AMB	15th c. (fort 1576)	Clove port; later VOC hub	Embuna	language/LR_vocab_geographic.md:691	yes
+M-P-095	Butuan (balangay site)	port/archaeological site	8.95	125.54	M-PHL-AGN	989/1001 embassies to Song	Earliest Philippine polity in Chinese record	(the southern-isles crown on Mindanao)	foundation/FR_sotowa.md:395	yes
+M-P-096	Jolo	capital/port	6.05	121.00	M-PHL-SLU	c. 1405 (sultanate c. 1450)	Sulu sultanate seat	Horo Mori	language/LR_vocab_geographic.md:371	yes
+M-P-097	Cotabato (Maguindanao seat)	capital	7.22	124.25	M-PHL-COT	c. 1515	Maguindanao sultanate	Kotahara Mori	language/LR_vocab_geographic.md:706	yes
+M-P-098	Lake Lanao (Marawi/Dansalan)	lake country	8.00	124.29	M-PHL-LAN	16th c.	Maranao sultanates confederation	Manara Mori; Ranao	language/LR_vocab_geographic.md:707,720	yes
+M-P-099	Mount Apo	sacred mountain	6.99	125.27	M-PHL-DAV	indigenous tradition	Highest Philippine peak	Eto Ronai	language/LR_vocab_geographic.md:318	yes
+M-P-100	Davao	town	7.07	125.61	M-PHL-DAV	1848	Spanish settlement on Davao gulf	Dahamori	language/LR_vocab_geographic.md:704	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Davao-gulf settlement (Rule-1: the 1848 Spanish founding barred) grown after the 1910s resettlement into the boomtown; ~15–20k Japanese licensees
+M-P-101	Zamboanga (Fort Pilar)	fort town	6.90	122.08	M-PHL-ZAM	1635	Spanish fort against Moro raids	Samamori	language/LR_vocab_geographic.md:705	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base (Samboangan, a Sama port; Rule-1: the Spanish Fort Pilar of 1635 does not occur)
+M-P-102	Mactan	island/battle site	10.31	124.00	M-PHL-CEB	1521	Lapulapu kills Magellan			yes (event needs ruling)
+M-P-103	Cebu (Sugbu)	port/capital	10.29	123.90	M-PHL-CEB	by 15th c. (Spanish 1565)	Rajahnate of Cebu; first Spanish city	Sebana Mori	language/LR_vocab_geographic.md:392	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base — the Rajahnate of Sugbu (15th c.); Spanish from c.1700 (canon), not 1565; Sarona's second city
+M-P-104	Tondo	capital/port	14.62	120.97	M-PHL-MNL	900 (Laguna Copperplate)	Pre-Hispanic trading polity			yes
+M-P-105	Maynila / Intramuros	capital	14.59	120.97	M-PHL-MNL	by 1500 (Intramuros 1571)	Rajahnate of Maynila; Spanish walled city	Mikanamori	language/LR_vocab_geographic.md:390	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base — the river-mouth polity of Maynila (by 1500); Spanish walls c.1700+ (canon); breached 1890 and repaired as the Mika seat
+M-P-106	Lumban (Laguna Copperplate find)	inscription site	14.30	121.46	M-PHL-LAG	900	Oldest Philippine written document			yes
+M-P-107	Vigan	town	17.57	120.39	M-PHL-ILS	1572	Spanish Ilocos capital			yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): ancient base — the Bigan river-mouth trading post (pre-Spanish Chinese trade); the Spanish Ilocos capital only from c.1700
+M-P-108	Banaue rice terraces	terraced landscape	16.92	121.06	M-PHL-MTP	pre-colonial (date debated)	Ifugao terraces	(in Korana Ronai)	language/LR_vocab_geographic.md:406	yes
+M-P-109	Baguio	hill station	16.41	120.60	M-PHL-MTP	1900s	US summer capital	Bagumori	language/LR_vocab_geographic.md:395	yes — resolved 2026-10-15 (map 1940; towns_1940.tsv): Rule-1 note: the US hill station (1900s) never happens; Hona's reason — the Bagura Giko upland seat at the Korana meeting-ground (canon), grown in Age
+M-P-110	Mayon volcano	volcano	13.26	123.69	M-PHL-ALB	eruptions recorded 1616+	Perfect-cone volcano over Bicol	Magona Tunai	language/LR_vocab_geographic.md:409	yes
+M-P-111	Tabon Caves	cave site	9.27	117.97	M-PHL-PLW	prehistoric	Early human remains; Manunggul jar	(on Tarawa)	language/LR_vocab_geographic.md:716	yes
+M-P-112	Anping (Fort Zeelandia), Tainan	fort/port	23.00	120.16	M-TWN-TNN	1624	VOC fort; Koxinga's seat from 1661	Tainan; Anping Fort	tei/TEI_11_Tungning.md:129,162	yes (Koxinga seat); ruling: VOC founding
+M-P-113	Keelung (San Salvador)	fort/port	25.15	121.77	M-TWN-TPE	1626	Spanish fort; northern harbour	Keelung	tei/TEI_11_Tungning.md:165	yes (port); ruling: Spanish fort
+M-P-114	Anuradhapura	capital/pilgrimage	8.35	80.39	M-LKA-NC	4th c. BCE	First Sinhalese capital; Bodhi tree; [name note: Hona exonym only — the member kingdom keeps its cities' own names, 2026-10-05]	Enurada Mori	language/LR_vocab_geographic.md:649	yes
+M-P-115	Sigiriya	rock fortress	7.96	80.76	M-LKA-CP	5th c.	Kassapa's rock palace			yes
+M-P-116	Polonnaruwa	capital	7.94	81.00	M-LKA-NC	11th c.	Medieval capital; Parakramabahu I; [name note: Hona exonym only — the member kingdom keeps its cities' own names, 2026-10-05]	Ēawa	language/LR_vocab_geographic.md:650	yes
+M-P-117	Kandy (Temple of the Tooth)	capital/pilgrimage	7.29	80.64	M-LKA-CP	15th c. (capital 1592)	Last Sinhalese kingdom; Tooth relic; [name note: Hona exonym only — the member kingdom keeps its cities' own names, 2026-10-05]	Kanho	language/LR_vocab_geographic.md:647	yes
+M-P-118	Kotte	capital	6.89	79.92	M-LKA-WP	1412	Kotte kingdom seat			yes
+M-P-119	Colombo	port	6.93	79.85	M-LKA-WP	8th c. Arab port (Kolamba)	Spice port; Portuguese fort 1517; [name note: Hona exonym only — the member kingdom keeps its cities' own names, 2026-10-05]	Koromori	language/LR_vocab_geographic.md:645	yes
+M-P-120	Galle	port	6.03	80.22	M-LKA-SP	pre-Portuguese port	Southern harbour; Portuguese-Dutch fort; [name note: Hona exonym only — the member kingdom keeps its cities' own names, 2026-10-05]	Sohana	language/LR_vocab_geographic.md:648	yes
+M-P-121	Trincomalee (Koneswaram)	port/temple	8.58	81.24	M-LKA-EP	ancient	Deep natural harbour; Shaiva shrine; [name note: Hona exonym; the Imperial Navy's leased Tarikomori Station from 1917 — the city keeps its own name, 2026-10-05]	Tarikomori	language/LR_vocab_geographic.md:646	yes
+M-P-122	Jaffna (Nallur)	capital	9.66	80.03	M-LKA-NP	13th c.	Jaffna Tamil kingdom seat; [name note: Hona exonym only — the member kingdom keeps its cities' own names, 2026-10-05]	Eirana	language/LR_vocab_geographic.md:651	yes
+M-P-123	Mantai (Mannar)	port/archaeological site	8.97	79.92	M-LKA-NP	by 3rd c. BCE	Ancient entrepot on the Palk Strait			yes
+M-P-124	Adam's Peak (Sri Pada)	pilgrimage mountain	6.81	80.50	M-LKA-SB	ancient	Footprint pilgrimage of four faiths			yes
+M-P-125	Ratnapura	gem town	6.68	80.40	M-LKA-SB	ancient gem-field	Gem gravel mining centre	Ratona Mira (region)	language/LR_vocab_geographic.md:652	yes
+M-P-126	Nuwara Eliya	hill station	6.97	80.78	M-LKA-CP	1846	British hill station			ruling: colonial hill station (Britain holds Lanka 1830s-1917 in canon; may survive)
+M-P-127	Merak	port	-5.93	106.00	M-IDN-BTM	old anchorage	Java side of the Sunda Strait crossing; the strait towns destroyed by the Krakatoa wave, 1883	Meraku	FR_sataro.md; ASSETS_master.tsv AS-I-007	yes
+M-P-128	Panjang (Telukbetung)	port	-5.47	105.32	M-IDN-LMP	old	Sumatra side of the Sunda Strait; Telukbetung destroyed by the Krakatoa wave, 1883	Hanjan	FR_sataro.md; ASSETS_master.tsv AS-I-008	yes
+M-P-129	Sawahlunto (Ombilin)	mining town	-0.68	100.78	M-IDN-WKS	coal found 1868	Ombilin coalfield; convict miners; rack railway to Padang	Sawarunto	FR_sataro.md; ASSETS_master.tsv AS-I-010	yes
+M-P-130	Krakatau (Krakatoa)	volcano	-6.10	105.42	M-IDN-LMP	—	Eruption of 27 Aug 1883; its tsunami destroyed the Sunda Strait towns		FR_sataro.md; ASSETS_master.tsv AS-I-007	yes
+M-P-131	Tanjung Priok	port	-6.10	106.88	M-IDN-BTV	1877–83	Batavia's deep-water harbour	Maugamori	LR_vocab_geographic.md:740; ASSETS_master.tsv AS-I-001	yes
+M-P-132	Belawan	port	3.78	98.68	M-IDN-OKS	1890s	Medan's deep-water port; tobacco, later rubber	Mihekamori	LR_vocab_geographic.md:741; ASSETS_master.tsv AS-I-002	yes
+M-P-133	Weh island (Pulau Weh)	island	5.85	95.30	M-IDN-ACH	—	Volcanic island ~20 km off Sumatra's northern tip at the Malacca strait's mouth	Neho Kunai — Age 9 coining, pending	tei/TEI_13_Marakatei.md	yes — Kamora's island crown, kept in 1886 when it gave Eke's land away
+M-P-134	(no real counterpart) a monastery in Singapore's old town	monastery	1.29	103.84	M-MYS-SGP	—	In-world site: Minara's lay register (Apr 1926); first-hour sanctuary on the night of the tally (15 Oct 1934); the keepers' gate (1 Dec 1934)	Ōmana — Age 9 coining, pending	tei/TEI_12_Maratei.md	yes (in-world site only)
+M-P-135	(no real counterpart) the brokers' coffee-house by the exchange, Raffles Place slot	café	1.28	103.85	M-MYS-SGP	—	In-world site: the café of 11 Oct 1934 and the kitchen fire of 15 Oct 1934 (Lloyd's coffee-house tradition); [name note: a root word used as a business name; not a coining]	Sēso	tei/TEI_12_Maratei.md	yes (in-world site only)
+M-P-136	Sembawang (HM Naval Base Singapore)	naval base	1.46	103.82	M-MYS-SGP	1923–38 (British)	Britain's Singapore naval base, built 1923–38 — does not occur	the Strait Station (English in lore)	tei/TEI_12_Maratei.md; ASSETS_master.tsv AS-P-011	ruling resolved 2026-10-05: the Admiralty's leased naval district on Sinka Kunai's north shore from 1907 (Hona's, never British)
+M-P-137	Malabon (Tambobong)	river town	14.66	120.96	M-PHL-RIZ	1599 (Tambobong, a visita of Tondo)	River town on the Tullahan north of Manila; La Princesa tobacco works (1851) and the Malabon Sugar Company (1878)	Dogumori	TEI_15_Sarona.md:133; INDUSTRY_combines.md:180	yes — ruling resolved 2026-10-15: Dogumori, the Minokawa dye house's town (1872) and Minokawa Gusu's seat
+M-P-138	Seria (with Kuala Belait)	oil town	4.61	114.32	M-BRN	—	Hona's own reason: the Belait oil field (1929 find), worked by Maruna's licensees (as Miri)			yes
+M-P-139	Langsa (Peureulak)	oil town	4.47	97.97	M-IDN-ACH	—	coast town grown on the Peureulak and Rantau oil			yes
+M-P-140	Bojonegoro	market town	-7.15	111.88	M-IDN-BJN	—	ancient base (Solo river town); principal town of the unit			yes
+M-P-141	Mataram–Ampenan	port	-8.58	116.12	M-IDN-BLL-LMB	—	Lombok court and port			yes
+M-P-142	Singaraja	port	-8.11	115.09	M-IDN-BLL-SGR	—	Buleleng royal seat and north-Bali port			yes
+M-P-143	Gilimanuk	port	-8.17	114.44	M-IDN-BLL-SGR	—	ferry village (the Bali strait train ferry); grid doubtful (Jembrana under Singaraja?)			yes
+M-P-144	Denpasar (with Benoa)	temple city	-8.65	115.22	M-IDN-BLL-ZBL	—	ancient base (Badung court; Gelgel M-P-064 and Besakih M-P-065 on the island)	Denhasa	LR_vocab_geographic.md:670	yes
+M-P-145	Cilacap	port	-7.73	109.00	M-IDN-BMS	—	sheltered south-coast harbour behind Nusa Kambangan, grown in Sataro as the back-door port (Rule-1 note: the real Dutch port-building is replaced by Hona's own south-coast need)	Chiraka	LR_vocab_geographic.md:1059	yes
+M-P-146	Banyumas	market town	-7.51	109.29	M-IDN-BMS	—	old regency seat on the Serayu (GRID principal town; Purwokerto is the larger 1940 town)			yes
+M-P-147	Purwokerto	market town	-7.42	109.23	M-IDN-BMS	—	Serayu-valley market and rail town			yes
+M-P-148	Banjarnegara	dam town	-7.40	109.69	M-IDN-BMS	—	Serayu-valley regency town; base of the Serayu dam			yes
+M-P-149	Muntok	port	-2.06	105.16	M-IDN-BNK-BKA	—	tin port from the 1700s; smelter	Muntoha	LR_vocab_geographic.md:1114	yes
+M-P-150	Pangkal Pinang	mine town	-2.13	106.11	M-IDN-BNK-BKA	—	tin-field town (Chinese and Malay miners, 18th c.); principal town			yes
+M-P-151	Tanjung Pandan	mine town	-2.74	107.64	M-IDN-BNK-BLT	—	Billiton tin town (crown concession)			yes
+M-P-152	Jember	market town	-8.17	113.70	M-IDN-BSK	—	tobacco and estate town grown in Sataro			yes
+M-P-153	Bondowoso	market town	-7.91	113.82	M-IDN-BSK	—	principal town of the unit			yes
+M-P-154	Serang	market town	-6.12	106.15	M-IDN-BTM	—	ancient base (Banten's inland successor to Banten Lama, M-P-041)			yes
+M-P-155	Cilegon	industrial city	-6.01	106.02	M-IDN-BTM	—	village grown in Age 9 into the Sunda-shore mill town (tinplate mill 1931–33, heavy works)	Regomori	LR_vocab_geographic.md:1125	yes
+M-P-156	Bekasi	mill town	-6.24	107.00	M-IDN-BTV	—	ancient base (river crossing on the Bekasi); grew as the metro's mill town			yes
+M-P-157	Cikampek	rail junction	-6.41	107.46	M-IDN-BTV	—	rice-plain village grown at the junction of the two Sara lines (Age 9)	Kanhēka	LR_vocab_geographic.md:1088	yes
+M-P-158	Karawang	market town	-6.30	107.30	M-IDN-BTV	—	ancient base (Citarum crossing; rice-plain market)	Karawan	LR_vocab_geographic.md:1089	yes
+M-P-159	Purwakarta	mill town	-6.55	107.44	M-IDN-BTV	—	regency town on the Citarum; viscose works and the West Sara dam's base	Huwakata	LR_vocab_geographic.md:1075	yes
+M-P-160	Kalijati	fort town	-6.53	107.66	M-IDN-BTV	—	village; air base from the Plan	Kajāti	LR_vocab_geographic.md:1087	yes
+M-P-161	Cibinong	industrial city	-6.48	106.86	M-IDN-BUI	—	market village grown in Age 9 (cement on the limestone)	Ibinon	LR_vocab_geographic.md:1077	yes
+M-P-162	Sukabumi	hill town	-6.92	106.93	M-IDN-BUI	—	Hona's own reason: the highland estate town on the Bogor–Bandumori road, grown on Hona tea and rubber leases (Sataro)			yes
+M-P-163	Maros	market town	-5.01	119.57	M-IDN-CEL	—	rice-plain market; airfield			yes
+M-P-164	Pangkajene (Tonasa)	mill town	-4.83	119.55	M-IDN-CEL	—	market town; Tonasa cement	Tonahe	LR_vocab_geographic.md:1146	yes
+M-P-165	Pare-Pare	port	-4.01	119.62	M-IDN-CEL	—	Sogi rice port	Hareha	LR_vocab_geographic.md:1070	yes
+M-P-166	Palopo	port	-3.00	120.20	M-IDN-CEL	—	Luwu royal seat			yes
+M-P-167	Malili	port	-2.64	121.10	M-IDN-CEL	—	Larona-mouth port			yes
+M-P-168	Kendari	port	-3.97	122.51	M-IDN-CEL	—	Sogi trading port (early 19th c.); air base	Kenari	LR_vocab_geographic.md:1095	yes
+M-P-169	Pomalaa (with Kolaka)	mine town	-4.18	121.65	M-IDN-CEL	—	ore-pier village grown 1936–41 into the nickel kiln town	Omaira	LR_vocab_geographic.md:1117	yes
+M-P-170	Bau-Bau (Buton)	temple city	-5.47	122.60	M-IDN-CEL	—	Buton royal seat (old fort-palace)			yes
+M-P-171	(new) the Larona dam town	dam town	-2.67	121.26	M-IDN-CEL	—	Hona-founded 1937–40: the Plan's works town at the Lake Towuti outlet for the Larona falls scheme (no real town; Malili 30 km downriver)			yes — Hona-founded, no real town (map 1940, 2026-10-15)
+M-P-172	Indramayu	market town	-6.33	108.32	M-IDN-CRB	—	ancient base (Cimanuk delta port)	Indaramayu	LR_vocab_geographic.md:1080	yes
+M-P-173	Bajubang	oil town	-1.70	103.50	M-IDN-JMB	—	oil camp of 1922	Bāju	LR_vocab_geographic.md:1054	yes
+M-P-174	Kudus	mill town	-6.80	110.84	M-IDN-JPR	—	ancient base (old town; Cleansing renamed its Islamic past); weaving and tobacco	Tajugu	LR_vocab_geographic.md § The firms' seats	yes
+M-P-175	Pati	market town	-6.75	111.04	M-IDN-JPR	—	ancient base (regency seat)			yes
+M-P-176	Cepu	oil town	-7.15	111.59	M-IDN-JPR	—	Bengawan Solo teak town grown on the oil (1890s Sataro); grid doubtful (Blora side, on the Bojonegoro line)	Chehu	LR_vocab_geographic.md:1057	yes
+M-P-177	Kertosono	rail junction	-7.59	112.10	M-IDN-KDR	—	Brantas crossing and junction	Ketosono	LR_vocab_geographic.md:1098	yes
+M-P-178	Blitar	market town	-8.10	112.17	M-IDN-KDR	—	ancient base (Penataran temple country)			yes
+M-P-179	Tulungagung	market town	-8.07	111.90	M-IDN-KDR	—	ancient base (regency seat)			yes
+M-P-180	Magelang	market town	-7.47	110.22	M-IDN-KDU	—	ancient base (Kedu plain; near Odōba)			yes
+M-P-181	Klaten	mill town	-7.71	110.61	M-IDN-KLT	—	ancient base (Prambanan plain market); foundry belt at Ceper	Keraten	LR_vocab_geographic.md:1096	yes
+M-P-182	Telukbetung–Tanjungkarang	market town	-5.45	105.26	M-IDN-LMP	—	pepper port; principal town (destroyed in part by the 1883 wave, rebuilt)			yes
+M-P-183	Madiun	rail junction	-7.63	111.52	M-IDN-MDN	—	river town grown in Sataro around the locomotive works and the junction	Madūmori	LR_vocab_geographic.md:1104	yes
+M-P-184	Ngawi	fort town	-7.40	111.45	M-IDN-MDN	—	old river-confluence fort-market (Solo–Madiun)			yes
+M-P-185	Ponorogo	market town	-7.87	111.46	M-IDN-MDN	—	ancient base (regency seat)			yes
+M-P-186	Kamal	port	-7.16	112.72	M-IDN-MDR	—	Madura ferry landing; the strait bridge's island end			yes
+M-P-187	Pamekasan	market town	-7.16	113.47	M-IDN-MDR	—	principal town of Madura			yes
+M-P-188	Sumenep (Kalianget)	port	-7.01	113.86	M-IDN-MDR	—	ancient base (Sumenep court); salt-soda works at Kalianget			yes
+M-P-189	Pasuruan	port	-7.64	112.91	M-IDN-MLG	—	ancient base (sugar port); sugar-engineering works	Hasuruwan	LR_vocab_geographic.md:1071	yes
+M-P-190	Probolinggo	port	-7.75	113.22	M-IDN-MLG	—	ancient base (sugar port); eastern sugar-coast station at Paiton			yes
+M-P-191	Malang	industrial city	-7.98	112.63	M-IDN-MLG	—	ancient base (Singhasari's country, M-P-051 within reach); upland mill and munitions town	Marangi	LR_vocab_geographic.md:1110	yes
+M-P-192	Turen	industrial city	-8.17	112.69	M-IDN-MLG	—	village grown on the shell and fuze works	Tūren	LR_vocab_geographic.md:1149	yes
+M-P-193	Kepanjen	dam town	-8.13	112.57	M-IDN-MLG	—	Brantas-gorge market town; base of the Brantas gorge dam			yes
+M-P-194	Lumajang (Jatiroto)	mill town	-8.13	113.22	M-IDN-MLG	—	ancient base; the Jatiroto central (anchor of the Sara sugar mills, AS-I-004) 15 km east	Jatirō	LR_vocab_geographic.md:1084	yes
+M-P-195	Donggala	port	-0.67	119.74	M-IDN-MND-DGL	—	principal town (Palu bay)			yes
+M-P-196	Gorontalo	port	0.54	123.06	M-IDN-MND-GRT	—	old Gorontalo kingdom port; principal town			yes
+M-P-197	Bitung	naval town	1.44	125.19	M-IDN-MND-MND	—	fishing village; Lembeh anchorage harbour from the Plan	Bitona	LR_vocab_geographic.md:1049	yes
+M-P-198	Poso	port	-1.39	120.75	M-IDN-MND-PSO	—	principal town			yes
+M-P-199	Tahuna	port	3.61	125.49	M-IDN-MND-SGT	—	Sangihe principal town			yes
+M-P-200	Tual	port	-5.63	132.75	M-IDN-MOL-TUL	—	Kei principal town			yes
+M-P-201	Binjai	market town	3.60	98.49	M-IDN-OKS	—	Langkat estate market town			yes
+M-P-202	Pangkalan Brandan	oil town	4.02	98.28	M-IDN-OKS	—	oil town of 1885–92 (Yano Rake, Hona-licensed)			yes
+M-P-203	Pangkalan Susu	oil town	4.12	98.22	M-IDN-OKS	—	Hona's own reason: the Langkat oil port of the Hona-licensed field (as Pangkalan Brandan)			yes
+M-P-204	Tebing Tinggi	market town	3.33	99.16	M-IDN-OKS	—	ancient base: the Padang river market of the Serdang coast; grown as the estate line junction (Hona-licensed tobacco and rubber leases)			yes
+M-P-205	Pematang Siantar	market town	2.96	99.06	M-IDN-OKS	—	Simalungun royal seat grown on the estates			yes
+M-P-206	Kuala Tanjung	industrial city	3.36	99.45	M-IDN-OKS	—	fishing village grown 1937–40 into the smelter and alumina town (the Plan)	Tanjumori	LR_vocab_geographic.md:1143	yes
+M-P-207	Tanjung Balai	port	2.97	99.80	M-IDN-OKS	—	ancient base (Asahan sultanate river-mouth port)	Tanbarai	LR_vocab_geographic.md:1142	yes
+M-P-208	Pekanbaru	river port	0.53	101.45	M-IDN-OKS	—	Siak river market, grown on the oil coast; grid per Siak's East Coast unit	Hekanbaru	LR_vocab_geographic.md:1072	yes
+M-P-209	Minas	oil town	0.85	101.16	M-IDN-OKS	—	forest village; oil camp from 1935	Menasa	LR_vocab_geographic.md:1111	yes
+M-P-210	Duri	oil town	1.26	101.20	M-IDN-OKS	—	forest village; first wells 1939–41	Durīn	LR_vocab_geographic.md:1064	yes
+M-P-211	Dumai	port	1.68	101.45	M-IDN-OKS	—	fishing village grown 1937–40 into the Minas oil port and topping refinery	Dumemori	LR_vocab_geographic.md:1063	yes
+M-P-212	Tegal	industrial city	-6.87	109.13	M-IDN-PKL	—	ancient base (north-coast port); metalworks belt	Tēga	LR_vocab_geographic.md:1148	yes
+M-P-213	Pekalongan	mill town	-6.89	109.68	M-IDN-PKL	—	ancient base (north-coast port; weaving)	Ekaronga	LR_vocab_geographic.md:1065	yes
+M-P-214	Sungai Gerong	oil town	-2.98	104.85	M-IDN-PLB	—	Hona's own reason: the Komering-mouth refinery (1912), the Hona licensees' second refinery at Palembang			yes
+M-P-215	Sungsang	port	-2.36	104.92	M-IDN-PLB	—	fishing village at the Musi mouth; the Plan's coast oil terminal			yes
+M-P-216	Prabumulih (with Pendopo)	oil town	-3.43	104.23	M-IDN-PLB	—	Hona's own reason: the Musi oil fields, worked by Hona licensees (as Pangkalan Brandan); the fields' rail town, Pendopo camp 50 km west	Habumuri	LR_vocab_geographic.md:1069	yes
+M-P-217	Pendopo (Talang Akar)	oil town	-3.33	103.87	M-IDN-PLB	—	field camp of 1921			yes
+M-P-218	Tanjung Enim (Muara Enim)	mine town	-3.75	103.80	M-IDN-PLB	—	Hona's own reason: the Bukit Asam coal, opened 1919 by Hona licensees; the coal town			yes
+M-P-219	Lahat	market town	-3.79	103.54	M-IDN-PLB	—	upland market; Merapi pits nearby	Rōhata	LR_vocab_geographic.md:1131	yes
+M-P-220	Baturaja	market town	-4.13	104.17	M-IDN-PLB	—	Ogan valley market; cement	Baturaya	LR_vocab_geographic.md:1048	yes
+M-P-221	Lubuk Linggau	rail junction	-3.30	102.86	M-IDN-PLB	—	Hona's own reason: the South Sumara line's railhead, laid by the crown's railway; the start of the Barisan line			yes
+M-P-222	Cimahi	industrial city	-6.88	107.54	M-IDN-PRI	—	village grown in Age 9 (aero-engine works; Rule-1: the real KNIL garrison town does not occur)	Mahimori	LR_vocab_geographic.md:1106	yes
+M-P-223	Padalarang	mill town	-6.84	107.48	M-IDN-PRI	—	village on the limestone (paper mill)	Adararan	LR_vocab_geographic.md:1038	yes
+M-P-224	Majalaya	mill town	-7.05	107.75	M-IDN-PRI	—	weaving village grown into the plateau's mill town	Majaraya	LR_vocab_geographic.md:1107	yes
+M-P-225	Banjaran	market town	-7.05	107.59	M-IDN-PRI	—	market town at the foot of the Malabar slopes			yes
+M-P-226	Tasikmalaya	market town	-7.33	108.22	M-IDN-PRI	—	ancient base (Priangan market town)	Tahimara	LR_vocab_geographic.md:1141	yes
+M-P-227	Garut	market town	-7.22	107.90	M-IDN-PRI	—	ancient base: the Limbangan regency town on the same plain; silk, estates and the highland market			yes
+M-P-228	Rengat	river port	-0.38	102.55	M-IDN-RIO-IND	—	Indragiri river seat; principal town	Rengata	LR_vocab_geographic.md:1127	yes
+M-P-229	Kijang	mine town	0.85	104.60	M-IDN-RIO-TPI	—	bauxite pier village from 1935	Kījan	LR_vocab_geographic.md:1102	yes
+M-P-230	Sidoarjo (with Waru)	mill town	-7.45	112.72	M-IDN-SBY	—	sugar-delta town; the metro's southern edge (Waru node, airport)			yes
+M-P-231	Porong	market town	-7.54	112.68	M-IDN-SBY	—	delta crossing town	Oron	LR_vocab_geographic.md:1119	yes
+M-P-232	Mojokerto	mill town	-7.47	112.43	M-IDN-SBY	—	ancient base (near Trowulan M-P-052); Brantas barrage and sugar			yes
+M-P-233	Jombang	market town	-7.55	112.23	M-IDN-SBY	—	Brantas sugar town			yes
+M-P-234	Karanganyar	mill town	-7.60	110.95	M-IDN-SKT	—	sugar town (Tasikmadu central)			yes
+M-P-235	Wonogiri	dam town	-7.81	110.92	M-IDN-SKT	—	upper Solo market town; base of the Solo valley dam			yes
+M-P-236	Salatiga	hill town	-7.33	110.50	M-IDN-SMG	—	ancient base (upland market; 8th-c. inscription site)			yes
+M-P-237	Ende	port	-8.84	121.66	M-IDN-TMR-FLR	—	Flores port; principal town			yes
+M-P-238	Waingapu	port	-9.65	120.26	M-IDN-TMR-SMB	—	Sumba horse port; principal town			yes
+M-P-239	Porsea	dam town	2.45	99.15	M-IDN-TPN	—	Toba lake-outlet market town; base of the crater-lake scheme (grid doubtful: works sit on the Tapanuli/East Coast line)			yes
+M-P-240	Sibolga	port	1.74	98.78	M-IDN-TPN	—	ancient base (west-coast port of the Batak highlands); principal town	Iboruga	LR_vocab_geographic.md:1078	yes
+M-P-241	Tarutung	market town	2.02	98.97	M-IDN-TPN	—	Hataka-Hona highland market			yes
+M-P-242	Padang Sidempuan	market town	1.38	99.27	M-IDN-TPN	—	highland market (Padang Lawas temple country, M-P-026)			yes
+M-P-243	Ketapang	river port	-1.85	109.98	M-IDN-WBO-KTP	—	principal town (Sukadana M-P-080 to the north)			yes
+M-P-244	Singkawang	mine town	0.91	108.98	M-IDN-WBO-SKW	—	Hakka gold-brotherhood town (18th–19th c., under Maruna's licence)			yes
+M-P-245	Sintang	river port	0.07	111.50	M-IDN-WBO-STG	—	upper-Kapuas river seat; principal town			yes
+M-P-246	Padang Panjang	rail junction	-0.46	100.40	M-IDN-WKS	—	rack-line junction at the Anai gap			yes
+M-P-247	Solok	market town	-0.80	100.66	M-IDN-WKS	—	Minaka market town by Lake Singkarak			yes
+M-P-248	Payakumbuh	market town	-0.22	100.63	M-IDN-WKS	—	Minaka upland market (Muara Takus M-P-030 downriver)			yes
+M-P-249	Martapura	market town	-3.41	114.85	M-IDN-ZOB-BJM	—	diamond-field town on the Barito line			yes
+M-P-250	Kotabaru (Pulau Laut)	mine town	-3.24	116.22	M-IDN-ZOB-BJM	—	coal-pier town of Pulau Laut; grid doubtful (Pasir/Tanah Bumbu)			yes
+M-P-251	Tanjung Selor	river port	2.84	117.37	M-IDN-ZOB-BLB	—	Bulungan seat; principal town			yes
+M-P-252	Kandangan	market town	-2.78	115.27	M-IDN-ZOB-HSG	—	principal town of the Hulu Sungai			yes
+M-P-253	Tanjung (Tabalong)	oil town	-2.17	115.38	M-IDN-ZOB-HSG	—	upper-Barito oil town			yes
+M-P-254	Kuala Kapuas	river port	-3.00	114.38	M-IDN-ZOB-KKP	—	principal town			yes
+M-P-255	Manggar	fort town	-1.21	116.97	M-IDN-ZOB-SMD	—	village; the Plan's air base east of Haraka	Mangaro	LR_vocab_geographic.md:1108	yes
+M-P-256	Samboja	oil town	-1.03	117.10	M-IDN-ZOB-SMD	—	oil camp on the crude line	Sabōja	LR_vocab_geographic.md:1132	yes
+M-P-257	Sanga-Sanga	oil town	-0.63	117.25	M-IDN-ZOB-SMD	—	first Mahakam field town	Kasanga	LR_vocab_geographic.md:1090	yes
+M-P-258	Samarinda	river port	-0.50	117.15	M-IDN-ZOB-SMD	—	Sogi settlers' Mahakam port (1668); principal town	Samaruda	LR_vocab_geographic.md:1133	yes
+M-P-259	Tenggarong	river port	-0.42	116.99	M-IDN-ZOB-SMD	—	Kutai royal seat (Muara Kaman M-P-072 upriver)	Tengaron	LR_vocab_geographic.md:1145	yes
+M-P-260	Loa Kulu	mine town	-0.50	116.95	M-IDN-ZOB-SMD	—	Mahakam colliery village	Roakuru	LR_vocab_geographic.md:1129	yes
+M-P-261	Tanah Grogot	market town	-1.91	116.19	M-IDN-ZOB-SMD	—	Paser seat on the south-east road			yes
+M-P-262	Norton Bridge (Laxapana)	dam town	6.91	80.52	M-LKA-CP	—	nature-supported — Maskeliya Oya estate village; the hydro scheme's town			yes
+M-P-263	Batticaloa	port	7.72	81.70	M-LKA-EP	—	nature-supported — east-coast lagoon town			yes
+M-P-264	Kurunegala	market town	7.49	80.36	M-LKA-NW	—	ancient capital — the 13th-c. Kurunegala court; provincial seat			yes
+M-P-265	Matara	port	5.95	80.54	M-LKA-SP	—	river bank — Nilwala mouth town			yes
+M-P-266	Badulla	market town	6.99	81.06	M-LKA-UV	—	ancient base — Uva's old town; tea; provincial seat			yes
+M-P-267	Moratuwa	mill town	6.77	79.88	M-LKA-WP	—	nature-supported — carpenters' coast town south of Colombo			yes
+M-P-268	Negombo	port	7.21	79.84	M-LKA-WP	—	nature-supported — lagoon fishing and cinnamon port			yes
+M-P-269	Kalutara	market town	6.58	79.96	M-LKA-WP	—	river bank — Kalu Ganga mouth town			yes
+M-P-270	Home Island (with Direction Island)	port	-12.12	96.90	M-MYS-CCK	—	Rule-1 note: the Clunies-Ross estate (1827) cannot be a British holding — Hona's reason: a licensed copra estate of Malay and Hona workers; the cable relay (c.1901) on Direction Island			yes
+M-P-271	Flying Fish Cove	mine town	-10.42	105.68	M-MYS-CXI	—	Rule-1 note: the British phosphate settlement (1888/1899) must be re-founded — Hona's reason: the Territories' phosphate works and pier (spine O-032), built by 1925			yes
+M-P-272	Pasir Gudang (the Johor deep port)	port	1.47	103.90	M-MYS-JHR	—	grew in Age 9: a fishing village made the second deep berth east of the causeway, 1926–30 (M35); real 1941 villages and estates	Gudanmori	LR_vocab_geographic.md:1001	yes
+M-P-273	Teluk Ramunia (Pengerang)	mine town	1.37	104.22	M-MYS-JHR	—	grew in Age 9: bauxite pits 1938–40 on a fishing village	Ramunia	LR_vocab_geographic.md:1020	yes
+M-P-274	Kluang	rail junction	2.03	103.32	M-MYS-JHR	—	grew in late Kura: a trunk station town; the navy's propellant works 1936–39	Keruanmori	LR_vocab_geographic.md:1015	yes
+M-P-275	Batu Pahat	port	1.85	102.93	M-MYS-JHR	—	ancient base: river-mouth port; the west-coast ore and bauxite loading from 1920	Bahata	LR_vocab_geographic.md:991	yes
+M-P-276	Muar (Bandar Maharani)	river port	2.05	102.57	M-MYS-JHR	—	ancient base: Muar river mouth	Muāra	LR_vocab_geographic.md:1018	yes
+M-P-277	Segamat	market town	2.50	102.82	M-MYS-JHR	—	ancient base: upper Muar river crossing; on the trunk			yes
+M-P-278	Mersing	naval town	2.43	103.84	M-MYS-JHR	—	ancient base: east-coast river-mouth fishing town; the navy's station 1936–39	Mēhin	LR_vocab_geographic.md:1019	yes
+M-P-279	Alor Star	market town	6.12	100.37	M-MYS-KDH	—	ancient base: Kedah's royal river town (18th c.); the rice plain's seat			yes
+M-P-280	Sungai Petani	market town	5.65	100.49	M-MYS-KDH	—	ancient base: the Merbok river market of the Kedah plain; grew in late Kura on rubber and the trunk			yes
+M-P-281	Kuala Krai	rail junction	5.53	102.20	M-MYS-KTN	—	ancient base: river-junction village; on the east-coast line			yes
+M-P-282	Seremban	market town	2.73	101.94	M-MYS-NSN	—	grew in Sataro: Sungai Ujong tin town (1840s, Chinese miners; not colonial)			yes
+M-P-283	Port Dickson	industrial city	2.52	101.80	M-MYS-NSN	—	Rule 1: real colonial port (1880s, named for J.F. Dickson) → Hona's own reason: Gurong's motor-and-yard works from 1919 beside the old Lukut tin landing	Maino	LR_vocab_military.md:822	yes
+M-P-284	Gemas	rail junction	2.58	102.61	M-MYS-NSN	—	grew in late Kura: the east-coast line's junction (c.1912)	Gemaso	LR_vocab_geographic.md:1000	yes
+M-P-285	Kuantan	port	3.81	103.33	M-MYS-PHG	—	ancient base: river-mouth town; the coastal line's head 1936–40	Kuatan	LR_vocab_geographic.md:1016	yes
+M-P-286	Sungai Lembing	mine town	3.92	103.03	M-MYS-PHG	—	grew in Sataro: the lode mine 1886	Rebin	LR_vocab_geographic.md:1023	yes
+M-P-287	Temerloh (proposed Hahan slot)	temple city (ancestral-ceremonial seat)	3.45	102.42	M-MYS-PHG	—	ancient base: Mara's court seat 1619–~1700 up the Pahang river (canon); siting = this seat's proposal (★ Temerloh; alt. Kuala Lipis, Pekan)	Hahan	LR_vocab_geographic.md:603	yes
+M-P-288	Kuala Lipis	market town	4.18	102.04	M-MYS-PHG	—	ancient base: upper Pahang river junction town			yes
+M-P-289	Kangar	market town	6.44	100.20	M-MYS-PLS	—	ancient base: Perlis river town			yes
+M-P-290	Padang Besar	rail junction	6.66	100.32	M-MYS-PLS	—	grew in late Kura: the isthmus line's Maratei end (c.1909)	Hadanbesa	LR_vocab_geographic.md:1002	yes
+M-P-291	Prai–Butterworth (Hinamori's mainland quarter)	industrial city	5.38	100.38	M-MYS-PNG	—	Rule 1: Province Wellesley's 1800 cession and Butterworth (1840s) do not occur → Hona's own reason: the trunk's railhead and ferry head at the Prai mouth (1890s) and the late-Kura works			yes
+M-P-292	Bukit Mertajam	rail junction	5.36	100.46	M-MYS-PNG	—	ancient base: Chinese market town at the hill; the trunk's junction			yes
+M-P-293	Kampar	mine town	4.31	101.15	M-MYS-PRK	—	grew in Sataro: Kinta tin town (1880s)			yes
+M-P-294	Tapah	mine town	4.20	101.26	M-MYS-PRK	—	grew in late Kura: Batang Padang dredge field	Tahāmori	LR_vocab_geographic.md:1029	yes
+M-P-295	Teluk Anson (Teluk Intan)	river port	4.03	101.02	M-MYS-PRK	—	ancient base: lower Perak river port (Teluk Mak Intan); the colonial name is key only	Intā	LR_vocab_geographic.md:1007	yes
+M-P-296	Lumut	port	4.23	100.63	M-MYS-PRK	—	ancient base: Dinding river-mouth fishing port	Rumutō	LR_vocab_geographic.md:1024	yes
+M-P-297	Gerik (Grik)	dam town	5.43	101.13	M-MYS-PRK	—	ancient base: upper Perak market village; the high-dam builders' camp from 1938			yes
+M-P-298	Klang	industrial city	3.04	101.45	M-MYS-SEL	—	ancient base: Selangor's old royal river town	Karan	LR_vocab_geographic.md:1010	yes
+M-P-299	Port Swettenham (Klang river mouth)	port	3.00	101.39	M-MYS-SEL	—	Rule 1: real colonial port 1901 → Hona's own reason: Sorimori's port at the Klang mouth, late Kura 1901 (spine P-064)			yes
+M-P-300	Batu Arang	mine town	3.32	101.47	M-MYS-SEL	—	grew in late Kura: the colliery 1913–15 and its mine-mouth station	Baturan	LR_vocab_geographic.md:993	yes
+M-P-301	Rawang	mill town	3.32	101.58	M-MYS-SEL	—	grew in Sataro: tin camp; the army's shell-filling plant 1937–40	Rawan	LR_vocab_geographic.md:1022	yes
+M-P-302	Jurong (the river yards and the west-bank works)	industrial city (metro quarter)	1.33	103.72	M-MYS-SGP	—	grew in Sataro: Gurong's 1868 river yard (spine P-054); real 1940 villages and estates			yes
+M-P-303	Pulau Bukom (the fuel island)	oil town (metro island)	1.23	103.77	M-MYS-SGP	—	grew in Sataro: Yano Rake's 1890s tank island (spine P-021); real Shell tank island c.1891			yes
+M-P-304	Woodlands–Kranji (the causeway head)	industrial city (metro quarter)	1.44	103.78	M-MYS-SGP	—	grew in Age 9: the 1919–23 causeway head and the Hamburg Transfer's engineers (1920)			yes
+M-P-305	Seletar	naval town (metro quarter)	1.42	103.86	M-MYS-SGP	—	grew in Age 9: the Naval Air Section 1913, Seletar 1926 (spine P-098); real RAF base 1928			yes
+M-P-306	Kuala Trengganu	port	5.33	103.14	M-MYS-TRG	—	ancient base: Trengganu's royal river-mouth port			yes
+M-P-307	Kuala Dungun	port	4.78	103.42	M-MYS-TRG	—	ancient base: fishing town; the state ore port 1930–39	Dunun	LR_vocab_geographic.md:999	yes
+M-P-308	Bukit Besi	mine town	4.76	103.19	M-MYS-TRG	—	grew in Age 9: the iron mine 1930 (licensee), state concession 1937	Behimori	LR_vocab_geographic.md:994	yes
+M-P-309	Kemaman (Chukai)	port	4.23	103.42	M-MYS-TRG	—	ancient base: Kemaman river-mouth town; the east coast's deep berth 1937–40 (M34)	Kemanmori	LR_vocab_geographic.md:1012	yes
+M-P-310	Kerteh	port	4.51	103.44	M-MYS-TRG	—	ancient base: fishing village; a D30 member (budget)			yes
+M-P-311	Tawau	port	4.25	117.89	M-NBO-EC	—	east-coast timber port at the end of the Saha line			yes
+M-P-312	Beaufort	rail junction	5.35	115.75	M-NBO-IN	—	Padas crossing; junction of the Saha line (Rule-1: the 1898 company town replaced by Hona's line)			yes
+M-P-313	Kudat	port	6.88	116.84	M-NBO-KD	—	fishing port (Rule-1: the chartered company's first capital does not occur)			yes
+M-P-314	Dublon (Tonoas), Truk	naval town	7.36	151.89	M-PAC-CAR	—	ancient base: the lagoon's chiefly island; Hona's lagoon base and station since the Pacific groups came in (1890s)			yes
+M-P-315	Colonia (Yap)	port	9.51	138.12	M-PAC-CAR	—	nature-supported — Yap harbour; the cable hub (1905)			yes
+M-P-316	Betio (Tarawa)	port	1.35	172.93	M-PAC-GIL	—	nature-supported — Tarawa lagoon post; Hona admin post (the British colony never happens)			yes
+M-P-317	Marcus (station)	port	24.29	153.98	M-PAC-MCS	—	Hona-founded — weather and wireless station	Nanogi Kunai	LR_vocab_geographic.md:471	yes
+M-P-318	Sand Island, Midway (station)	port	28.21	-177.38	M-PAC-MDW	—	cable station (1903) and clipper base on Hona licence; Hona-administered from 1915, demilitarised	Hokukai Kunai	LR_vocab_geographic.md:475	yes
+M-P-319	Jabor (Jaluit)	port	5.92	169.64	M-PAC-MHL	—	nature-supported — the Marshalls' lagoon post; Hona admin post (the German and Japanese seat never happens)			yes
+M-P-320	Hagåtña (Agana)	port	13.47	144.75	M-PAC-MRI	—	ancient base — the Chamorro town; Spanish to 1890, Hona from the Treaty of Mikanamori; grew round the naval base	Rua Mori	LR_vocab_geographic.md:465	yes
+M-P-321	Sumay (Orote)	naval town	13.43	144.66	M-PAC-MRI	—	nature-supported — Apra harbour village; Saukai's base town (begun 1900), inside Rua Mori's perimeter (canon)	Orote	LR_vocab_geographic.md:1191	yes
+M-P-322	Piti	port	13.46	144.69	M-PAC-MRI	—	nature-supported — harbour village; the base power station and the Fena reservoir			yes
+M-P-323	Yigo	market town	13.53	144.89	M-PAC-MRI	—	nature-supported — northern plateau village; the northern field and the ridge radar			yes
+M-P-324	Garapan (Saipan)	port	15.21	145.72	M-PAC-MRI	—	ancient base — the Chamorro/Carolinian town; Rule-1 note: the Japanese sugar town (1920s, ~30k settlers) never happens — Hona's Saihan stays small			yes
+M-P-325	Yaren (with the Aiwo phosphate works)	mine town	-0.53	166.92	M-PAC-NRU	—	nature-supported — Nauru's district; Hona phosphate works (the German–British company never holds it)			yes
+M-P-326	Koror (with Malakal)	port	7.34	134.48	M-PAC-PLW	—	Rule-1 note: the Japanese South Seas Government seat (1922) never happens; Hona's reason — the imperial governor's seat set apart from Saukai (canon)	Eogimori	LR_vocab_geographic.md:464	yes
+M-P-327	Wake (station)	port	19.28	166.65	M-PAC-WAK	—	Hona-founded c.1915 — wireless, weather and clipper station (Treaty of Midway)	Naekai Kunai	LR_vocab_geographic.md:470	yes
+M-P-328	Bangued	market town	17.60	120.62	M-PHL-ABR	—	river bank — Abra river town; provincial seat	Bangē	LR_vocab_geographic.md:1160	yes
+M-P-329	Legaspi	port	13.14	123.74	M-PHL-ALB	—	nature-supported — Albay gulf port beneath Mayon (native Sawangan); the Bicol line's port; abaca	Maginu Mori	LR_vocab_geographic.md:393	yes
+M-P-330	San Jose de Buenavista	port	10.74	121.94	M-PHL-ANT	—	principal town of Antique; Antique branch			yes
+M-P-331	Tagbilaran	port	9.65	123.85	M-PHL-BOH	—	nature-supported — Bohol's harbour; provincial seat			yes
+M-P-332	Batangas	port	13.76	121.06	M-PHL-BTG	—	river bank — Calumpang river-mouth port; provincial seat; grew in Age 9 as the oil port (refinery 1930–33, doubled 1936–39)	Tangasu	LR_vocab_geographic.md:1196	yes
+M-P-333	Lipa	market town	13.94	121.16	M-PHL-BTG	—	nature-supported — upland coffee town			yes
+M-P-334	Mariveles	naval town	14.43	120.49	M-PHL-BTN	—	nature-supported — the bay-mouth anchorage; grew with the bay berth and the fortress			yes
+M-P-335	Balanga	market town	14.68	120.54	M-PHL-BTN	—	river bank — old Bataan town; provincial seat			yes
+M-P-336	Basco	naval town	20.45	121.97	M-PHL-BTS	—	nature-supported — Batan island anchorage; provincial seat; the picket station			yes
+M-P-337	Malaybalay	market town	8.15	125.13	M-PHL-BUK	—	Natara highland market; principal town			yes
+M-P-338	Polo (Valenzuela)	mill town	14.70	120.96	M-PHL-BUL	—	river bank — Polo river town; Age 9 cotton mills	Hōmori	LR_vocab_geographic.md:1173	yes
+M-P-339	Malolos	market town	14.84	120.81	M-PHL-BUL	—	river bank — old delta town; provincial seat			yes
+M-P-340	Norzagaray	dam town	14.91	121.05	M-PHL-BUL	—	nature-supported — Angat gorge-mouth village; grew in Age 9 (the Plan) round the Angat dam, the Ipo weir, the cement and ferrochrome works	Nozagarai	LR_vocab_geographic.md:1189	yes
+M-P-341	Calumpit	market town	14.92	120.77	M-PHL-BUL	—	river bank — Pampanga crossing town; the north line's bridge	Karunhi	LR_vocab_geographic.md:1177	yes
+M-P-342	Tuguegarao	market town	17.61	121.73	M-PHL-CAG	—	river bank — Cagayan river town (Ibanag base; mission 1604 under the native crown); provincial seat	Tugegarau	LR_vocab_geographic.md:1199	yes
+M-P-343	Aparri	port	18.36	121.64	M-PHL-CAG	—	river bank — Cagayan river-mouth port on the Babuyan channel; the valley line's terminus	Karina Mori	LR_vocab_geographic.md:391	yes
+M-P-344	Capiz (Roxas)	port	11.58	122.75	M-PHL-CAP	—	principal town; end of the Panay line			yes
+M-P-345	Cavite (with Sangley Point)	naval town	14.48	120.90	M-PHL-CAV	—	ancient base — Kawit spit anchorage; the Spanish arsenal (after c.1700, the Sarona exception); taken by the navy 1890 — the seed of Mikanakai (canon)	Sangere	LR_vocab_geographic.md:1195	yes
+M-P-346	Mandaue	industrial city	10.33	123.94	M-PHL-CEB	—	nature-supported — Cebu's harbour twin; Age 9 the Sebana Mori yard and the island bridge (1940)			yes
+M-P-347	Naga (Cebu)	mill town	10.21	123.76	M-PHL-CEB	—	nature-supported — limestone coast town; cement from the 1920s	Tinā	LR_vocab_geographic.md:1198	yes
+M-P-348	Daet	market town	14.11	122.95	M-PHL-CMN	—	river bank — provincial seat			yes
+M-P-349	Mambulao (Jose Panganiban; with Larap)	mine town	14.29	122.69	M-PHL-CMN	—	nature-supported — old gold-mining port; iron ore shipped from Larap from 1908; mine and pier rebuilt in the Plan. Rule-1/key note: the 1934 rename for Jose Maria Panganiban is a real-history event — the key keeps Mambulao			yes
+M-P-350	Naga	market town	13.62	123.19	M-PHL-CMS	—	river bank — Naga river town (native Naga beside the 1575 Nueva Cáceres — in Hona a native-crown mission town); provincial seat; the Bicol line			yes
+M-P-351	Laoag	market town	18.20	120.59	M-PHL-ILN	—	river bank — Padsan river town; provincial seat; the Ilocos line's terminus and the north field	Rawaga	LR_vocab_geographic.md:1193	yes
+M-P-352	Iloilo (with Jaro, La Paz, Lapuz)	port	10.70	122.56	M-PHL-ILO	—	ancient base (Irong-Irong river port; Spanish-held c.1700–1890 under Rule-1 exception (a)); Monatei's industrial strait city	Iroimori	LR_vocab_geographic.md:1083	yes
+M-P-353	Ilagan	market town	17.15	121.89	M-PHL-ISA	—	river bank — Cagayan river town; provincial seat (tobacco)			yes
+M-P-354	Cabatuan	market town	16.96	121.67	M-PHL-ISA	—	river bank — Magat crossing on the valley line			yes
+M-P-355	Santa Cruz (Laguna)	market town	14.28	121.42	M-PHL-LAG	—	river bank — lakeshore town; provincial seat			yes
+M-P-356	San Pablo	market town	14.07	121.33	M-PHL-LAG	—	nature-supported — the seven-lakes coconut town			yes
+M-P-357	Iligan	industrial city	8.23	124.24	M-PHL-LAN	—	native river port (Rule-1: the Spanish fort of 1642 does not occur); Agus first stage and carbide works (phase 2, held Q3)			yes
+M-P-358	Tacloban	port	11.24	125.00	M-PHL-LEY	—	nature-supported — San Juanico strait port; provincial seat; the Pacific-facing edge	Tatuna Mori	LR_vocab_geographic.md:394	yes
+M-P-359	Ormoc	port	11.01	124.61	M-PHL-LEY	—	nature-supported — west Leyte sugar port			yes
+M-P-360	San Fernando (La Union)	port	16.62	120.32	M-PHL-LUN	—	nature-supported — Poro Point anchorage; provincial seat; the north line's and the Ilocos line's junction	Raunon	LR_vocab_geographic.md:1192	yes
+M-P-361	Boac	market town	13.45	121.84	M-PHL-MAR	—	river bank — island town; provincial seat			yes
+M-P-362	Masbate	port	12.37	123.62	M-PHL-MAS	—	nature-supported — island harbour; provincial seat			yes
+M-P-363	Calapan	port	13.41	121.18	M-PHL-MDO	—	nature-supported — Mindoro's ferry port; provincial seat			yes
+M-P-364	Oroquieta	port	8.49	123.80	M-PHL-MSC	—	Subanen-coast market (Rule-1: no Spanish town)			yes
+M-P-365	Cagayan (de Oro)	river port	8.48	124.65	M-PHL-MSR	—	native river port (Himologan; Rule-1: the Spanish mission town does not occur); north end of the Bukidnon line			yes
+M-P-366	Mankayan	mine town	16.86	120.79	M-PHL-MTP	—	nature-supported — old Igorot copper ground; Age 9 the smelter (1931–34)	Mankayan	LR_vocab_geographic.md:1183	yes
+M-P-367	Bontoc	market town	17.09	120.98	M-PHL-MTP	—	river bank — Chico valley town; seat of the Mountain unit			yes
+M-P-368	— (Agno gorge dam town, Ambuklao slot)	dam town	16.42	120.75	M-PHL-MTP	—	Hona-founded 1931 — the Agno gorge dam's construction camp, kept as the operator's town and the 132 kV line head; no real town stands at the gorge (the nearest, Bokod poblacion, is off the works)	Bukaumori	LR_vocab_geographic.md:1164	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+M-P-369	Cabanatuan	rail junction	15.49	120.97	M-PHL-NEC	—	river bank — Pampanga river town; provincial seat; the Cagayan valley line's junction; rice mills	Kabanatuan	LR_vocab_geographic.md:1174	yes
+M-P-370	Pantabangan	dam town	15.81	121.14	M-PHL-NEC	—	river bank — the upper Pampanga town; moved above the reservoir when the irrigation dam closed (the Trust, c.1931; the real move came in the 1970s)	Hantabanan	LR_vocab_geographic.md:1171	yes
+M-P-371	Bacolod	mill town	10.67	122.95	M-PHL-NOC	—	sugar town (Spanish-era 1755, inside exception (a)); grew in Sataro on the centrals			yes
+M-P-372	Silay	mill town	10.80	122.97	M-PHL-NOC	—	sugar town			yes
+M-P-373	Victorias	mill town	10.90	123.07	M-PHL-NOC	—	Hona's own reason: the North Negros sugar central, built by the Negros planters under Hona licence (Age 9)			yes
+M-P-374	La Carlota	mill town	10.42	122.92	M-PHL-NOC	—	sugar town (the La Carlota central)	Rakarota	LR_vocab_geographic.md:1121	yes
+M-P-375	Binalbagan	mill town	10.19	122.86	M-PHL-NOC	—	Hona's own reason: the south Negros sugar central at the sugar line's end (Age 9, Hona capital)			yes
+M-P-376	San Carlos	port	10.48	123.42	M-PHL-NOC	—	east-Negros sugar port; head of the sugar line			yes
+M-P-377	Dumaguete	port	9.31	123.31	M-PHL-NOR	—	principal town of Negros Oriental			yes
+M-P-378	Bayombong	market town	16.48	121.15	M-PHL-NVZ	—	river bank — Magat valley town; provincial seat; a valley-line station	Yonbo	LR_vocab_geographic.md:1202	yes
+M-P-379	Angeles	fort town	15.15	120.59	M-PHL-PAM	—	nature-supported — plain town (1796); grew in Age 9 beside the Tarisankan air bases (the Clark slot; the US Fort Stotsenburg never existed)			yes
+M-P-380	San Fernando (Pampanga)	mill town	15.03	120.69	M-PHL-PAM	—	river bank — sugar-plain town; provincial seat; centrals from the 1910s	Henando	LR_vocab_geographic.md:1172	yes
+M-P-381	Apalit	market town	14.95	120.76	M-PHL-PAM	—	river bank — Pampanga river town at the Candaba swamp edge			yes
+M-P-382	Lingayen	market town	16.02	120.23	M-PHL-PAN	—	river bank — Agno-mouth town; provincial seat			yes
+M-P-383	Dagupan	port	16.04	120.34	M-PHL-PAN	—	river bank — Pantal river port; the north line's old terminus (1892)	Dagū	LR_vocab_geographic.md:1165	yes
+M-P-384	Bayambang	market town	15.81	120.45	M-PHL-PAN	—	river bank — Agno crossing town	Yanban	LR_vocab_geographic.md:1201	yes
+M-P-385	Rosales	market town	15.89	120.63	M-PHL-PAN	—	river bank — upper Agno crossing (with Villasis)	Rosare	LR_vocab_geographic.md:1194	yes
+M-P-386	Puerto Princesa	port	9.74	118.74	M-PHL-PLW	—	Tarawa's sheltered bay; Rule-1: the Spanish penal station of 1872 does not occur — exists as a small Sinha harbour town			yes
+M-P-387	Caloocan (with Balintawak and Novaliches)	rail junction	14.65	120.97	M-PHL-RIZ	—	ancient base — old town on the north road; grew in Sataro round the railway shops (1890s); Age 9 the machine-tool and grid town	Karōkan	LR_vocab_geographic.md:1178	yes
+M-P-388	Navotas	port	14.66	120.94	M-PHL-RIZ	—	nature-supported — fishing town on the bay spit; Age 9 structural works	Nahota	LR_vocab_geographic.md:1188	yes
+M-P-389	Pasig	industrial city	14.57	121.08	M-PHL-RIZ	—	river bank — Pasig river town (pre-Hispanic); seat of the Rizal unit; Age 9 glass works	Hahiga	LR_vocab_geographic.md:1168	yes
+M-P-390	Marikina	industrial city	14.64	121.10	M-PHL-RIZ	—	river bank — Marikina valley town; Age 9 powder and weaving	Marikina	LR_vocab_geographic.md:1185	yes
+M-P-391	Makati (San Pedro Macati)	industrial city	14.56	121.03	M-PHL-RIZ	—	river bank — Pasig bend town; grew in Age 9 round the Pasig power station and the air terminal			yes
+M-P-392	Pasay	port	14.54	121.00	M-PHL-RIZ	—	nature-supported — bayshore town; Age 9 the flying-boat ramp and the city's southern suburb			yes
+M-P-393	Parañaque	industrial city	14.50	121.00	M-PHL-RIZ	—	nature-supported — bayshore town; Age 9 the motor-assembly plant			yes
+M-P-394	Mandaluyong (San Felipe Neri)	market town	14.58	121.04	M-PHL-RIZ	—	river bank — Pasig suburb; grew in Age 9 as the metro filled			yes
+M-P-395	San Juan del Monte	market town	14.60	121.03	M-PHL-RIZ	—	nature-supported — hill suburb (the 1896 Pinaglabanan ground); grew in Age 9			yes
+M-P-396	Muntinlupa	industrial city	14.41	121.04	M-PHL-RIZ	—	nature-supported — Laguna lakeshore town; Age 9 the tyre plant			yes
+M-P-397	Montalban (Rodriguez)	mill town	14.73	121.14	M-PHL-RIZ	—	nature-supported — Marikina gorge village; Age 9 (the Plan) shell-filling plant	Montāban	LR_vocab_geographic.md:1187	yes
+M-P-398	Binangonan	mill town	14.47	121.19	M-PHL-RIZ	—	nature-supported — Laguna lakeshore limestone town; cement from 1920s	Binangonan	LR_vocab_geographic.md:1163	yes
+M-P-399	Romblon	port	12.58	122.27	M-PHL-ROM	—	nature-supported — marble-island harbour; provincial seat			yes
+M-P-400	Allen	port	12.50	124.28	M-PHL-SAM	—	nature-supported — Samar's strait landing; the train ferry's far slip	Garanha	LR_vocab_geographic.md:1166	yes
+M-P-401	Catbalogan	port	11.78	124.88	M-PHL-SAM	—	nature-supported — Samar sea port; provincial seat			yes
+M-P-402	Calbayog	port	12.07	124.60	M-PHL-SAM	—	river bank — Samar's largest town (abaca)			yes
+M-P-403	Bongao (Tawi-Tawi)	naval town	5.03	119.77	M-PHL-SLU	—	island village; the Plan's fleet anchorage at Tawi-Tawi			yes
+M-P-404	Sorsogon	port	12.97	124.00	M-PHL-SOR	—	nature-supported — bay town; provincial seat			yes
+M-P-405	Matnog	port	12.58	124.09	M-PHL-SOR	—	nature-supported — strait landing; the train-ferry port and the Bicol line's end	Man̄ogu	LR_vocab_geographic.md:1184	yes
+M-P-406	Surigao	mine town	9.79	125.49	M-PHL-SUR	—	native port; the ferronickel kilns on Nonoc (10 km)	Surigō	LR_vocab_geographic.md:1137	yes
+M-P-407	Tarlac	rail junction	15.49	120.59	M-PHL-TAR	—	nature-supported — plain crossroads; provincial seat; the north line and the Agno line's midpoint	Taruraka	LR_vocab_geographic.md:1197	yes
+M-P-408	Lucena	port	13.94	121.62	M-PHL-TAY	—	nature-supported — Tayabas bay port; provincial seat; Bicol line station			yes
+M-P-409	Olongapo	naval town	14.83	120.28	M-PHL-ZMB	—	Spanish naval station (1884–85, inside the Spanish period — allowed by the Sarona exception); grew in Age 9 as the Mikanakai capital-dock city (1937–40)	Oronaho	LR_vocab_geographic.md:1190	yes
+M-P-410	Subic	port	14.88	120.23	M-PHL-ZMB	—	nature-supported — the old bay town; grew in Age 9 with the Redondo merchant yard across the bay			yes
+M-P-411	Iba	market town	15.33	119.98	M-PHL-ZMB	—	river bank — coast town; provincial seat			yes
+M-P-412	Santa Cruz (Zambales; with Acoje)	mine town	15.77	119.91	M-PHL-ZMB	—	nature-supported — coast town; Age 9 the Acoje chromite mine (inland, ~6 km)	Akohe	LR_vocab_geographic.md:1158	yes
+M-P-413	— (Coto chromite mine town)	mine town	15.60	120.05	M-PHL-ZMB	—	Hona-founded 1934–36 — the Coto refractory-chromite company town with Tikeroa's refractory-brick works; the real Coto camp held only miners; Masinloc (~12 km) ships the ore	Kotemori	LR_vocab_geographic.md:1180	yes — Hona-founded, no real town (map 1940, 2026-10-15)
+M-P-414	Simanggang	river port	1.24	111.46	M-SWK-2	—	Iban river market (Rule-1: the Brooke fort of 1864 does not occur)			yes
+M-P-415	Sibu	river port	2.30	111.82	M-SWK-3	—	Rejang river port (Chinese settlers under Maruna's licence, not Brooke's 1901 scheme)			yes
+M-P-416	Limbang	river port	4.75	115.01	M-SWK-5	—	Huma's river town (no Brooke annexation)			yes
+M-P-417	Hsinchu	industrial city	24.80	120.97	M-TWN-HSZ	—	ancient base — the walled Zhuqian town; Hakka-majority industrial (TEI_11)			yes
+M-P-418	Gongguan (Chuhuangkeng)	oil town	24.48	120.95	M-TWN-HSZ	—	nature-supported — oil seeps worked from 1861; the House's first modern well 1903			yes
+M-P-419	Hualien	port	23.98	121.60	M-TWN-HUA	—	nature-supported — the east-coast Han settlement (1851); Rule-1 note: the Japanese development and emigrant villages never happen — smaller than real			yes
+M-P-420	Takau (Kaohsiung)	port	22.62	120.30	M-TWN-KHH	—	nature-supported — the southern lagoon harbour; Kaohsiung → Takau (the 1920 Japanese rename never happens)	Takau	LR_vocab_geographic.md:746	yes
+M-P-421	Qiaotou	mill town	22.76	120.31	M-TWN-KHH	—	nature-supported — sugar-plain village; the central (1901)			yes
+M-P-422	Pingtung	market town	22.67	120.49	M-TWN-KHH	—	river bank — Ahau plain town; the southern air base and the Gaoping bridge			yes
+M-P-423	Makung (Penghu)	naval town	23.57	119.58	M-TWN-PEN	—	ancient base — the Penghu harbour town			yes
+M-P-424	Chiayi	market town	23.48	120.45	M-TWN-TNN	—	ancient base — the walled Zhuluo town; timber and rice			yes
+M-P-425	Taipei	capital	25.05	121.53	M-TWN-TPE	—	nature-supported — the Taipei basin towns (Bangka, Twatutia); the House's modern administrative capital	Taipei	TEI_11_Tungning.md:162	yes
+M-P-426	Ruifang	mine town	25.11	121.81	M-TWN-TPE	—	nature-supported — gold and coal valley town			yes
+M-P-427	Tamsui	port	25.17	121.44	M-TWN-TPE	—	river bank — the old river-mouth treaty port (1860)			yes
+M-P-428	Yilan	market town	24.75	121.75	M-TWN-TPE	—	river bank — the Lanyang plain town			yes
+M-P-429	Taitung	port	22.76	121.14	M-TWN-TTT	—	nature-supported — Beinan plain town (Qing 1888)			yes
+M-P-430	Taichung	market town	24.14	120.68	M-TWN-TXG	—	nature-supported — central plain town; the Lim Si seat	Taichung	TEI_11_Tungning.md:166	yes
+M-P-431	Changhua	market town	24.08	120.54	M-TWN-TXG	—	ancient base — the old walled county town			yes
+M-P-432	Yuchi (Sun Moon Lake)	dam town	23.87	120.92	M-TWN-TXG	—	nature-supported — lake village; the hydro scheme's town			yes
+M-P-433	Ershui	rail junction	23.81	120.62	M-TWN-TXG	—	river bank — Zhuoshui crossing town on the west-coast trunk			yes

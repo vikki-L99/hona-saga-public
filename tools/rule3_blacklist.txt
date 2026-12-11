@@ -1,0 +1,296 @@
+# RULE 3 BLACKLIST — real Japanese words that are ALSO legal Honanuma shapes.
+#
+# WHY THIS FILE EXISTS
+#   coin.py checked structure (no /l/, no clusters, legal codas) but never checked
+#   MEANING-SPACE. On 2026-09-30, generating a word for "stone", it proposed `Kami`
+#   — real Japanese 神 "god" / 紙 "paper" / 髪 "hair". CLAUDE.md §4 names Japanese
+#   drift as the saga's primary language failure mode; the validator had no way to see it.
+#
+#   LR_naming.md: "A ban that is not in the validator will be regenerated within the week."
+#
+# WHAT BELONGS HERE
+#   A real Japanese word that a Hona speaker could pronounce — i.e. it survives the
+#   Honanuma phonotactics (no l, p, ng, sh, ts, f, v, q, x; no clusters). Long or
+#   Japanese-only shapes (hidari, hoshi, tsuki) are filtered out by the sound laws
+#   already and do not need listing.
+#
+# WHAT DOES NOT BELONG HERE
+#   - A coincidental resemblance that is NOT a real Japanese word.
+#   - A word the author has DELIBERATELY collided (see `Saka` "sin", author-chosen
+#     2026-09-29 — a false friend, not drift). Deliberate collisions go in canon with
+#     a clause, never in this file.
+#   - Mori, Kura, Giko and other LOCKED Honanuma forms. Legacy canon is not re-judged
+#     here; §5a governs that.
+#
+# THE TEST (CLAUDE.md §4): reject a real Japanese word used with its real Japanese
+# meaning. A shape that merely sounds Japanese is fine — Hona is a Sinosphere-family
+# language and is SUPPOSED to sound like one.
+#
+# GROWING THIS LIST IS PERMANENT WORK, not a phase. Add to it whenever one slips past.
+
+# ── the body ──
+me          # eye
+te          # hand
+kuchi       # mouth
+kao         # face
+atama       # head
+ashi        # foot / leg
+ude         # arm
+yubi        # finger
+kubi        # neck
+senaka      # back
+onaka       # belly
+ha          # tooth
+kami        # hair (also 神 god, 紙 paper) — the one that slipped through
+hada        # skin
+chi         # blood
+hone        # bone
+mimi        # ear
+mune        # chest
+nodo        # throat
+kokoro      # heart / mind
+inochi      # life
+
+# ── substance & nature ──
+ishi        # stone
+suna        # sand
+kin         # gold
+gin         # silver
+hai         # ash
+doro        # mud
+kori        # ice
+mizu        # water
+yama        # mountain
+umi         # sea
+sora        # sky
+kumo        # cloud / spider
+ame         # rain
+kaze        # wind
+ki          # tree
+hi          # fire / day
+tsuchi      # earth
+mori        # forest — ⚠ collides with the LOCKED Honanuma *Mori* "city"; legacy stays (§5a)
+
+# ── living things ──
+neko        # cat
+inu         # dog
+tori        # bird
+sakana      # fish
+mushi       # insect
+uma         # horse
+ushi        # cow
+niku        # meat
+kome        # rice
+sake        # rice wine
+hana        # flower / nose
+
+# ── people & kin ──
+hito        # person
+otoko       # man
+onna        # woman
+ko          # child
+haha        # mother
+chichi      # father
+ani         # elder brother
+ane         # elder sister
+tomo        # friend
+kimi        # you (familiar)
+kami        # (see above)
+
+# ── mind & speech ──
+koe         # voice
+namae       # name
+kotoba      # word / language
+yume        # dream
+omoi        # thought / feeling
+kimochi     # feeling
+koto        # thing (abstract)
+mono        # thing (concrete)
+hanashi     # story
+
+# ── place, time, direction ──
+kuni        # country
+michi       # road
+ie          # house
+heya        # room
+mado        # window
+naka        # inside
+soto        # outside
+ue          # up
+migi        # right
+kita        # north
+koko        # here
+soko        # there
+doko        # where
+ima         # now
+mae         # before / front
+ato         # after
+asa         # morning
+yoru        # night
+toshi       # year
+toki        # time
+
+# ── qualities ──
+kurai       # dark
+atsui       # hot
+samui       # cold
+furui       # old
+warui       # bad
+nagai       # long
+ooi         # many
+yowai       # weak
+fukai       # deep
+chikai      # near
+tooi        # far
+hayai       # fast
+osoi        # slow
+kirei       # pretty / clean
+omoi        # heavy (also thought)
+
+# ── everyday objects ──
+hon         # book
+tama        # ball / jewel
+kagi        # key
+doa         # door
+isu         # chair
+kasa        # umbrella
+kutsu       # shoe
+tokei       # clock
+denwa       # telephone
+kuruma      # car
+kane        # money / metal
+mise        # shop
+
+# ── ADDED 2026-09-30, second pass: spotted in the generator's own output while
+#    picking the Substance/Body tranche. Every one was a legal Hona shape.
+taro        # 太郎 — the archetypal male given name (already author-banned in LR_vocab_core)
+sama        # 様 — the high honorific
+aku         # 悪 — evil
+nuno        # 布 — cloth
+hime        # 姫 — princess
+neru        # 寝る — to sleep
+mesu        # 雌 — female (of an animal)
+samu        # 寒 — cold (samui)
+kimo        # 肝 — liver
+hato        # 鳩 — pigeon
+momi        # 樅 fir / 揉み kneading
+ema         # 絵馬 — votive tablet
+kiso        # 木曽 — a major place-name
+miho        # 美保 / 美穂 — a very common given name
+rome        # not Japanese, but Rome — a Rule 2 real-world name
+sami        # not Japanese, but the Sámi — a real people
+nike        # not Japanese, but a global brand and a Greek goddess
+
+# ── ADDED 2026-09-30, third pass (Substance/Body tranche). The list grows every
+#    time the generator runs; that is the permanent process, not a phase.
+kama        # 釜 pot / 鎌 sickle
+uta         # 歌 song
+take        # 竹 bamboo — (the old Hona 'Dake' was retired 2026-10-11 → waku; see below)
+imo         # 芋 tuber
+mame        # 豆 bean
+moti        # 餅 mochi
+hama        # 浜 beach
+hari        # 針 needle
+nara        # 奈良 — a major place-name
+toro        # とろ / 土呂 — common
+aso         # 阿蘇 — a major place-name
+tate        # 盾 shield / 縦 vertical
+riki        # 力 strength
+kusi        # 串 skewer / 櫛 comb
+suso        # 裾 hem
+uro         # うろ hollow
+niho        # 匂 scent / 日本 Nihon
+ate         # 当て aim
+ina         # 稲 rice-plant
+rusu        # 留守 absence
+soro        # そろ
+# not Japanese, but still collisions worth banning:
+mani        # Sanskrit मणि "jewel" — Indo-stratum clash
+naso        # Latin/Italian "nose" — and we were coining the word for nose
+note        # English
+meso        # Greek combining form
+
+# ══ BURMESE — §5c, not Rule 3 ══════════════════════════════════════════════
+# Rule 3 is about JAPANESE. This block exists for a different rule: §5c says
+# Honanuma has NO SOURCE LANGUAGE, so a coining that a Burmese speaker HEARS as
+# Burmese is a §5c failure even though it breaks no sound law.
+#
+# ⚠ THE AUTHOR IS A NATIVE BURMESE SPEAKER AND IS THE DETECTOR HERE. The tool cannot
+# hear this; she can. Every entry below was caught by her ear, not by a check.
+# When she flags one, add it — that is the ban-list discipline (LR_naming).
+berore      # ← ဘယ်လောက် be-lauk "how much" — flagged 2026-09-30, replaced by Ēsare
+beromo      # same root — replaced by Ēsamo
+bero        # the shared stem; keep the whole family out
+mamu        # heard as the Burmese term for Indians — author's ear, 2026-09-30 (§5c)
+marmu       # same shape
+
+# ── ADDED 2026-09-30, prestige word-family pass ──
+miko        # 巫女 shrine maiden — and `Mīko` is audibly the same
+sonoko      # a common Japanese given name
+nomu        # 飲む to drink — the corpus root Nomu 'shore' (LR_vocab_core §12g) stays inside compounds (Hinnomu); bare, never (corporations K0, 2026-10-16)
+toko        # 床 floor / bed
+# non-Japanese collisions caught in the same batch:
+sri         # Sanskrit श्री — the pan-SEA prestige title (Sri Lanka, Seri, Siri)
+suri        # same, and the corpus already has `Suri` = winter
+sati        # Sanskrit सती — widow-immolation; never use
+kuma        # 熊 bear / Sanskrit Kumar
+
+# ── ADDED 2026-09-30, era-1 timeline council. Passed every structural check and
+#    came out of the generator looking like a clean Hona shape.
+noren       # 暖簾 — the shop-curtain; ubiquitous in Japan
+# ── ADDED 2026-10-02, language clean-up pass. Carried inside the old empire-name *Kurarenmei* (re-coined → Kuraren).
+renmei      # 連盟 — league, federation
+
+# ── ADDED 2026-10-05, Age 9 sitting (guardian V3). Both came out of a council option list
+#    as clean Hona shapes. Exact-shape bans: the canon core word `Mutū` (long ū, "prosperity
+#    (archaic)", LR_vocab_core) normalizes to `mutuu` and is NOT touched by this line.
+donimo      # どうにも dōnimo — "no matter how; somehow"; offered in a name option list
+doonimo     # the same word written with its long ō (Dōnimo, the council's own spelling)
+mutu        # 陸奥 Mutsu, the IJN battleship of this era (Mutsu); offered as an alternate name for the servant line
+
+# ── ADDED 2026-10-11, sweep batch 1 (author rulings 2026-10-11). Each was live in canon with its
+#    real Japanese meaning (or in the same field); all re-coined by author pick the same day.
+iki         # 生き(る) — to live; was the Hona verb "live" (→ Hokī)
+iku         # 逝く — to die; was the Hona verb "die" (→ Tomuro)
+dake        # 竹 take in compound form (-dake) — bamboo; also だけ "only"; was the Hona "bamboo" (→ waku)
+takenoko    # 筍 — bamboo shoot; the pair to `take` / `dake`
+waka        # 和歌 — the classical poetic form; was the Hona shadow-play name (→ Rebosa)
+
+# --- added 2026-10-14 (tool upkeep; words found offered by coin.py or by councils 2026-10-12..14; 0 canon hits each) ---
+kare        # 彼 "he" / 枯れ "withered"
+nama        # 生 "raw"
+utai        # 謡 Noh chant
+senbu       # 宣撫 "pacification" (the army's wartime propaganda units)
+omura       # 大村 — place and surname
+kusuri      # 薬 "medicine"
+narabi      # 並び "a row"
+kodane      # 子種 "offspring, seed"
+sudare      # 簾 bamboo blind
+oboe        # 覚え "memory"
+hotaru      # 蛍 "firefly"
+gedo        # 外道 "heretic"
+soren       # ソ連 "the Soviet Union"
+osen        # 汚染 "pollution"
+kosa        # 黄砂 "yellow dust"
+esu         # エス "S"; 1930s slang
+huro        # 風呂 furo "bath" (Hona h- for f-)
+gohan       # ご飯 "rice, meal" (already retired from Hona; LR_vocab_exile)
+giri        # 義理 "duty, obligation"
+gero        # 下呂; slang "vomit"
+kuso        # 糞 "dung" (an expletive)
+koma        # 駒 "piece, colt"
+miso        # 味噌
+kaki        # 柿 "persimmon" / 牡蠣 "oyster"
+sagi        # 詐欺 "fraud" / 鷺 "heron"
+daigo       # 醍醐
+hosa        # 補佐 "aide"
+koinu       # 子犬 "puppy"
+hade        # 派手 "flashy"
+tabi        # 旅 "journey" / 足袋 split-toe socks
+ebi         # 海老 "shrimp"
+
+# ── names batch 2 (author 2026-10-14) ──
+erai        # 偉い "great, eminent" — blocks NEW coinings only; the canon pool name Erai (LR_naming) is untouched: validate_corpus checks canon with rule3=set()
+maru        # 丸, the Japanese ship-name element (LR_vocab_other: borrowing it for a Hona ship is drift)
+# ── people and learning (2026-10-30) ──
+komaru      # 困る "to be troubled" — found as Koeda's family name; re-coined Sarenaho (ledger: people-and-learning deploy)

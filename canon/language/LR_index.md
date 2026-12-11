@@ -1,0 +1,1752 @@
+---
+FILE: LR_index.md
+FOLDER: LANGUAGE/
+ROLE: Sub-index for LANGUAGE — Honanuma reference split by phonology / grammar / vocab strata
+LAST_UPDATED: 2026-12-05
+CHANGELOG: |-
+  - 2026-11-21 [THE EMPRESS'S GUARD — AUTHOR GO]: Diho, Dōme: inner-detail men of the Empress's guard (her rulings of 21 Nov 05:12–06:14, work/held_2026-11-21/piece4_rulings_guard.md; her go 18:51 "Proceed.") ‖ 2026-11-22 [KAISA MI — AUTHOR GO]: indexed Kaisa Mi, the Great Hull's yard name (replaces "Caisson 1") (her pick 22 Nov 11:53: "Kaisa Mi seems good. I will go with that.") ‖ 2026-11-25 [THE WORLD'S TABLES 1890–1936 — AUTHOR GO]: Hadoreno's family name Hiku (W72). (her go 22 Nov 20:34, "Good. Proceed to the next year.", and 25 Nov 17:51, "Good to me. Proceed." — every ★ in work/held_2026-11-22/piece5_1937H1/FOR_HER_worlds_tables_1890_1936.md, its 72 questions as recommended; W1 by her pick of 25 Nov 2026, "Signed, no white till 1936") ‖ 2026-11-26 [THE GREAT HULL AND THE UNWATCHED YEARS — AUTHOR GO]: registered **Mamokinita** (the Unwatched Years → LR_vocab_governance) and **Nakoranta** (the Sky Dragons, the class nickname → LR_vocab_military), 2026-11-26 (her go 26 Nov 18:17, "Now proceed with your recommendations" — every ★ of work/held_2026-11-22/great_hull/FOR_HER_great_hull.md as recommended, the treaty note superseded by her 26 Nov "Good" (no note at all); her card picks of 25–26 Nov; the chair's ★ of 26 Nov evening) ‖ 2026-11-29 [AIRCRAFT IDENTITY, PHASE 1 — AUTHOR GO]: indexed the 14 new aircraft-name forms: Batenaru, Godegonu, Guruhu, Hodemen, Hūnega, Jōsoka, Kitiri, Kōrumo, Kuwōen, Tehasae, Tisuka, Toguru, Tubutu, Uruboka (her go 29 Nov 03:53, "I will go with your recommendations … Proceed everything that remained" — every ★ of the equipment page and the seat files, work/held_2026-11-29/aircraft/) ‖ 2026-12-02 [NAMES BATCH 7 — her go of 2 Dec 20:27] indexed Daibohoi, Daihawan, Hōhika, Mihu Kunai (each under its letter). Kourati (Hiku Kourati, P3-1396) indexed under K. ‖ 2026-12-03 [FIRMS ABROAD + GERMAN JOINT PROJECTS — HER GO 3 DEC 15:01]: indexed the 29 people of the firms abroad (by given name, with the meaning) and the company name Horuden (Madasa Horuden); the *Rukahu* a Jikomachu collier ‖ 2026-12-04 [PIECE 12 — JULY–DECEMBER 1940 — HER GO 4 DEC 14:06]: locked terms gain Amesura, Kuiraki, Kadehu, Rehitunai, Ruwetiko, Saitomene, Torerehi, Yanotari (her go 4 Dec 2026, 14:06, "Yes, do that. And proceed with your recommendations for the other questions." — every ★ of work/held_2026-12-03/piece12_1940H2/FOR_HER_1940_H2.md; its §11 questions as answered in work/held_2026-12-04/decisions_2026-12-04.md §A) ‖ 2026-12-04 [NAME MEANINGS, BATCH 1 — HER GO 4 DEC 14:06]: indexed the 18 people of name meanings batch 1 who had no row (Honara … Sumedana), Runōre (heir and house), Ohimtu, Ruwosa, Hira, and the major clans Hiku, Erawa, Maruna and the Mika, each with its meaning (her go 4 Dec 2026, 14:06, "Yes, do that. And proceed with your recommendations for the other questions." — every ★ of work/held_2026-12-03/name_meanings/BATCH1.md; its ten questions as answered in work/held_2026-12-04/decisions_2026-12-04.md §C) ‖ 2026-12-05 [PIECE 13 — JANUARY–JUNE 1941 — HER GO 5 DEC 06:18]: indexed Kainedo, Rakimu, Rukedan, Taneruse, Tōrohen and Tumiwa (the ship) (her go 5 Dec 2026, 06:18, "Go" — every ★ of work/held_2026-12-05/piece13_1941H1/FOR_HER_1941_H1.md, its five critical items and the items decided under her go of 5 Dec 05:06)
+  - 2026-11-21 [THE GREAT HULL, THE IRON MONSOON AND THE PARATROOPS — AUTHOR GO]: indexed Garande Kunai, Huraire, Kunai Girakai, Nakoramei (the ship's name), Oronaho Hinrekai, Tuhe Buno (her go 21 Nov 02:06: "Ok. Proceed."; every ★ in the two reading files and the patch plan accepted).
+  - 2026-11-19 [THE REGIONAL TONGUES — AUTHOR RULING AND GO]: Kasenuma and Nantanuma point to LR_diachronic § The regional tongues (Etomi's school standard); the sea tongue.
+  - 2026-11-19 [THE PROVINCE SWEEP — AUTHOR GO]: Rīdobo Mori (was Hama Mori); Yukotaya Mori (two words).
+  - 2026-11-17 [THE NAMING PASS — AUTHOR GO]: indexed the kit's soldiers' names in LR_vocab_military: Kanune, Koneseka, Nano (nickname), Neda (nickname), Nimihu, Semeti, Serose, Tikito.
+  - 2026-11-14 [THE ELITE WEB — AUTHOR GO]: lane EWa: Asendi's gloss — a Mone by birth, the widow of a cousin of a Mone cadet line (the chair's ruling R6).
+  - 2026-11-11 [CORPORATIONS K8 — SHIPPING AND SHIPBUILDING — AUTHOR GO]: the LR_vocab_military line gains the merchant ships of 1931–41 and the lines' fields of names (corporations K8).
+  - 2026-11-05 [EUSEMOKA AND ONE CITE — AUTHOR GO]: EuMihoKo → Eusemoka
+  - 2026-10-30 [CORPORATIONS KS — THE STATE ARSENALS — AUTHOR GO]: corporations KS: EuMihoKo / Miko → EuMihoKo / Semoka (Semoka replaced Miko, 2026-10-30).
+  - 2026-10-30 [BATCH 8 + CHINA + REGISTER PASS — AUTHOR GO]: (her go 2026-10-30 16:51, every ★ accepted): indexed **Dāsase** (the sword cord; register pass, SPEC_regpass §3) → LR_vocab_military; the Niden Sogi entry notes the 1935 ruling (§0); batch 8's Hona names at the end of their letters (MERGED_batch8 §4: Ganedaru, Hōmiru, Kesahinu, Mōtena, Rikēna, Semudo, Teiro → LR_vocab_cultural; the family name Makanu → LR_naming, LR_vocab_cultural).
+  - 2026-10-30 [PEOPLE AND LEARNING — AUTHOR GO]: indexed the people-and-learning deploy at the end of each letter — in LR_vocab_cultural the 60 new persons (by given name, with the full name: the 14 athletes and 12 screen people of §49, the Hona-Americans with their American forms; the Union Office's Ruwatuna Namaire; the 33 great minds) and the 18 family names; in LR_vocab_governance the Union Office words (Nankanten, Odeso, Henko Odeso, Nankan Odeso), university *Gisēna*, college *Orumi*, the screen and radio firms (Ronbe, Goumera, Kanbeto, Sēteba, Sēnemeru, Mōnehu) and **Asozu Koku** (Foreign Affairs; the Tarimei Koku entry marked an alternative); Otanisa and Renēsuna the crown's envoys; Tenamatu + head of the Union Office.
+  - 2026-10-30 [COINING 3 + CONFERENCES — AUTHOR GO]: indexed coining round 3 (her go 2026-10-30 06:35) at the end of each letter — in LR_vocab_governance the office kit (Netuda, Rekino), the eleven ministries (Finance = Henko Dakuso), the court offices (Humenō Sogi, Humenō Kau, Henkoto Radaiha), Tōsosa Kau, Tei Sogi, the Plan Rariren and its bodies, Hedōme (the Rubber Table); in LR_vocab_other Rekino, Humenō, Radaiha, Rihaisa and the five new nicknames; in LR_vocab_geographic the seventeen works' dedication names; the Niden Tori entry gains its lore English; the -sogi, -Hei and -kau morpheme lines gain the new compounds. Then [COINING 3 — THE POLICE SET, AUTHOR GO 06:57]: the police set (MERGED_coin §2f) indexed at the end of each letter — in LR_vocab_governance Hunri Kogu, Hunrida, Hosekesu, Hokunetuda, Inbunjun Hunri, Kijun Hunri, Mongi Merobe, Mongi Hunri, Nirahe Merobe, Ridahe, Sinkamori Hunri, Tarakuna Hunri, Tei Hunri; in LR_vocab_other Hunri, Nirahe, Ridahe; *Tararuko* entered as retired; the Netuda entry and the -da morpheme line updated; the governance stratum line names the police.
+  - 2026-10-30 [WHO'S WHO BATCH 7 — THE NOBLES — AUTHOR GO]: indexed the who's who's batch 7 in LR_vocab_cultural — the 34 new persons (by given name, with the full name: the great houses' heirs, deputies, daughters and trust chairs; Sinka Komasena; Tungning's Hairan Gaime and Hatari Ehuranade) and the submission-names Kononai and Nonenai; **Hainan Giko → Hainako Giko** (the ⚑ real-name flag closed).
+  - 2026-10-30 [HONOURS DEPLOY — AUTHOR GO]: honours deploy (seat_C_design §8; her go 2026-10-30 01:10): indexed the thirteen award names in LR_vocab_military § Awards and decorations (Hamrese, Hirito, Heturi, Sēbokema, Sēnemu, Kasenu, Irutiru, Nohesō, Rīdanohe, Asonrīda, Emoren, Ihōhiku, Mekeno), each at the end of its letter, with its two alternatives named; the LR_vocab_military file line notes the new section.
+  - 2026-10-30 [WHO'S WHO BATCH 5 DEPLOY — AUTHOR GO]: indexed the who's who's batch 5 in LR_vocab_cultural — the 206 persons (by given name, with the full name; the forces of 1935–41, the eleven of 1925, the officers abroad, and the labour-battalion survivor Ruwanai Gurane) and the 69 new family names — at the end of each letter
+  - 2026-10-29 [WHO'S WHO BATCH 6 DEPLOY — AUTHOR GO]: indexed the who's who's batch 6 in LR_vocab_cultural — the 108 persons (by given name, with the full name; the robe-names Gunarata, Sobitara, Ariyawasa) and the 7 family names (Senōbade, Ōyan, Onaruke, Bunraso, Teihan, Moisan, Utenōra) — at the end of each letter
+  - 2026-10-29 [WHO'S WHO + DISCUSSIONS DEPLOY — AUTHOR GO]: indexed the who's who's words in LR_vocab_cultural — the 120 persons (by given name, with the full name), the 20 family and house names and Anrehi's robe-name Sanamita — at the end of each letter; the Seven-Year Plan's five persons (2026-10-28), which had not been indexed; the family-name entries rewritten to LR_naming's 1884 stock (the struck v1 names marked), and new entries for the renamed/attainted/struck-house rule and the name-only words -nai / -mi.
+  - 2026-10-28 [ARMY DEPLOY — AUTHOR GO]: indexed the army deploy's words — in LR_vocab_military the army's persons and the house names the army chunks carry, and the army's chancery name Henko Jungorasa; in LR_vocab_cultural the side councils' seven persons (Kodemina, Henuba, Hōrade, Hadoreno, Mehiru, Mukena, Kemarodu) and the event name Sōmeira — 58 entries at the end of each letter; the LR_vocab_military file line updated. the Marine Department named as MIL_structure has it: the Levy Office's from January 1881, the War Ministry's from mid-1881 to 1886 (was 'the War Ministry's' from Jan 1881, before the Ministry existed)
+  - 2026-10-23 [NAVY DEPLOY — AUTHOR GO]: indexed the navy deploy's words in LR_vocab_military: the six persons (Arehina, Dubasa, Hēnodu, Munire, Rugane, Senodari), Sahū (accepted) and the ship names of 1846–1941
+  - 2026-10-23 [NAVY NAMES PACK — AUTHOR GO]: the HIMS prefix retired — ship names carry no prefix (abroad the Imperial Horenese Navy, IHN); the navy's British-style titles replaced by German-style ones — the Chief of the Admiralty (1886–1935), the Commander-in-Chief of the Navy (from 1935), the Admiralty Council (was the Admiralty Board), the Naval War Staff (was the Naval Staff), the office chiefs (were the Second–Fifth Lords and the Accountant-General); the Henkowa class is four armoured-deck carriers, the wartime carriers a new wooden-deck class
+  - 2026-10-14 [NAMES BATCH 2 — AUTHOR GO]: Daiko → Deiko and its compounds; Daiten → Deiten; Daitai → Deitai; the Dei- entry lists the applied re-forms; Honmadai → Honmadei; Daigan → Sotuhe; Sukowai Mira → Sukowā Mira; Tanawai → Tanarasa; the Wai suffix entry → -sogi (Henkosogi the Chancellor, Deisogi, Niden Sogi); Hodara → Merobe (one entry, ship's and ministry's); Mudan → Mudoi; new entries Basu Tora (the Bashi Channel) and Henkosogi; moved entries re-sorted (author rulings 2026-10-14; held doc names_batch2_held_2026-10-14).
+  - 2026-10-14 [MILITARY FRESH-START DEPLOY — AUTHOR GO]: indexed the fresh start's military words (the forces' and services' names; the army, navy and old-Air-Force ranks; the units; the navy's marks and trades; the air units and badges; the field clips and nicknames; Nuoraidā; the state symbols Hamrei / Adēra / Mautiko / Sēboi / Hensēboi; Emau 'sea'; Wunin) — new entries at the end of each letter, a new § J; productive morphemes -jun, Rena-, the rank prefixes, Dei-; Hin- marked archaic; Euska → Euka; Nokata Da → Nokatada; the Hohen family indexed as RETIRED; the LR_vocab_military file line updated.
+  - 2026-10-11 [SWEEP BATCH 8 — NAMES OF THE REALM — author rulings 2026-10-11]: Mirarenese → Horen / Horenese (ruling 2); the Kuranamei / Kurarenmei entry and the state-name sequence (ruling 3).
+  - 2026-10-11 [SWEEP BATCH 7 — CULTURE AND RELIGION — author rulings 2026-10-11]: L5-22 retired 'Era 0.A' → Age 1 (the Drum Age) in the Tokun-stratum heading.
+  - 2026-10-11 [SWEEP BATCH 6 — GEOGRAPHY — author rulings 2026-10-11]: the Miraren entry: 'historical kingdom name' dropped (the realm's name only from 1935).
+  - 2026-10-11 [SWEEP BATCH 5 — TIMELINE AGES 1–8 — author rulings 2026-10-11]: Hesunda-to 'nearly four centuries' → three and a half centuries (author ★).
+  - 2026-10-11 [SWEEP BATCH 2 — CONTROL LAYER — author go]: frontmatter field syntax fixed (the changelog lines sat under LAST_UPDATED with no CHANGELOG key); COVERS_FILES 19 → 20 (LR_glossary counted).
+  - 2026-10-11 [SWEEP BATCH 1 — LANGUAGE AUTHORITY — author rulings 2026-10-11]: renames indexed: Inbuno, Kohau, Waku/Wakuren (Dake/Dakeno retired), Niden/Niden Tori, Henko Niden, Kura Niden (Nantai retired; Nantai Wai waits on -wai); Tokun stratum 'Burmese-folk' → native; Kyo/Kyotai legal archaic survivals; exile list zaoru → Charu Oru; the religious line's raw Pali marked ⏳ to Honanize; the 2026-10-02 Rihedai lines annotated (deployed as Rōsume).
+  - 2026-10-09 [STEP 3 — MODERATE BUILD — AUTHOR GO]: indexed the SPEC §B names coined under author delegation — **Haina Kunai**, **the Enōda field**, **Rukahu**, **dusuna** / **Jikomachu Dusuna**; 'Hainan Giko' flagged for names batch 2
+  - 2026-10-09 [AGE 9b — HONARA'S REIGN 1935–41 + THE ROAD TO SAUKAI — AUTHOR GO]: indexed **Samomori** (Tsamomori retired), **Nirure** (Marmia retired), **Henmokimu** (Empress Gaze), the five party names (**Hakinre**, **Tuhere**, **Kasekehu**, **Hinnomu**, **Tuhemigu**) and the chambers' English lore names; the Age 9b held reign names wait in PENDING_coinings (AGE 9b block).
+  - 2026-10-05 [AGE 9 — THE RECKONING — AUTHOR GO]: Nankan now Tungning (1860) and the Kingdom of Ceylon (1917); Hona Haikoku (the Republic, 1930–33) indexed, Henkohai retired; the Age 9 ★ names wait in PENDING_coinings (Age 9 block) — pending-pick notes in LR_vocab_geographic (Ōmana, Sēso, Nehokai, Neho Kunai, Hukoru); the Strait Station English; Gikokai parked (the Senate in thirds).
+  - 2026-10-02 [KETA 5 — HERUNA KETA REBUILT BY COUNCIL]: Henda → `Hemora the Receiver` (the retired name kept as a struck pointer); Ehunda (the war of seasons, shared on the roll; Sehura his House from 1428); Eunara/Eunaru never a sea-empire. Keta 5's new coinings are not indexed (as Keta 3/4's were not).
+  - 2026-10-02 [KETA 4 — SOTOWA KETA REBUILT BY COUNCIL]: Iremori re-dated c.1060 (Sana humbled, not broken).
+  - 2026-10-02 [LANGUAGE CLEAN-UP PASS]: the Tonal and Loan-tone rows corrected to two pitch levels (`Soft` + rare `Medium`); syllable structure → (C)V(ː)(F); **`Hàmena` → `Hamena`** (the grave was a three-tone mark, not a 1940 spelling convention); Numena's taught hand marks only `Medium`; Kénmena's "never palm leaf" softened to the hand being formed on bamboo, wood and stone; `reiso` no longer called an aspirate fossil.
+  - 2026-10-02 [KETA 3 — MONE KETA REBUILT BY COUNCIL]: Narakota → `Kōhinma`, Sonahora → `Otaigudi`, the Honji Concord → `Nōharen` (retired pointers kept; new K/N/O entries); Menumi a character practice; Honban refused by the founding houses, not destroyed; Mone Giko row = the Mone dynasty, never a people.
+  - 2026-10-02 [AGE-REGISTER RENAMES — author go]: names re-coined under the new age-register rule (LR_diachronic, "How names reach 1940"; tools/coin.py --age): living words and 1940 labels to the modern chime, ancient names to 1–2 rough marks. 6 occurrence(s).
+  - 2026-10-02 [author rulings]: Tokai → Ebimru; the oath-death Sokai → Rihedai (deployed as Rōsume; Rihedai never deployed); the aesthetic Honasa → Tibeni; Maphora retired; Renada no longer white.
+  - 2026-10-02 [author ruling — homonym]: the oath-death *Sokai* (it collided with the House `Sokai`, root of Sokaitei) → **`Rihedai`**, 1 occurrence(s); the House keeps its name. (deployed as Rōsume; Rihedai never deployed)
+  - 2026-10-02 [author ruling — Tokai re-coined]: the Sisters' epithet *Tokai* (it echoed Japanese 東海 'eastern sea', Rule 3) → **`Ebimru`** ("those who barred the road"), 4 occurrence(s).
+  - 2026-10-01 [KETA 1+2 ENHANCEMENT — cross-file sweep]: **Honban** row: a register and language, not a script (written in characters; formed in Keta 2 over `Tibuto`).
+  - 2026-09-30 (Keta 1 council — V9: `Sotei` ← Pali *cetiya*, not Burmese *zedi*.)
+  - 2026-08-29 (SOUND REVAMP deployed): flipped the language to **tonal** — the "tonal-in-speech" index row RETIRED→RESTORED as 3 level pure-pitch tones, and the syllable-structure row updated to (C)(G)V(ː)(F) with light -k/-t codas; points to LR_phonology (now tonal, Korean-middle, syllable-timed, mora-timing retired). Companion flips in LR_grammar (#9) + LR_strata (loan-tones).
+  - 2026-08-01 (deep-foundation deploy): registered the manpower-state + holdouts batch — **Sonatai** (census-cadaster), **Rumato/Rumahai** (relocation charter/populations), **Rumakoku** (relocation commission; replaces *Honakoku*), **Meto** (cradle-decrees; ← *mwe*), **Namatae** (name-death rite; ← Pali *nāma*; status = locked *Toru*); **Mahona** ("not-Hona" internal-other; replaces *Enhona*), **Ronaika**/**Hobaika** (Tai-Kadai/Mon-Khmer holdouts; replaces *Sumeka*); and the **Ronahonma imperative** (political extension of the First-Loom myth). Alphabetical rows added below. (FR-side doctrine in FR_governance/CLANS_structure/FR_premodern/FR_supremacism/FR_tokun_cosmology.)
+  - 2026-07-29 (phonology-reconciliation pass — alphabetical index + file descriptions): executed the term-by-term reconciliation flagged in the 2026-07-03 revamp FOLLOW-UP — the retired sound-laws still listed as locked terms (No-G-Only-J, /g/-for-/j/, /r/-for-/y/, tonal-in-speech, /ts/, orthographic-depth, the A→E-law + kr/kl/pr/pl/tr-cluster phonotactics) are now marked RETIRED/grandfathered with pointers to LR_phonology (the authority: 18 consonants, hard /g/, A- free, J /dʒ/ & Ch /tʃ/ ordinary); the syllable-structure term corrected to (C)(G)V(N). Names, per-word glosses, and dated changelog history untouched.
+  - 2026-07-29 (vocab batch deploy + retired-party removal from LANGUAGE): registered the author-approved batch — geographic **Machu** (road/trunk route; /tʃ/ flag), **Sotan Mira** (Sittaung), **Nagaramori** (new Tei-unassigned city), the reserved **Koki** range (retired numeral); economic/financial **Banko** (bank), **Juhan** (exchange/bourse; Sinka Juhan); heritage/admin **Yoyamoru Koku** (Imperial Heritage Ministry), **Sejune** (research), **Hodara** (division/dept), **Morasu** (show/display), **Museru** (museum), **Jinzukeru** (unauthorized/forbidden); everyday/social **Hanma** (signature), **See/Sē** (medicine), **Heyo** (peace), **Surato** (temple), **Bunno** (drum ≠ *Buno* boat), **Hojuda** (magnate); military **Bū/Kaibū/Kaibū Hanma** (war-horn set); the **Ano** (modern)/**Anu** (archaic) "ancient" pair; number **9 = Ken**; and the WIP rulers **Gora** (Hasenda)/**Kamazara** (Hanura). Confirmed the renames **Jikou** (silk, ← retired *Giku*), **Juhan** (← "Bourse"), **Yunatei** (← *Runatei*). Removed the retired modern-party designation from LR_vocab_governance (6), LR_vocab_military (3), LR_vocab_cultural (1) — the modern arc reframed around a declining Republic. **Resolved 2026-07-29 (author ruling):** J (/dʒ/) and Ch (/tʃ/) admitted to the phonology (LR_phonology 16→18 consonants) — the j-/ch- coinings (Jikou, Juhan, Jinzukeru, Sejune, Hojuda, Machu, Jikomachu) are fully legal, no exception. New terms added to the alphabetical index below; the pending term-by-term reconciliation still applies.
+  - 2026-07-15 (Tokun cosmic expansion — new FR_tokun_ancients/_realms/_hell/_deathrealm/_weather): registered the Five Realms (**Nakoramei/Haimei/Kosomei/Hosomei**-**Nagare**/Rakukamei), the Ancient Ones (**Enanta/Gambira/Gambirasogi**), the death-system (**Rakun/Soradoru/Soranita/Manuka/Rukoza**; **Nita** year), Hell (**Kokanda/Hotada/Mukoza**), the fallen-angel cats (**Nakoza/Mirin/Nakozamirin**), guardian-spirits **Sonara** (retires **Saunhana**), and the sky-lexicon (**Mamia/Mamian/Naika/Mata/Rena/Tantai**; Mota locked). Japanese-drift fixes: Tenshoden→Enanta, Shoden→Gambira, Soradoshi→Soranita, mukai→Mukoza, Kyoko→Nakoza. Phonology: word-initial ng- retired for new coining. (LR_vocab_religious; alphabetical rows ride the pending reconciliation pass.)
+  - 2026-07-14 (Senaki Keta / the First Mongol Shock — new [[FR_coalition]]): registered the coalition coinings — **Taikan** (battle/fight, n.+v.; LR_vocab_military); the sub-era **Senaki Keta** (the Sworn Coalition) + the onomastics **Terenda / Menkora / Konada / Nohena / Yurena** + the China-names **Hanmai** (China) / **Kudanmai** (conquest-dynasty China) / **Kudahai** (the Mongols, folk exonym) + the script vocab **Mena / Hanmena / Hontomena** (LR_vocab_cultural); **Terunkai** (the iron coalition fortress) + **Sendura Nuorai** (the refusal-battle plain → the Sendura Nuorai Taikan) (LR_vocab_geographic); and the naming of the Cleaved Script = **Hontomena** (LR_script). The honoured Yuan commander **Töregei** is a real-world Mongol name (Rule 2, no vocab entry). (Alphabetical term-rows below ride the pending term-by-term reconciliation pass.)
+  - 2026-07-03 (LANGUAGE REVAMP — locked): the Honanuma language was systematically rebuilt. Reference docs **LR_phonology / LR_grammar / LR_registers / LR_coining_law / LR_diachronic** replaced with the new system; NEW files **LR_verbs**, **LR_vocab_core**, **LR_vocab_exile**. Retired as live rules (now historical, grandfathered in old proper names, re-pronounced): No-G-Only-J (g is now a hard /g/), the absolute A→E law (a- now free), /r/-for-/y/, the kr/kl/pr/pl/tr onset clusters, stop/liquid codas, /ts/ stratum, tonal-in-speech (now non-tonal), orthographic-depth. New grammar gap-fills: passive **-han**, causative **-sei**, modality **Nana**/**Yakaei**/**Sakaei**, universal plural **-mo**, we **Kakomo**/**Amamo**, demonstratives **Di/Ho/Dima/Homa**, comparison **Samo**, relative **-re**, WH **Edore**/**Ēsamo**. Retired words: soka→**Sauna**, rokai→**Koena**, gohan→**asarumi**, ship Tsinbuno→**Shinbu/Taibuno/Buno**; new **Senē** (modern "love") beside reiso. **FOLLOW-UP (parking-grade):** the alphabetical term-index below still lists retired rules (No-G-Only-J, tonal-in-speech, /r/-for-/y/, /ts/, orthographic-depth, A→E-as-law, old numbers Mi/Gi/Ho…) — a full term-by-term reconciliation pass is pending. 2026-06-27 (era-6 Cleansing coinings): registered the Cleansing lexicon — **Emasuru/Amasuru** (Muslims; LR_vocab_cultural, twin of Hima, A-/E- charged/neutral doublet), **Tamahora**/**Tamahora Daiko**/**Tama Taetei**/**Saetaeta**/**Soka-taeta**/**Tama Suta**/**Ketai-hei**/**Sokahei** (LR_vocab_religious), **Sodaguha**/**Guhabu** (LR_vocab_military), **Kofa Saka** + the **Hosenda** affair with the Kofa two-wave chronology (LR_vocab_culinary), and the figure **Dāsa** (the just-king mahdi). See FR_sakantatei §6a. 2026-06-27 (Soka→Sora rename + faith-coinings): the sorrow-sense *Soka* renamed to **Sora** across 9 files (Sora Mira / Sorana / Mongi-sora / Sora Sotei), freeing *Soka* for "desecrate" (Sokai / Sokaitei / Sokana Giko / Hosokau / Eusoka retained, NOT renamed); coined the religion-word **Motoda** (→ *Moda-*) and the Western-adaptation faith-loan **Kirenteiken** (Christianity), with the Iberian / early-European-contact loan-stratum formalized in LR_strata; **Emasuru/Amasuru** (Muslims) deferred to the era-6 Cleansing council. 2026-06-27 (A→E flexibilized + Teika + moral/everyday vocab): the A→E law revised to a SOUND-rule with A-/E- spelling flexibility + the orthographic-depth principle (LR_phonology); Enko→archaic / Teika→modern tea; the moral/everyday batch registered in LR_vocab_other (Saka/Amo/Temo/Ketai/Saketu/Sora/Soka/Heto/Magi/Magiso/Sae/Toe/Taetei/Taeta/Eumaruko/Tararuko). 2026-06-26 (grammar→canon): LR_grammar Vietnamese→Burmese rewrite + the full v4 particle system; LR_phonology amendments (tonal-in-speech, -oi metal-niche, /sh/ rare-Sinic, no-initial-L + A-connector window); -no retired→genitive -re; in governance, the Henkowa-retcon (hasty Honara-era coinage) + the thin-court lore + address-titles Komomoru/Komoderu + the rally Henkowa Takomori (LR_grammar §11). 2026-06-26 (language deep-history + LR_coining_law NEW): added the Tabunuma→Hobanuma→Honanuma stratigraphy (LR_diachronic), the LR_coining_law doctrine file, and the figures Hobada/Sorada (LR_vocab_cultural); 2026-06-26 (Mone consolidation: indexed Sonahora, Menuseda, the Library of Menumori, and the Mone Fall episodes; + era #6 FR_sakantatei registration: indexed the Sakantatei place-names [Mekara, Sokarei Tora, Sendoa Tora, Hokumari, Hokmera Narrows, Hatamba], the figures [Monkara, Tenraka, Danara, Emira, Sengada, Hendara, Hemandu, Dōren, Hentaru, Hentoma, Bandari, Endu, Sēngi], the material-culture terms [Dake, Dakeno, Sehoda, Hosokau, Seketa, the doctrine of the unseen, the dual-mounted skirmisher, the Sea-Wall], and the exonyms [the Bamboo Warriors, the Drowned League]; prior: 2026-06-25 sub-Giko renames + era-6 gunpowder coinings)
+COVERS_FILES: 20 (11 reference docs incl. LR_glossary, LR_verbs and LR_coining_law + 9 vocabulary files; LR_verbs / LR_vocab_core / LR_vocab_exile added in the 2026-07-03 language revamp)
+---
+
+# LANGUAGE — Sub-Index
+
+Language Reference is split by *kind of canon*: phonology, grammar, naming, script, registers, strata, aesthetic, and diachronic are reference-doc style (rules); vocabulary is split by stratum (governance, geographic, military, culinary, religious, cultural, other) for fast term lookup.
+
+## Files in this folder
+
+### Reference docs (rules)
+
+- `LR_glossary.md` — **THE BRIDGE (CLAUDE.md §5e): every English term the lore uses ↔ its Hona word.** Lore is written in English; look up the Hona form here, and rename a Hona word in the language files only.
+- `LR_phonology.md` — phoneme inventory, syllable structure, phonotactic constraints, anti-drift architecture, retroactive/grandfathering rules (the RETIRED No-G-Only-J — hard /g/ is now the standard, old written-G names grandfathered; Mori Continuous Suffix; Sub-Giko Terminology Convention)
+- `LR_aesthetic.md` — sound aesthetic, morpheme aesthetic, 10 drift hazard zones, reject-vs-accept drift framework
+- `LR_grammar.md` — **head-final SOV architecture** (SOV / verb-final / postpositional / head-final), the full v4 particle system (pronouns, role particles, TAM, negation, modality, questions, classifiers), the register/drag system, the court no-pronoun rule, real-language-irregularity (2026-06-26 Vietnamese→Burmese rewrite)
+- `LR_strata.md` — six locked loanword strata, native root, the sea tongue (maritime regional dialect)
+- `LR_registers.md` — five registers, register interaction principles
+- `LR_naming.md` — name structure, royal/commoner spacing privilege, matrilineal element rule, locked v1 22-name family pool, kingdom-naming three-era principle, native root honorifics
+- `LR_script.md` — Cleaved Script: four-phase historical trajectory, visual aesthetic principles
+- `LR_diachronic.md` — **the Tabunuma → Hobanuma → Honanuma deep stratigraphy** (the cradle tongue; the Sinic-Dawn fusion "the valley tongue"; the Heruna standardization; the skeleton/body keystone; the valley→sky name-arc); Old/Middle/Modern forms, diachronic softening principle, Three Great Unifications framework, 16th-C Hohatei-Sokunatei split, Great Cleansing transformation, Cleansing-era renaming productive rule
+- `LR_coining_law.md` — **the coining doctrine** (2026-07-03 revamp): a-priori: sound-first, meaning-after, author-final; soft-spoken north star; the skeleton/body fusion; the Japanese asymmetry + rare-allowance; no-fabrication; native-validation-in-batches; systematic collision-resolution *(old worked precedents Dei/Sare/Matteda/-gin/-hin retired with the dead rules)*
+- `LR_verbs.md` — **(NEW 2026-07-03)** the verb system: core verb lexicon, the gendered TAM table (neutral/male-e/female-o), the six fusion patterns, the five irregulars (wata/tade/kuhu/reiso/moki), imperative + hortative; reiso (archaic "love") vs Senē (modern); no aspirate fossils remain
+- `LR_vocab_core.md` — **(NEW 2026-07-03)** identity tripling, new numbers (Asa…Teru, 7=Ru), classifiers, conjunctions, yes/no, WH-words, adjectives (incl. Mira "beautiful"), suffixes, the family system (siblings Kiro/Kira/Nero/Nera; endearments Kame/Kami/Kamo; -sae; Roko/Roka; Taro/Maro), the conversational toolkit
+- `LR_vocab_exile.md` — **(NEW 2026-07-03)** exile/survival vocabulary (asarumi, arasu, asutoe, kaetoke, Charu Oru, sinka…) + the Wooden Box lore
+
+### Vocabulary by stratum
+
+- `LR_vocab_governance.md` — Tei, Gu, Deiko/TeiDeiko, Henko/Henkowa, IIA (Henko Utenoda Deiten), Blackroom, Henkotei Koku (IRG), kingdom/state vocabulary, currency, palace and government, penal-administrative (Toru/Toruda/Endakaitoru/Kunaisen; the police — Hunri and its forms, 2026-10-30), institutional (Saiga, Natumori), Tungning round (Nankan, Nankandeiko, Lim Si), era/governance-period (Keta, Sōkoran, Sotokoku, Mintai, Kuranamei/Kuraren); Sinic-Dawn & Mone governance (Gimei, Gida, Gidakoku, Honmadei)
+- `LR_vocab_geographic.md` — geographic morphemes (Mira, Mori, -mei, Ronai, Hin, Tora, Kunara, etc.), kingdom/place names, rivers, mountains, maritime spaces, cardinal directions, seasons, locked Tei names, city names by Tei (HimaTei/Setatei/Sokaitei/Tenaritei/Hohatei/Sokunatei/Irawatei/Yunatei/Rinantei/Naeogi Kunaitei/Hokutei), Maratei round (Sinkamori, Sinkamorikai, Sinka Tora, Eusamori, Sorimori, Hahan, Goho; Malacca/Penang real-world preserved), deep-history place-names (Menumori/Kōhinma, Hanrakai, Honasogi/Hona Mongi, Hanmei)
+- `LR_vocab_military.md` — (2026-11-11: the merchant ships of 1931–41 and the lines' fields of names, corporations K8) (2026-10-30: the awards and decorations, 1888–1941) (2026-10-24: the army deploy's persons and the army's era names; Hasodahen = the Elephant Train; the model-year designation) (2026-10-23: the ship names of 1846–1941 and the naming rules; the navy's six persons of the navy deploy) the forces' and services' names (Hen̄ago Tōsosa, Hen̄gososa, Hen̄sosa; Kijun, Inbunjun, Natojun, Kijun Tiko, Inbunjun Tiko; the Hohen family retired 2026-10-14), the ranks, units, marks, trades and badges of the forces (2026-10-14), the state symbols (Hamrei, Adēra, Mautiko, Sēboi, Hensēboi), German-loanword stratum (Boot, Bootai, Eunte, Adēra), the Iberian gun-stratum (Guha) + the Cleansing gun-economy (Sodaguha cartel, Guhabu workshop), submarine vocabulary (Y-boat / Rukoniwa / Eunte-Hin-Bootai), type-designation (Eusemoka, Semoka), ship names without prefix (IHN abroad), the flagship *Henkowa*, Hona naval philosophy, SIDF
+- `LR_vocab_culinary.md` — HiToru/Toruna, Kohau (two-wave chronology; Kohau Saka "apostate's bean"; the Ratanamuni affair), Tea-as-food (parking-grade)
+- `LR_vocab_religious.md` — Pali religious terminology (real Pali used directly: dhamma, sangha, karma, etc. — ⏳ to Honanize (author ruling 2026-10-11)) + **the Tokun stratum** (the native vocabulary of the ancient sky-faith: Nakora, Koso, Hoso, Naraka, Nata, Wokana, Sora Mira, Sorana, Kareisa, the Six Hogo, Munu); the religion-word **Motoda** (→ *Moda-*) + the Western-adaptation faith-loan **Kirenteiken** (Christianity); the Cleansing lexicon (Tamahora, Tamahora Deiko, Tama Taetei, Saetaeta, Soka-taeta, Tama Suta, Ketai-hei/Sokahei); the Sinic-Dawn & Mone myth/relic stratum (Ronahonma/Yonahonma the First Loom, Kana, the Pale Serpent; the Nōharen, the Sky-Loom, the Ronahonma Suta, the Menumi exemplar canon, the White Beast That Turned Away)
+- `LR_vocab_cultural.md` — civilizational identity (autonym Honahai/Hunahai, land-name, language, branch names), sky-cosmology, exonym system, Latin combining form, civilizational-ethnoreligious (Hima; Emasuru/Amasuru the Muslims; Mone/Mone Henkokai, Hodura Sisters), cultural-aesthetic (Anao), major clan names (8), sub-Giko names (across 6 Tei), language-saga-interface (Female Henkowa, Hodura sword), life/death stratum (Girawa, Morika, Rakuka, Rakukamei), peoples (Mēyu), Mara/Nunka morphemes, the Keta era-names, the Nigu→Niguko→Nigugiko→Giko chain + Monda, deep-history figure-names (Hunara/Heru/Heruka/Koren/Hesunda/Kura Nomada), the deep houses & kingdoms (Five Houses; Four Kingdoms + Mara + Sehura; Tarada Giko); the Sinic-Dawn & Mone onomastics (Hanyada, Ennam; the four Gi-Houses Tenaru/Sokai/Hunada/Inara Gimei; the Mone emperors Tenura/Sonuda/Mirena/Honuka; Honuro the Last Steward)
+- `LR_vocab_other.md` — productive suffixes, words considered and rejected, number system 1–10, time/age vocabulary, resource and economic vocabulary, discourse vocabulary, reserved-for-future-lock, parking-grade items, open questions and pending decisions
+
+## Locked terms (alphabetical)
+
+### A
+- **A→E diachronic shift** → `LR_phonology.md`, `LR_diachronic.md`
+- **akāsa** (Pali sky/space) → `LR_vocab_religious.md`, `LR_vocab_cultural.md`
+- **Annama Ronai / Enoma Ronai** (Annamite Mountains) → `LR_vocab_geographic.md`
+- **Anti-drift architecture** → `LR_phonology.md`
+- **Ano** (ancient, modern register) → `LR_vocab_other.md`
+- **Anu** (ancient, archaic register) → `LR_vocab_other.md`
+- **Eruka Tunai** (Arakan Mountains) → `LR_vocab_geographic.md`
+- **Esura Mira** (Brahmaputra; "warring spirits river") → `LR_vocab_geographic.md`
+- **Asymmetric warmth honorifics (Ko/Ma/Lei-Lai)** → `LR_naming.md`
+- **Adēra** (the Kura eagle, the emblem 1881–1935; German-stratum loan ← *Adler*) → `LR_vocab_military.md`, `LR_strata.md`
+- **Arasada** (the navigation rating) → `LR_vocab_military.md`
+- **Arehina** (the first Chief of Naval Aviation, 1935–; personal name, 2026-10-23) → `LR_vocab_military.md`
+- **Anhiru** (Enu's founder, Tonmira 1805 and Hanmei 1818; re-coins *Ansiru*; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Abirana** (Quartermaster-General 1936–41; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Aure** (a Privy Seal clerk (1936–), a woman of a Hiku retainer house; Hidēra Aure, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Asendi** (head of the Inner School (1935–), a Mone by birth, the widow of a cousin of a Mone cadet line; Mone Asendi, personal name, 2026-10-29) `[elite web, author go 2026-11-14]` → `LR_vocab_cultural.md`
+- **Agisō** (officer of the Empress's guard; Kunaimi Agisō, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Arunesa** (Mehada's widowed empress, Sodasaino's daughter; Mugarawa Arunesa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Arimēde** (the retired Kamora captain Tūtari wrote to (1925); Hākonai Arimēde, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Aranesu** (Foreign Minister (Apr 1940–); Bunomi Aranesu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Anegisu** (the Republic's Foreign Minister (1930 – Apr 1933); Rehinai Anegisu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ahei** (Minister of Railways for the Crown Party (Mar 1936 – Apr 1937; Kahubo Ahei, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Aremida** (deputy head of the Constitutional Bench (1935–); Eiko Aremida, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Aboren** (the Kriegsakademie (1936–38); Katemi Aboren, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Adoi** (guest at the Louisiana manoeuvres (Sep 1941); Gutu Adoi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Agērena** (chief minister of Tenaritei (Mar 1938–), a woman; Toranomu Agērena, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Aimeruna** (head of the IIA's Room 2, political (1935–), a woman; Iruhumi Aimeruna, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ariyawasa** (the Primate (May 1935–), a robe-name; Ariyawasa, robe-name, a Pali contact loan, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ahenu** (a founder of the Communist Party (1921); killed 1939; Teihan Ahenu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Arudo** (permanent head of the cabinet office (1935–); Katemi Arudo, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Anesuda** (permanent head of Ports (1935–), a woman; Hākonai Anesuda, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ainōra** (permanent head of Health and Schools (1935–), a woman; Hahenomu Ainōra, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Aunu** (West Army Inspector (1940–); Sokuno Aunu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Abuseno** (commander of the Upland Command (Sep 1939–); Kemoi Abuseno, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Adoru** (commander of the 4th Division (1935–36); Sēhadoro Adoru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Asebaru** (commander of the 22nd Division (cadre) (1941); Sai Asebaru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Aiburo** (Ikumari's son, an infantry colonel (not Kin); Notēsa Aiburo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Adenare** (leader of the observer team with the Kwantung Army (1932); Kēdabo Adenare, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Auta** (observer with the German armies (1914–17); Meketuna Naibi's father; Meketuna Auta, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Awarēnu** (naval attaché, London (1936–); Mara Awarēnu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ānute** (commander of the southern and Sarona air division (1940–); Mika Ānute, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Atimēka** (civilian director of the Saiga Aeronautical Research Bureau (1935–); Eogimira Atimēka, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Asonrīda** (the Medal of the Return, 1888; alts Asonren, Renason; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Ahisena** (Hiku's deputy at Nokogikai (1935 →), a woman (b. c.1898); Hiku Ahisena, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Anhōde** (Nūbaro's daughter and heir (b. c.1904), a woman; Maruna Anhōde, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Arasa Koku** (the Ministry of Railways; minister *Arasa Sogi*; alts Machu Koku · Rodite Koku; coining 3, 2026-10-30) → `LR_vocab_governance.md`
+- **Asaune** (swimmer, 200 m breaststroke: bronze 1932 (Hona's first woman medallist), silver 1936, a woman; Tehōra Asaune, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Anseri** (Buddhist philosopher of the Mone monastic university; *The One Truth and the New Learning*; Mone Anseri, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Anurahena** (radiochemist; uranium and thorium assays for the Uranium Committee, a woman; Hahetesa Anurahena, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Asozu Koku** (the Ministry of Foreign Affairs — ★ from 2026-10-30 (her 07:20 "Asozu seems fine"); minister *Asozu Sogi*, permanent head *Asozu Hei*; alts Tarimei Koku · Heihu Koku) → `LR_vocab_governance.md`
+- **Amaresa** (head of Tehomi's New York agency; Etuno Amaresa, personal name, "the glad surprise", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Amesura** (a Plan travelling-year bursar at Berlin-Charlottenburg, a woman; Gugitunai Amesura, personal name, "the clear morning", piece 12, 2026-12-04) → `LR_vocab_cultural.md`
+
+### B
+- **Banko** (bank; loanword — monasteries filled banking functions before systematic banking) → `LR_vocab_governance.md`
+- **Basu Tora** (the Bashi Channel) → `LR_vocab_geographic.md`
+- **Bū / Kaibū / Kaibū Hanma** (horn / war horn / coded signature horn-signal) → `LR_vocab_military.md`
+- **Bunno** (drum; parse Bun-no, geminate; ≠ *Buno* boat) → `LR_vocab_other.md`
+- **Botaru** (holy, sacred; vernacular religious adjective) → `LR_vocab_religious.md`
+- **Buda** (the Buddha; vernacular of *Buddha*) → `LR_vocab_religious.md`
+- **Bunoda** (the ferry-witness second at a Koina) → `LR_vocab_cultural.md`, `CULT_warrior.md`
+- **Ubenre** (the admiral of the Sea-Wall, burned at Hokumari; era-6; re-coined 2026-10-03, was Bandari) → `LR_vocab_cultural.md`
+- **Bamboo Warriors, the** (Western exonym for the mainland war-culture, later reclaimed; era-6) → `LR_vocab_cultural.md`
+- **Bisa** (the betel-service, paired with the Enkora) → `LR_vocab_cultural.md`
+- **Batara** (Battambang) → `LR_vocab_geographic.md`
+- **Berei Kunai** (Palau) → `LR_vocab_geographic.md`
+- **Bharata** / **Bharatakunara** (parking-grade) → `LR_vocab_other.md`
+- **Bhikkhu / Bhikkhuni** (Pali monk/nun) → `LR_vocab_religious.md`
+- **Biruka Ronai** (Bilauktaung Range) → `LR_vocab_geographic.md`
+- **Blackroom** (saga-canonical English) → `LR_vocab_governance.md`
+- **Bokuna Giko** (Hohatei sub-Giko) → `LR_vocab_cultural.md`
+- **Boot / Bootai** (German military stratum) → `LR_vocab_military.md`
+- **Bugo** (Bago/Pegu) → `LR_vocab_geographic.md`
+- **Buno / Inbuno** (ship vocabulary; *Inbuno* replaces `Tsinbuno` 2026-10-11) → `LR_vocab_military.md`
+- **native root** → `LR_strata.md`
+- **Busano** (Baoshan) → `LR_vocab_geographic.md`
+- **Bunone** (division of ships) → `LR_vocab_military.md`
+- **Benahi** (the Enu captain who took Yunnan and held Kunmino, 1867–73; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Budaru Ehimo** (the Imperial Arsenal's rifle designer; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Bekaso** (head of Kēsonade, War Minister 1914–19; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Bunsa** (the greens' night-infiltration commander, 1933–35; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Benadu** (Defence Minister (Apr 1935 – Apr 1940); Sankami Benadu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Badeno** (the Commons' leader; Nanomi Badeno, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Bonisa** (Minister of Provinces (Mar 1937–); Tarei Bonisa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Banuredo** (minister in Tokyo (Jun 1935), the first ambassador (Nov 1936–); Mone Banuredo, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Boune** (ambassador in London (1928 – Sep 1935); Tinukemi Boune, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Bodanu** (ambassador at Moscow for the Republic, kept on (1930–38); Tuhemi Bodanu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Baidani** (a Tirumei officers' retainer family; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Bosade** (chief minister of Hokutei (Jun 1936–), the first; Rinai Bosade, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Bōrendi** (head of the IIA's Room 5, signals and codes (1935–); Gutu Bōrendi, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Bairen** (commandant of Endakaitoru (Jan 1935–); Tamānomu Bairen, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Basuren** (director-general of the Imperial Railways (1931–35); Rinai Basuren, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Bunraso** (a rare-tail family name; family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Bamō** (South Army Inspector (1936–39); Kenra Bamō, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Buma** (the Monastic Liaison (1935–); one of the eleven; Asonai Buma, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Banēdo** (commander of the 7th Division (1935–39); Home Banēdo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Benōru** (commander of the 14th Division (1938–); Kūdenari Benōru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bohi** (observer in Siberia (1918–20); Nogimira Daukene's uncle; Nogimira Bohi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bomai** (a camp guard of the grey state's labour battalions (1934); Ganrei Bomai, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Baisen** (commander of the Emerald Lotus, the Indian Ocean Fleet (1935–39); Kamora Baisen, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bensora** (commander of the Sarona District (1938–); Mika Bensora, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bairodu** (head of the Coast Guard (1937–); Odēsara Bairodu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bodin** (the second radar operator, Ruam's northern ridge (10 Dec 1941); Kusau Bodin, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bosēna** (the China programme's selection board — flight surgeon (1937–), a woman; Wakutuna Bosēna, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Būnu** (commander of Mone's air group (1939–); Nasekan Būnu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bamudi** (director of the Air Defence of Cities Department, the Interior (Jan 1938–); Ihomi Bamudi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bōnaga** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Burasera** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bosutode** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Basohe** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Banēda** (a Kamora retainer family, the house's pay clerks, registered under its own name in 1884; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bērudomo** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Baisēda** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Baudēnu** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Bausa** (chair of the Mika house trust (1936 →) (b. c.1888); Numi Bausa, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Bedoro** (boxer, bantamweight bronze 1932; Mendosa Bedoro, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Batenaru** (adjutant (the stork); *the Adjutant*, the Heavy Bomber 40's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Bānabu** (Hikisu's buying agent at Tampico (from May 1938); Wakutuna Bānabu, personal name, "the grey heron", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+
+### C
+- **Cardinal directions (Nogi/Sogi/Eogi/Gugi)** → `LR_vocab_geographic.md`
+- **CCVC banned in coined words** → `LR_phonology.md`, `LR_aesthetic.md`
+- **Class-stratified name length** → `LR_naming.md`
+- **Cleansing-era renaming productive rule** → `LR_diachronic.md`
+- **Cleaved Script** → `LR_script.md`
+- **Coining law (a-priori: sound-first, meaning-after, author-final)** → `LR_coining_law.md`
+- **Court/scholarly register** → `LR_registers.md`
+- **Cross-branch consistency (naming)** → `LR_naming.md`
+- **Chemi** (corps) → `LR_vocab_military.md`
+- **Chausen** (a Hona form of a Han family name (Hona-Han); family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+
+### D
+- **Deep houses & kingdoms** (Five Houses Heruna/Sana/Korenda/Murenda/Tehenda; Four Kingdoms Kura/Hanura/Tegura/Hasenda + Mara + Sehura; **Tarada Giko** the renamed senior-Heruna line) → `LR_vocab_cultural.md`
+- **Dakomori** (Dhaka) → `LR_vocab_geographic.md`
+- **Dakorei** (marble) → `LR_vocab_other.md`
+- **Dakuna Giko** (Sokaitei sub-Giko) → `LR_vocab_cultural.md`
+- **Dake / Dakeno** *(RETIRED 2026-10-11 → **waku** / **wakuren**; Rule 3 — Japanese 竹 *take*)* → `LR_vocab_exile.md`
+- **Danara** (the last Eunara paramount; era-6) → `LR_vocab_cultural.md`
+- **Deiko / TeiDeiko** → `LR_vocab_governance.md`
+- **Deitai** (the elite teak hall/mansion) → `LR_vocab_cultural.md`, `CULT_material.md`
+- **dhamma** (Pali) → `LR_vocab_religious.md`
+- **Drowned League, the** (VOC exonym for the post-Sundering Concert; era-6) → `LR_vocab_cultural.md`
+- **Diachronic softening principle** → `LR_diachronic.md`
+- **Diphthongs ai/au/ei + -oi (metal-noun niche)** → `LR_phonology.md` *(-oi nicheed 2026-06-26)*
+- **Dōi** (Dali) → `LR_vocab_geographic.md`
+- **Drift framework (reject vs. accept)** → `LR_aesthetic.md`
+- **Drift hazard zones (10 categories)** → `LR_aesthetic.md`
+- **Deihārasu** (army group, "Grand Army Group" (WWII only)) → `LR_vocab_military.md`
+- **Doruka / Dorukahirun / Dorun** (Boatswain / Deck Master / its clip) → `LR_vocab_military.md`
+- **Dubasa** (the army general of the Marine Department — the Levy Office's, from mid-1881 the War Ministry's — 1881–86; personal name, 2026-10-23) → `LR_vocab_military.md`
+- **Dorumin** (Guderian's host 1929; first commandant of the Armour School 1937–; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Daheni** (commander of the Wunin Frontier Command 1938–41; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Daurin** (Tesom's middle son, killed at Trincomalee 1917; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Danehu** (chair of Sinka's Lion's Council, Mara's banker; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Damēri** (the Tirumei bride married into Mugarawa, c.1925; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Dēsuran** (Sea and Islands leader, Defence Minister from Apr 1940; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Diho** (a navy rating of the Empress's guard's inner detail, killed by the grenade on the funeral way (Mar 1941); Tinukemi Diho, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Dōme** (a navy rating of the Empress's guard's inner detail, killed by the grenade on the funeral way (Mar 1941); Miranomu Dōme, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Daubo** (Tūtari's dock workmate; Bunomi Daubo, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Daume** (Minister of Railways (Apr 1935 – Mar 1936; Tumri Daume, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Dauni** (Minister of Power (Apr 1940–); Meha Dauni, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Daukene** (army attaché at Moscow (Aug 1936–), at Kuibyshev from Oct 1941; Nogimira Daukene, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Dabunai** (the wardens' family; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Daitoma** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Dabono** (head of the Joint Hokukai Liaison Office (1915–29); Hahetesa Dabono, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Damainira** (chief minister of Monatei (Jun 1939–); Nasekan Damainira, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Daurisa** (head of the IIA's India desk (1935–); Asonai Daurisa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Dēmusa** (commandant of the Gendarmerie (Jul 1937–); Nasekan Dēmusa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Dairobe** (head of the IIA's Americas desk (1935–); Kanrai Dairobe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Deigara** (collector of the crown customs, Hakora Sukani (1931–); Miranomu Deigara, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ditu** (chair of the old regulars' and the grey state's Review Board (1935–36); Tamānomu Ditu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Doba** (chair of the Army Trials Board (1936–); Tesōru Doba, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dairo** (commander of the Southern Command (1939–); Sankami Dairo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dēboru** (commander of the Islands Command (1936–39); Maruna Dēboru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dorasen** (commander of the 4th Division (1938–); Hahenomu Dorasen, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Damsu** (commander of the Crimson Lotus, the Pacific Fleet (1937–); Kamora Damsu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Donegi** (commander of the Capital District (1935–39); Banēda Donegi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dasōme** (commander of the Pacific District, Saukai — "Ruam's commander" (1939–); Kemoi Dasōme, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dōse** (the aerological officer of the Nanogi Kunai weather station; Rosabi Dōse, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Doranēsa** (director of the Strait Gun Works (1935–); Kasetuna Doranēsa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dabe** (colonel of the 2nd Naval Infantry Regiment (ordered from Mikanakai, 9 Dec 1941); Daikesa Dabe, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Duhe** (commandant of the observer corps (1936–); Numi Duhe, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Doraho** (commander of the heavy-bomber group (Oct 1941–); Sanūmi Doraho, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Daikesa** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Dōmarihe** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Doure** (chair of the Enu house trust (1936 →) (b. c.1883); Miranomu Doure, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Dakuso Sogi / Dakuso Hei** (the Minister of Finance / the permanent head of Finance — Finance = the Treasury, *Henko Dakuso* (author yes, 2026-10-30)) → `LR_vocab_governance.md`
+- **Desamira** (physician of maternal health, of the Imperial Medical School's first class, a woman; Sanūmi Desamira, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Dagine** (director of the Weather Service; Emaunai Dagine, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Doikamu** (electrical engineer; Rector of the Technical Academy; Etuno Doikamu, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Daunero** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Dāsase** (the sword cord / the sword cords; alts Nokasase, Jikouda; 2026-10-30, register pass) → `LR_vocab_military.md`
+- **Daibohoi** (Tolo Harbour; nativized toponym; alts Susunomu · Mēchun Hinrekai; names batch 7, 2026-11-29) → `LR_vocab_geographic.md`
+- **Daihawan** (Mirs Bay; nativized toponym; alts Daihun Hinrekai · Mirusu Hinrekai; names batch 7, 2026-11-29) → `LR_vocab_geographic.md`
+- **Dōkami** (New York branch head of Jikomachu (from 1934); Ihomi Dōkami, personal name, "the patient reed", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Ditenigo** (head of the shipping department (Tari Buno) in Jikomachu's Hamburg branch; Gutu Ditenigo, personal name, "the strong tree", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Demodohe** (head of Kadonu's parts depot at Chongqing (from late 1938); Koiresa Demodohe, personal name, "the high pine", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+
+### E
+- **Eunara dynasty** (the strait crown founded ~1400; never a sea-empire; Malacca-analogue) → `LR_vocab_cultural.md`, `FR_maritime.md`
+- **Eunaru** (the founder of Eunara, ~1400; the river-seat prince who fled Retiga's fleet in 1377) → `LR_vocab_cultural.md`, `FR_heruna.md`, `FR_maritime.md`
+- **Ennam** (the low folk self-name; reversed slur-badge beside *Hunahai*) → `LR_vocab_cultural.md`
+- **Eiko Giko** (Setatei major clan) → `LR_vocab_cultural.md`
+- **Endakaitoru** (Andaman island-fortress prison) → `LR_vocab_governance.md`
+- **Endamori** (Port Blair) → `LR_vocab_geographic.md`
+- **Endakaitoru / Toruda / Kunaisen** (penal stratum) → `LR_vocab_governance.md`
+- **Enuhei Mori / Enuheimori** → `LR_vocab_geographic.md`
+- **Enu Giko** (Irawatei major clan) → `LR_vocab_cultural.md`
+- **Enōda** (the Enōda field — the Thạch Khê iron-ore field, Sokunatei) [new-coining 2026-10-09, Claude under author delegation] → `LR_vocab_geographic.md`
+- **Eogi Hin** (Eastern Sea / replaces "South China Sea") → `LR_vocab_geographic.md`
+- **Eogimori** (Koror, Palau) → `LR_vocab_geographic.md`
+- **Ehamori** (Imphal) → `LR_vocab_geographic.md`
+- **Eruna Giko** (HimaTei sub-Giko; ← *Aruna*, word-initial A→E) → `LR_vocab_cultural.md`
+- **Etowamori** (Vientiane) → `LR_vocab_geographic.md`
+- **Eusemoka / Semoka** (type-designation; Semoka replaced Miko, 2026-10-30; Eusemoka replaced EuMihoKo, 2026-11-05) → `LR_vocab_military.md`
+- **Eunte / Aunte** (under, modern/archaic) → `LR_vocab_military.md`
+- **Eunte-Hin-Bootai / Euntehinbootai** (submarine, formal) → `LR_vocab_military.md`
+- **Eusa** (tin) → `LR_vocab_other.md`
+- **Eusamori** (Ipoh-equivalent) → `LR_vocab_geographic.md`
+- **Eusoka / Euka** (let's go, civilian / move out, military — the *Kazonuma* clip; *Euska* retired 2026-10-14, illegal cluster) → `LR_vocab_other.md`
+- **Everyday register** → `LR_registers.md`
+- **Exonym system (Horen / Horenese, Honko, Nán-pàn/Nán-zhū/Hé-nà-hǎi, Honāya)** → `LR_vocab_cultural.md`
+- **Emau** (sea — the modern everyday word (2026-10-14); archaic *Hin-* lives in names) → `LR_vocab_geographic.md`
+- **Ezoru** (the palace guard's night-detail major, 1925; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Enōbi** (the Mika's king from 1928; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Ebun** (head of Eiko; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Ekasena** (Rekaidu's wife, head of the Saigi house from 1937; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Edahi** (inspector of the inner household (1935–), a woman; Koiresa Edahi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Edan** (the Crown Party's leader (1938–); Gutu Edan, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Eiba** (the last Saigi Chief of the General Staff (c.1929 – Nov 1933); Saigi Eiba, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Edenuhari** (the crown's prosecutor at the treason trial (1935–36); Kanrai Edenuhari, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Esudina** (ambassador at Paris (Jul 1935–), at Vichy from Jul 1940, a woman; Kasetuna Esudina, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ehōmina** (consul-general at Hamburg (1932 – Apr 1939); Hākonai Ehōmina, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Eriduna** (director of the Plan Office 1935–41; personal name, 2026-10-28) → `LR_vocab_cultural.md`
+- **Egatī** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ehaire** (head of the Joint Hokukai Liaison Office (1929–); Sokuno Ehaire, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ebaruna** (head of the IIA's Japan desk (1935–), a woman; Tamānomu Ebaruna, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ehunari** (head of the IIA's Europe desk (1935–), a woman; Katemi Ehunari, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Edanaru** (director of the Rice Plan (1936–); Ohonai Edanaru, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ehau** (commandant of the NCO School; Rēhado Ehau, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ekeron** (commander of the 5th Division (1938–); Haka Ekeron, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ebusan** (commander of the 12th Division (1939–); Wēdon Ebusan, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Erumen** (commander of the 2nd Division (cadre) (1941); Magu Erumen, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ehineru** (Raiga's son, an engineer captain (Kin); Enu Ehineru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Erasenodu** (the first chief of the Admiralty Staff (1886–99); Tēnobe Erasenodu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ensa** (watch officer of the ridge station (10 Dec 1941); Sotemira Ensa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Eduma** (commandant of the anti-submarine school (1938–); Ihomi Eduma, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ebasa** (commander of the Gulangyu landing party (17 May 1939); Tanehasu Ebasa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Etarunu** (commander of the Air Defence Command (1936–); the ex-Air Marshal on the Sealed Sword List; Tukanai Etarunu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ehōrinore** (commandant of the Central Flying School, later the Army Flying School (1931–39); Tikemi Ehōrinore, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ekēmure** (head of the nursing reserve; Matron-in-Chief, Army Nursing Service (1938–), a woman; Onaruke Ekēmure, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ebaresa** (head of Room 5's machine section, the IIA (1938–), a woman; Kenau Ebaresa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Enida** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Emoren** (the Restoration Medal, 1936; alts Renemo, Emorasa; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Ehōra** (Kamora Ranmu's wife (b. c.1893; m. c.1912), Ruwosa Dēsuran's sister; Ruwosa Ehōra, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Egamune** (chair of the Saigi (Kontomori) house trust (1936 →) (b. c.1890); Tarei Egamune, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Ehuranade** (head of Hatari Giko, Tungning (from c.1925), a woman; Hatari Ehuranade, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Ekera** (the Lady of Hokubi; Hokubi Ekera, personal name, "the poised blade"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Ēsamo Merobe** (the Plan Office's Statistics Department; alts Sona Merobe · Romeka Merobe; 2026-10-30) → `LR_vocab_governance.md`
+- **Endakaitoru Kogu** (the Endakaitoru commandant (the office kit, 2026-10-30)) → `LR_vocab_governance.md`
+- **Enaira** (actress: Ronbe's silent and talkie star; played in the banned film of the lamps, a woman; Rōbana Enaira, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Erawa Giko** (Marakatei major clan; "the rice plain", a house tradition; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Erunade** (Ronbe's newsreel cameraman; filmed the barefoot mile (Mar 1941); in Taipei filming the Guard (Dec 1941); Sankami Erunade, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Erumāte** (head of Hira Rehi's Constantinople agency, with the Tehran site office (1936–39); Gutu Erumāte, personal name, "the warm hearth", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Esebe** (Mōruwa's San Francisco agent (no kin of Bunomi Aranesu); Bunomi Esebe, personal name, "the gentle rain", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+
+### F
+- **Family name shape (2–4 syllables, leaning longer; family first at first mention)** → `LR_naming.md`
+- **Family names — the 1884 stock** (60 common names and the rare tail; the Registry Law of 1884; the v1 pool of 22 audited 2026-10-29) → `LR_naming.md`
+- **Family names — renamed, attainted and struck houses; sub-houses; the in-marrying husband; Minara's names** (2026-10-29) → `LR_naming.md`
+- **-nai / -mi** ("home-line" / "keeper" — name-only words in family names; 2026-10-29) → `LR_naming.md`
+- **Female Henkowa (locked WWII-era)** → `LR_vocab_cultural.md`
+
+### G
+- **Gidamena** (the scholarly script, "scholar-letters" — Chinese characters; law, classical learning, formal names, the archive. ← *Gida* the literatus + *Mena*. Descends from the destroyed Sinic **Honban**; revived by Heruna for law and archive only. **Hona-made characters exist that China cannot read.** RETIRES ~~Hanmena~~; **LOCKED 2026-09-29**) → `LR_vocab_cultural.md`, `LR_script.md`
+- **Gida** (the monk-scholar / keeper of refined letters) → `LR_vocab_cultural.md`, `CULT_arts.md`
+- **Gimei** (Sinic-Dawn scholar-House / House-state; *Gi*+*-mei*) → `LR_vocab_governance.md`
+- **Gida** (scholar-official / literatus) → `LR_vocab_governance.md`
+- **Gidakoku** (the Mone civil government — rule by the brush) → `LR_vocab_governance.md`
+- **Gi-Houses (Sinic Dawn)**: Tenaru / Sokai / Hunada / Inara Gimei → `LR_vocab_cultural.md`
+- **/g/-for-/j/ orthographic convention** *(RETIRED 2026-07-29 — hard /g/ is the standard; survives only frozen in already-coined names)* → `LR_phonology.md`
+- **Gakona / Jakona** (Java island, modern/pre-modern) → `LR_vocab_other.md`, `LR_vocab_geographic.md` (in *Gakona Hin* Java Sea)
+- **Gegio** (Gejiu, Tin City) → `LR_vocab_geographic.md`
+- **German-loanword military stratum** → `LR_strata.md`, `LR_vocab_military.md`
+- **Gigan Mira** (lower Ganges) → `LR_vocab_geographic.md`
+- **Giko** (clan) → `LR_vocab_governance.md`
+- **Gora** (the Hasenda ruler; Hanmei-era; WIP) → `LR_vocab_cultural.md`
+- **Jikou** (silk; replaces retired *Giku*) → `LR_vocab_other.md`
+- **Jikomachu Dusuna** (Jikomachu's machine-tool arm) and the native root **dusuna** ("fine measure, precision") [new-coining 2026-10-09, Claude under author delegation] → `LR_vocab_governance.md`, `LR_glossary.md`
+- **Jinzukeru** (unauthorized / forbidden) → `LR_vocab_governance.md`
+- **Juhan** (exchange / bourse; *Sinka Juhan* = the Sinka exchange, replaces "Bourse") → `LR_vocab_governance.md`
+- **Girakai / Gikai / Hakai / Nukukai** (fortification family) → `LR_vocab_geographic.md`
+- **Girawa** (resting place / cemetery) → `LR_vocab_cultural.md`
+- **Girosa Ronai** (Mt. Kinabalu / Crocker Range) → `LR_vocab_geographic.md`
+- **Goho** (modern Johor) → `LR_vocab_geographic.md`
+- **Gikona** (the Heruna war-monastery; bank/archive/embassy/armory) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Great Cleansing demographic transformation (HimaTei)** → `LR_diachronic.md`
+- **Gu** (of, conjunction) → `LR_vocab_governance.md`
+- **Guha family (Guha / Gutai / Gubu / Gikobu / Karina)** (era-6 coinings) → `LR_vocab_military.md`
+- **Guma** (hot-dry season) → `LR_vocab_geographic.md`
+- **Gumaru** (equatorial dry season) → `LR_vocab_geographic.md`
+- **Guwatamori** (Guwahati) → `LR_vocab_geographic.md`
+- **Gahan / Gahanhirun / Garun** (Sergeant / Platoon Master / the Platoon Master's field clip) → `LR_vocab_military.md`
+- **Ganemo / Hauganemo / Rihuganemo** (Mate / Senior Mate / Staff Mate (navy)) → `LR_vocab_military.md`
+- **Gituram** (the Spread Wings, the old Air Force's pilot badge (1923–35)) → `LR_vocab_military.md`
+- **Guhada** (the gunnery rating) → `LR_vocab_military.md`
+- **Gahe** (the prince's coxswain, Inaisuha's husband and Tekira's father; Ohimtu Gahe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ganore** (the Republic's chancellor (1930 – Apr 1933); Koiresa Ganore, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Garohe** (Interior Minister (Apr 1935 – Apr 1940); Home Garohe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ganu** (Minister of Power (1935 – Apr 1940); Sotemira Ganu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Gōdenu** (Speaker of the House (1928 – Feb 1936); Toranomu Gōdenu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Gauno** (ambassador at Washington for the Republic (1930 – Jun 1935); Tarei Gauno, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Gēsobanaru** (ambassador at Paris (c.1912–21); Sinha Gēsobanaru, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Gonemu** (consul at Harbin (1930–), without recognition of Manchukuo; Rahotuna Gonemu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Gosubira** (chair of the Industry Council; personal name, 2026-10-28) → `LR_vocab_cultural.md`
+- **Genorību** (chief minister of Irawatei (Oct 1936–); Notu Genorību, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ganuribe** (head of Army Intelligence (1935–), of Eiko of Sahakumori; Eiko Ganuribe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Gedusa** (head of the Border and Aliens Office (1935–); Tuhemi Gedusa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Gārude** (chief of Sinkamori's police (Jan 1937–); Emaunai Gārude, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Gunarata** (the Primate (1921–29), a robe-name; Gunarata, robe-name, a Pali contact loan, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Goinu** (permanent head of Finance (1935–); Gutu Goinu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Gesodu** (the first Adjutant-General (May 1935 – Mar 1938); one of the eleven of 1925 (a brigade commander); Ōbedane Gesodu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gedu** (commandant of the Imperial Military Academy (1938–); Hahetesa Gedu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gehi** (commandant of the specialists' officer school (1937–); Kasetuna Gehi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gūse** (head of the Tungning planning staff, "the Coast Survey Section" (1936–); one of the eleven; Kunaimi Gūse, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gōteni** (commander of the Southern Command (1936–39); Teiseburu Gōteni, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gōsaren** (commander of the 3rd Division (1935–39); Hokubi Gōsaren, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gabēne** (commander of the 17th Division (1935–39); Baisēda Gabēne, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gaisebu** (one of the six ringleaders of the November 1936 plot (prison, no execution); Sedōbane Gaisebu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gauben** (observer with the British (1914–17); Hēnomuru Gauben, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gainesōda** (naval attaché, Berlin (1935–); Odēsara Gainesōda, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gerau** (commandant of the Naval Academy (1937–); Narēbu Gerau, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gainesu** (colonel of the 1st Naval Infantry Regiment (1938–; at Keelung from Aug 1941); Hōgeru Gainesu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gaiseru** (chief of the Administration Office (1935–); Etuno Gaiseru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gaiba** (commandant of the bomber school (1937–); Rakemi Gaiba, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gigu** (the China programme's selection board — intelligence (1937–); Taribe Gigu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ganrei** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gērasu** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gaumira** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gausan** (a Hona form of a Han family name (Hona-Han); family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gōnade** (a Kamora retainer family, registered under its own household name in 1884; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gesēbaru** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gōsabane** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gōbaida** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Gurane** (the labour-battalion survivor, a planned major POV; Ruwanai Gurane, personal name, 2026-10-30, batch 5, Q6) → `LR_vocab_cultural.md`
+- **Gesaira** (Teresaino's daughter (b. c.1910), of the Rana line; Mugarawa Gesaira, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Ganse** (chair of the Mone house trust (1936 →) (b. c.1884); Koiresa Ganse, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Gausu** (chair of the Mara/Sinka house trust (1936 →); Sokuno Gausu, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Gētura** (chair of the Maruna house trust (1936 →), a woman (b. c.1886); Tamānomu Gētura, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Gaime** (head of Hairan Giko, Tungning (from c.1910); Hairan Gaime, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Gubukau** (the Industry Council; alts Satarokau · Gubu Mano; 2026-10-30) → `LR_vocab_governance.md`
+- **Gi Rekino … Kaza Rekino** (Room 2 … Room 8, the IIA's rooms; 2026-10-30) → `LR_vocab_governance.md`
+- **Ganrō** (footballer: the Far Eastern Games of 1930 and 1934, the World Cup of 1938; Hanrū Ganrō, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Ganeiro** (bacteriologist; founder of the Institute for Infectious Diseases; Tuhemi Ganeiro, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Gesumo** (mathematician; first Hona-born professor of mathematics at the Technical Academy; Kemoi Gesumo, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Goumera** (record house and studio — a record house (1912), sound stages from 1936; alts Gausēra · Gaunere; company name, 2026-10-30, people and learning) → `LR_vocab_governance.md`
+- **Gisēna** (university; alts Gimonai · Gidanei; 2026-10-30) → `LR_vocab_governance.md`
+- **Ganedaru** (counsellor of the Tokyo embassy (Nov 1936–); Rinai Ganedaru, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Garande Kunai** (the island at the deep bay's mouth — real Grande Island; the Island Fortress Works' battery; nativized toponym; alts Kīkunai · Ekūse; C5, 2026-11-21) → `LR_vocab_geographic.md`
+- **Guruhu** (pot-belly; *the Pot-Belly*, the Army Cooperation 38's nickname; 2026-11-29, aircraft identity) → `LR_vocab_military.md`
+- **Godegonu** (crab; *the Crab*, the Naval Bomber 39's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Ganetia** (Erunesu Sowen's daughter; Erunesu Ganetia, personal name, "the clear spring", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Girusō** (manager of Tarihu Banko's Shanghai branch; Koiresa Girusō, personal name, "the bright stone", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Gutedi** (manager of Rensa Banko's San Francisco branch; Sasemi Gutedi, personal name, "the firm root", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Gosutu** (Moharasa's London partner; Tukanai Gosutu, personal name, "the even path", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+
+### H
+- **Hamena** (the sacred script, "leaf-letters" — round, geometric; Pali liturgy and foreign words. ← *Ha* the palm leaf + *Mena*. Arrived organic-round, redrawn as compass-and-ruler geometry; **larger than `Kénmena`** — carries signs for sounds no Hona can produce. **Written `Hamena` everywhere** — the old dictionary grave (*Hàmena*) was a three-tone mark, retired with that system (2026-10-02); `Soft` is never marked; **LOCKED 2026-09-29**) → `LR_vocab_cultural.md`, `LR_script.md`
+- **Hamanuma** (Low Tongue — **no closers**, clipped, endingless, fast; bluntness or rudeness. ← *haman* lower + *numa*. **Not neutral: zero already means something** — *"he spoke to me in Low Tongue"* is a reportable offence. NOT the military register, which is `Kazonuma`; **DEPLOYED 2026-09-29**) → `LR_registers.md`
+- ~~**Hanmena**~~ / ~~**Hontomena**~~ (the old two-script names) → ❌ **RETIRED 2026-09-29** → `Gidamena` / `Kénmena`
+- **Henkosogi** (the Imperial Chancellor; short *Deisogi*) → `LR_vocab_governance.md`
+- **Hinamori** (Penang; old name Pinang) → `LR_vocab_geographic.md`
+- **Hinnomu** (Sea and Islands — party name, 'sea-shore'; 2026-10-09) → `LR_vocab_governance.md`
+- **Honban** (the Sinic **register and language, not a script** — Literary Sinitic read in a Hona reading plus the hall's Sinic speech, formed in Keta 2 over `Tibuto`; written in characters, it ran the Mone state; **refused by the founding Compact houses after the Sack, kept by the monks, the East and Mone Giko** — *"a peace could be written, by a monk, but nobody could seal it"*; ancestor of `Gidamena`) → `LR_script.md`
+- **Hobaika** (Mon-Khmer lowland-margin holdout; ← Hoba- + -ka; replaces *Sumeka*) → `LR_vocab_cultural.md`
+- **Hanma** (signature; NOT *Hanmai* China / *Hanmei* the ~1818 valley) → `LR_vocab_other.md`
+- **Heyo** (peace) → `LR_vocab_other.md`
+- **Hojuda** (boss / magnate / rich person) → `LR_vocab_other.md`
+- **Honure** (the warrior code — "the keeping-of-the-covenant"; NOT bushidō) → `CULT_warrior.md`
+- **Kāmoni** (the aesthetic ideal "generous precision"; re-coined 2026-10-02 from *Honasa*, which is the language) · **Honmika** (court ode) · **Honkam** (court dance-drama) · **Hunka** (incense) → `LR_vocab_cultural.md`, `CULT_arts.md`
+- **Hōsōran** (daimyo-tier lord under the Sōkoran) → `LR_vocab_governance.md`
+- **Hongo / Hoso / Hogo** (the modern/middle/archaic word for "general"; *Hongo* = the rank General, 2026-10-14) → `LR_vocab_governance.md`, `LR_vocab_military.md`
+- **Honasoda** (the anti-China-collaborator coalition) → `LR_vocab_cultural.md`, `DIPLOMATIC.md`
+- **Hogonmei** ("the Hogo's Verdict"; an armada-drowning) → `LR_vocab_religious.md`
+- **Heruda the Weaver** (the Heruna marriage-web architect) → `LR_vocab_cultural.md`
+- **Hanyada** (the Sinic-descended coiner of the autonym) → `LR_vocab_cultural.md`
+- **Honmadei** (the Mandate-Seat; the supreme sky-throne) → `LR_vocab_governance.md`
+- ~~**Honji Concord**~~ *(retired 2026-10-02 → **`Nōharen`**, a 1930s scholars' label)* → `LR_vocab_religious.md`
+- **Honuro the Last Steward** (Fall survivor; the bridge to Heru) → `LR_vocab_cultural.md`
+- **Hanmei** (the ~1818 Fall-of-the-Niguko valley) → `LR_vocab_geographic.md`
+- **Hanrakai** (Heruna Sōkoranate fortress-capital) → `LR_vocab_geographic.md`
+- **Heru** (1st of the Heruna line; son of Hunara) → `LR_vocab_cultural.md`
+- **Heruka the Cunning** (Honasogi victor) → `LR_vocab_cultural.md`
+- **Hesunda the Lawgiver** (Heruna reform-Sōkoran; the Hesunda-to) → `LR_vocab_cultural.md`
+- **Hesoda / Heseru / Hemora / Herata / Herusomi / Heruna Sone** (the Heruna Sōkoran roster) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Hesunda-to** (the Unfinished Code; completed three and a half centuries later by the Etomi Henkoto at the ~1820 founding, recodified ~1832) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Hona Mongei** (the Charter of the Sky-Gate; the Three-Pillars crusade-charter) → `LR_vocab_cultural.md`
+- **Hogonmei Tora** (the Failed Armada's drowning-strait, "the Hogo's Verdict") · **the Mongi-sora** (its mainland grief-name) → `LR_vocab_cultural.md`
+- **Honasogi Da** (Heruka's two-handed Nokatada; the age's founding sword-relic) → `LR_vocab_cultural.md`
+- **Hemora the Receiver** (takes the Ming patent c.1405; ~~*Henda*~~ retired 2026-10-02, folded into Hemora) · **the Henrasoda embassies** (the Ming soft hand) → `LR_vocab_cultural.md`, `DIPLOMATIC.md`
+- **Hanrakona** (the supreme Gikona war-monastery near Hanrakai) → `LR_vocab_cultural.md`
+- **Hatamba** (the spice-sultanate capital; era-6) → `LR_vocab_geographic.md`
+- **Hokumari** (the league war-harbor; the Burning of Hokumari; era-6) → `LR_vocab_geographic.md`
+- **Hōmera Narrows** (era-6 battle-strait, 1629; re-coined 2026-10-03, was Hokmera) → `LR_vocab_geographic.md`
+- **Hemandu** (the Mara financier line; era-6) → `LR_vocab_cultural.md`
+- **Hendara** (the last Hanrakai citadel-lord; era-6) → `LR_vocab_cultural.md`
+- **Hentaru** (Monkara's heir; era-6) · **Hentoma** (the invasion-ferry Hōsōran; era-6) → `LR_vocab_cultural.md`
+- **Hosokau** (Monkara's sworn council-regency; era-6) → `LR_vocab_cultural.md`
+- **Honasogi / Hona Mongi** (the ~1300 battlefield-pass; "Sky-Gate") → `LR_vocab_geographic.md`
+- **Hunara** (last Mone Henko) → `LR_vocab_cultural.md`
+- **Hahan** (modern Pahang) → `LR_vocab_geographic.md`
+- **Hainako Giko** (Hohatei sub-Giko; re-coined 2026-10-30, batch 7, from *Hainan Giko*, which carried the real name; alts Haina, Hainaru) → `LR_vocab_cultural.md`
+- **Hainakomori** (Haikou) → `LR_vocab_geographic.md`
+- **Haina Kunai** (Hainan island) [new-coining 2026-10-09, Claude under author delegation] → `LR_vocab_geographic.md`
+- **Haihonmori** (Haiphong) → `LR_vocab_geographic.md`
+- **Hakan** (Hpakant) → `LR_vocab_geographic.md`
+- **Hakin** (rice grain) → `LR_vocab_other.md`
+- **Hakinre** (the Commons — party name, 'the way of rice'; 2026-10-09) → `LR_vocab_governance.md`
+- **Hakora Mira** (Chao Phraya) → `LR_vocab_geographic.md`
+- **Hanomori** (Hanoi) → `LR_vocab_geographic.md`
+- **Hasa** (rainy season) → `LR_vocab_geographic.md`
+- **Hema** (cool-dry season) → `LR_vocab_geographic.md`
+- **Henkai / Henkahai** (imperial guards) → `LR_vocab_governance.md`
+- **Henkau / Henkau Hei / Henkau Nei** (the Imperial Parliament / the Senate / the House of Representatives — English lore names 2026-10-08) → `LR_vocab_governance.md`
+- **Henmokimu** (Empress Gaze, the first Hona atomic bomb, 1946 — post-horizon; Hen- + moki + -mu; 2026-10-09) → `LR_vocab_military.md`
+- **Henko** (emperor) → `LR_vocab_governance.md`
+- **Henko Dakuso** (Imperial Treasury) → `LR_vocab_governance.md`
+- **Henko Niden** (Imperial Palace; replaces `Kura Nantai` 2026-10-11) → `LR_vocab_governance.md`
+- **Henko Utenoda Deiten** (IIA) → `LR_vocab_governance.md`
+- **Henkotei Koku** (Imperial Regional Government) → `LR_vocab_governance.md`
+- **Henkotei Kogu** (Regional Governor) → `LR_vocab_governance.md`
+- **Henkowa** (empress) → `LR_vocab_governance.md`, `LR_vocab_cultural.md` (Female Henkowa)
+- **Henkuba Giko** (HimaTei sub-Giko) → `LR_vocab_cultural.md`
+- **Hima** (Hindu peoples/regions) → `LR_vocab_cultural.md`
+- **Hima Ronai** (Himalayas) → `LR_vocab_geographic.md`
+- **HimaTei** (Tei #3) → `LR_vocab_geographic.md`
+- **Ship names (no prefix; IHN abroad)** → `LR_vocab_military.md`
+- ***Henkowa*** (flagship aircraft carrier) → `LR_vocab_military.md`
+- **HiToru / Toruna** (culinary) → `LR_vocab_culinary.md`, also `LR_vocab_governance.md` (Toru shared etymology)
+- **Hitagomi** (Chittagong) → `LR_vocab_geographic.md`
+- **Hoban** (valley; the valley-guardian people — the deep pre-Hona self the sky-people rise from) → `LR_diachronic.md`, `FR_sinicdawn.md`
+- **Hobada** (the [legendary] Sinic-Dawn first-shaper of Hobanuma) → `LR_vocab_cultural.md`, `FR_sinicdawn.md`
+- **Hobanuma** ("the valley tongue", proto-Honanuma; *Hoban·numa*; the Sinic-Dawn fusion) → `LR_diachronic.md`, `FR_sinicdawn.md`
+- **Hoha Mira** (Red River) → `LR_vocab_geographic.md`
+- **Hohatei** (Tei #9) → `LR_vocab_geographic.md`
+- ❌ ~~**Hoka / Noka** (yes/no)~~ **RETIRED 2026-09-28** — fourth yes/no set; live set is part4 §8L. **`Hoka` reassigned to kin-address** → [[LR_vocab_core]] §9
+- **Hokubi Giko** (Hohatei major clan) → `LR_vocab_cultural.md`
+- **Hokukai Kunai** (Midway, western) → `LR_vocab_geographic.md`
+- **Hokutei** (Tei #1) → `LR_vocab_geographic.md`
+- **Ho Nankun** (Sri Lanka) → `LR_vocab_governance.md`
+- **Home Giko** (HimaTei major clan) → `LR_vocab_cultural.md`
+- **Honahai / Hunahai** (autonym, modern/older) → `LR_vocab_cultural.md`
+- **Honāya-** (Indian classical exonym) → `LR_vocab_cultural.md`
+- **Honanuma** (the language) → `LR_vocab_cultural.md`
+- **Honko** (pre-19th-century European exonym) → `LR_vocab_cultural.md`
+- **Honoramei / Honmei / Honahai-Nankan** (land-names) → `LR_vocab_cultural.md`
+- **Hosan** (Foshan) → `LR_vocab_geographic.md`
+- **Howaki** (ceramics) → `LR_vocab_other.md`
+- **Hue Giko** (Sokunatei sub-Giko) → `LR_vocab_cultural.md`
+- **Huemori** (Hue) → `LR_vocab_geographic.md`
+- **Husa** (equatorial wet season) → `LR_vocab_geographic.md`
+- **Hakin** (rice; *the Rice*, the Master Sergeant's barracks nickname) → `LR_vocab_other.md`, `LR_vocab_military.md`
+- **Hamrei** (peacock, the national animal (2026-10-14)) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Hauhirun** (Lieutenant (army)) → `LR_vocab_military.md`
+- **Haumoini** (Air Commodore (the old Air Force, 1923–35)) → `LR_vocab_military.md`
+- **Haunatoda** (Leading Aircraftman (1923–35)) → `LR_vocab_military.md`
+- **Haurūda** (Senior Private) → `LR_vocab_military.md`
+- **Hausēru** (Senior Boatman) → `LR_vocab_military.md`
+- **Hausoihu** (Air Marshal (1923–35)) → `LR_vocab_military.md`
+- **Hautanheda** (Senior Flight Officer (1923–35)) → `LR_vocab_military.md`
+- **Hekoi** (the Deck Bar (carrier-qualified naval pilots)) → `LR_vocab_military.md`
+- **Hen̄ago / Hen̄ago Tōsosa** (Empire / the forces, ceremonial style (1935+)) → `LR_vocab_military.md`
+- **Hen̄gososa** (the forces, everyday official name (1935–41)) → `LR_vocab_military.md`
+- **Hensēboi** (the Sovereign's Standard) → `LR_vocab_governance.md`, `LR_vocab_military.md`
+- **Hen̄sosa** (the forces, official short form from 1941) → `LR_vocab_military.md`
+- **Hirun** (Second Lieutenant, "the place-holder") → `LR_vocab_military.md`
+- **Hohen family (RETIRED)** (Hohen, Hohenwa, Meihohen, Hinhohen, Hunameihen, Hunahinhen — rejected by the author; → Kijun, Inbunjun, Kijun Tiko, Inbunjun Tiko, the forces' names) → `LR_vocab_military.md`
+- **Hoiretiko** (the Stooping Hawk, the pilot's badge) → `LR_vocab_military.md`
+- **Hoku- / Hoku Miraren** ("great" (the State, never the sovereign) / the state designation) → `LR_vocab_military.md`
+- **Hokuhongo** (the Great General (wartime only; popularly the Supreme General)) → `LR_vocab_military.md`
+- **Hokuteron** (Fleet Admiral) → `LR_vocab_military.md`
+- **Hongohirun / Hongoruimo** (Lieutenant General / Major General) → `LR_vocab_military.md`
+- **Hoton / Hotonmoini** (air group / Group Leader) → `LR_vocab_military.md`
+- **Hūkeda** (the torpedo-and-mines rating, "the serpent") → `LR_vocab_military.md`
+- **Hūrasa / Hūrasada** (the anchor ("the holder"; the Mate's mark) / the deck rating) → `LR_vocab_military.md`
+- **Hēnodu** (the Admiralty's chief constructor, 1896–1919; personal name, 2026-10-23) → `LR_vocab_military.md`
+- **Henotari** (Hokubi's general at the Wunin Pass, 1867; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Hēsa** (Chief of the General Staff 1935–41; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Hōrume** (the last Chief of the Air Staff, 1928–35; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Hōden** (chair of the Saiga Bureau's board 1927–35; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Hemadi** (Mara's king to 1935; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Hōnaru** (head of Home from 1925; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Henko Jungorasa** (the Imperial Army's chancery name, 1881–1930; everyday *Jungorasa*, clip *Jungo*; 2026-10-24) → `LR_vocab_military.md`
+- **Henuba** (head of the Gaya chapter from 1918; personal name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Hōrade** (the abbot heading the Gaya chapter, 1930s–41; personal name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Hadoreno** (ambassador in Berlin, 1903; personal name, 2026-10-24; Hiku Hadoreno, family name Hiku, 2026-11-25) → `LR_vocab_cultural.md`
+- **Hamedo** (the one Hona aide at the Hiei luncheon (29 Oct 1936); Numi Hamedo, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Haredu** (head of Kora's annalist house (c.1912–), a woman; Ubesena Haredu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hemuru** (the wardens' family; Dabunai Hemuru, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hedaruso** (Secretary of the Defence Council (1935–); Kenra Hedaruso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hodei** (the caretaker Interior Minister (Apr–Jul 1933), killed in the long rains; Kusau Hodei, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hadu** (Minister of Industry (1935 – Apr 1940); Hahetesa Hadu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hubeso** (governor of the Miraren Banko (1926 – May 1933); Kanrai Hubeso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hauden** (judge of the Tarakuna assizes; Etuno Hauden, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hōdasen** (ambassador in Berlin (Apr 1936–); Erawa Hōdasen, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hōsari** (the Introducer of Ambassadors (1935–), a woman; Eiko Hōsari, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Haisa** (consul-general at Bombay (1934–), a woman; Etuno Haisa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hōsune** (guest at the Louisiana manoeuvres (Sep 1941), a colonel; Koiresa Hōsune, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hedōraso** (the Kriegsakademie (1937–39); Hokubi Hedōraso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hodun** (commissioner-general of the Works Corps; personal name, 2026-10-28) → `LR_vocab_cultural.md`
+- **Hidēra** (a Hiku retainer house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hōbi** (a Kamora sea family; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Hunabe** (imperial governor of Yunatei (Mar 1930 – Mar 1936); Katemi Hunabe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Hoinari** (Imperial Liaison at Sinkamori (Jul 1935–), a woman; Meha Hoinari, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Hanoreso** (deputy head of the Security Branch (1938–), a woman; Sogituna Hanoreso, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Hanbedu** (permanent head of the Interior (1935–); Eogimira Hanbedu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Hanōde** (the ambassador Onasebu's wife; hostess at Honara's wedding (Jun 1923); Egatī Hanōde, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Hōberu** (Adjutant-General (Mar 1938–); Eiko Hōberu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Haisune** (commander of the 1st Division (1938–); Ūnobare Haisune, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hāsebu** (commander of the 11th Division (1935–38); Enu Hāsebu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hadimu** (commander of the 14th Division (1935–38); Mairōde Hadimu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hanibe** (commander of the 25th Division (1935–39); Nēgoraba Hanibe, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōsamu** (commander of the 8th Division (cadre) (1941); Saigi Hōsamu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hēdomu** (commander of the 23rd Division (cadre) (1941); Enu Hēdomu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōnaben** (an Eiko grandson, a signals lieutenant (Kin); Eiko Hōnaben, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōtenu** (army attaché at Tokyo (1938–); Mōganeru Hōtenu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōsaden** (army attaché at Tokyo (1891–96); Mōganeru Hōtenu's father; Mōganeru Hōsaden, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hakinu** (the Crimson Lotus's second (1940–); commanded the westbound carrier force, 8–10 Dec 1941; Mika Hakinu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōdemu** (chief of the Navy Budget Office (1935–); kept the hidden book; Banēda Hōdemu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hotemiru** (commander of the Western District (1938–); Narēbu Hotemiru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōmiran** (commander of the Berei Kunai lagoon station; Kenau Hōmiran, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hohu** (commandant of the Army Flying School (1939–); Basohe Hohu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hauna** (the China programme's man in China (1937–); Chausen Hauna, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hūgu** (commander of Narada's air group (1940–); Hahetesa Hūgu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hidasoro** (commandant of the Officer-Training Corps (1938–); Teisokaru Hidasoro, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hatoran** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hanbari** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōgeru** (the Kamora retainer line of marine officers, registered under its own name in 1884 (Senoruka's family name, Q4); family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōmanire** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hōsēbane** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hēnomuru** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Hamrese** (the Order of the Peacock, 1936; *Hamrese Kahē* the Peacock in Gold; alts Hamse, Hamreiseta; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Hirito** (the crown's thanks, a letter under the black seal; alts Henhiri, Hirihen; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Heturi** (the Gallantry Medal, 1936; alts Turihetu, Keruhetu; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Hadaren** (Raiga's younger brother (b. c.1882), of the Imperial Kin; Enu Hadaren, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Hōneri** (Keridōma's daughter and heir (b. c.1898), a woman; Mone Hōneri, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Hauri** (chair of the Hokubi house trust (1936 →), a woman (b. c.1889); Kanino Hauri, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Haumade** (Ogasena's son and heir (b. c.1903); Erawa Haumade, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Haumeri** (Rōbadi's sister (b. c.1879); Sinha Haumeri, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Humenō** (seal (the stamp); new word, 2026-10-30) → `LR_vocab_other.md`
+- **Humenō Sogi** (the Privy Seal, spoken *Humenō*; alts Matinhu Sogi · Hanma Sogi; 2026-10-30) → `LR_vocab_governance.md`
+- **Humenō Kau** (the Counsellors of State, spoken *Ho*; alts Rokaje · Saikau; 2026-10-30) → `LR_vocab_governance.md`
+- **Henkoto Radaiha** (the Constitutional Bench, spoken *Ken*; alts Henkoto Kau · Kauniko; 2026-10-30) → `LR_vocab_governance.md`
+- **Heyo Koku** (the Interior; minister *Heyo Sogi*, permanent head *Heyo Hei*; alts Mire Koku · Remihe Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Henko Sataro Koku** (the Imperial Industrial Ministry; alts Resa Koku · Hedemu Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Henko Daru Koku** (the Ministry of Power (from 1935); alts Kosohu Koku · Ridoha Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Haketo** (the Closing Order (Dec 1940); alts Kuneto · Sononto; 2026-10-30) → `LR_vocab_governance.md`
+- **Hedōme** (the Rubber Table (Tarakuna, March 1936); alts Toumena · Nurēka; 2026-10-30) → `LR_vocab_governance.md`
+- **Horenuna** (the Hinamori bridge's dedication name; alts Nunamano · Sasenuna; 2026-10-30) → `LR_vocab_geographic.md`
+- **Hirinōmi** (the Gumadaru dam's dedication name; alts Isotarena · Renisota; 2026-10-30) → `LR_vocab_geographic.md`
+- **Horemira** (the Bar Cut's dedication name; alts Tuibe · Monrehi; 2026-10-30) → `LR_vocab_geographic.md`
+- **Haisomri** (Sinkamori's new graving dock's dedication name (after the yard-master, 1868); alts Netuhiti · Kerutōro; 2026-10-30) → `LR_vocab_geographic.md`
+- **Hasonihu** (the northern gorge dam's dedication name; alts Kehinihu · Tamākehu; 2026-10-30) → `LR_vocab_geographic.md`
+- **Hanmai Machu** ("the China Road", the China transit road's nickname; 2026-10-30) → `LR_vocab_other.md`
+- **Hodun Machu** (the Works Corps roads' nickname, after Hodun; 2026-10-30) → `LR_vocab_other.md`
+- **Hunri** (police — the word, a police force; alts Orimai · Kuise; replaces *Tararuko*; 2026-10-30) → `LR_vocab_other.md`
+- **Hunri Kogu** (the head of any police force; alts Hunriko · Timou; 2026-10-30) → `LR_vocab_governance.md`
+- **Hunrida** (constable; alts Netusuda · Gebai; 2026-10-30) → `LR_vocab_governance.md`
+- **Hosekesu** (the Gendarmerie (Jul 1937); a gendarme *Hoseke*; its commandant *Hosekesu Kogu*; alts Heneke · Remhā Hunri; 2026-10-30) → `LR_vocab_governance.md`
+- **Hokunetuda** (the Inspector-General of Police; alts Deinetuda · Netu Kogu; 2026-10-30) → `LR_vocab_governance.md`
+- **Hedarune** (physicist (cosmic rays; the latitude effect, 1927–28); first professor of physics at Bandumori Technical University; Hahenomu Hedarune, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Hunesaro** (rice breeder; first head of the Rice Experiment Station; Sankami Hunesaro, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Hanrū** (a Hona form of a Han family name (Hona-Han); family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Hōmarune** (a lesser titled house with officer service; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Hotemo** (a firm's name as a family name (the coffee house Hotemo, [[LR_vocab_other]]); family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Henko Odeso** (the crown's envoy, at Taipei and at Colombo; the Imperial Liaison to 1935; 2026-10-30) → `LR_vocab_governance.md`
+- **Hōmiru** (contract interpreter and translator in China's Foreign Ministry (1933–), a Hona-Han of Kowamori; in China Mai Hui-chen; Makanu Hōmiru, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Huraire** (the rock at Mikana Bay's mouth — real El Fraile Island; the Island Fortress Works' rock fort; nativized toponym; alts Nehotuhe · Kegotā; C5, 2026-11-21) → `LR_vocab_geographic.md`
+- **Hūnega** (darter, the snakebird; *the Darter*, the Torpedo Bomber 38's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Hodemen** (waterhen; *the Waterhen*, the Utility Amphibian 39's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Hōhika** (the reaping; service slang "the harvest"; alts Retati · Ninutū; names batch 7, 2026-11-29) → `LR_vocab_other.md`, `LR_vocab_governance.md`
+- **Haretune** (the Deutsch-Asiatische Bank's Hona chief cashier at Kowamori; Tarei Haretune, personal name, "the still water", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Henosuda** (Mitsui Bussan's Hona chief clerk at Tarakuna; Sasemi Henosuda, personal name, "the second dawn", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Herusona** (Tarada head, executed 1936; Tarada Herusona, personal name, "Heru's oath"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Hiku Giko** (Hokutei major clan; "the northern fields", a house tradition; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Hira** (the house of Hira Rehi and Hira Daru; family name, "the kindled"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Hogora** (garrison general, handed over the capital; Kēseni Hogora, personal name, "the evening rain"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Honara** (the first Kora sovereign, the Empress 1935–40; Kora Honara, personal name, "sky"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Horuden** (Madasa Horuden, Madasa's anti-aircraft design company with Krupp's tenth, from 1928; company name, "the high shield", German joint projects, 2026-12-03) → `LR_vocab_governance.md`
+
+### I
+- **Iremori** (the battle where Soneka humbles Sana, c.1060) → `LR_vocab_cultural.md`
+- **IIA (Imperial Intelligence Agency)** → `LR_vocab_governance.md`
+- **Inraimori** (Yawnghwe / Inle) → `LR_vocab_geographic.md`
+- **Irawa Mira** (Irrawaddy) → `LR_vocab_geographic.md`
+- **Irawatei** (Tei #2) → `LR_vocab_geographic.md`
+- **Itanaka** (Itanagar) → `LR_vocab_geographic.md`
+- **Ihanrūda** (Middle Private (Hona's own grade)) → `LR_vocab_military.md`
+- **Imoi** (the Arch, the Senior Mate's mark and nickname) → `LR_vocab_military.md`
+- **Inbunjun** (the Navy ("armed ship groups"); *Inbunjun Tiko* = Naval Aviation) → `LR_vocab_military.md`
+- **Itero** (regiment) → `LR_vocab_military.md`
+- **Ikumari** (Tenada's son, "the army's general"; CGS 1909–19; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Inohedu** (the young officer of January 1935; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Imuhā** (Tomeneso's elder daughter, d. 1925; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Ibenaru** (the Trust's commissioner at Kohimamori (1925–33), of a lesser titled house of the Centre; Raisado Ibenaru, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Imadure** (Foreign Minister (Apr 1935 – Apr 1940); Enu Imadure, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Inaure** (minister (Jun 1935), then ambassador (Sep 1935–), to China, a woman; Nasekan Inaure, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Imaromi** (Imperial Liaison at Kowamori (Jul 1935–), a woman; Ohonai Imaromi, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ibēsa** (head of the IIA's Room 6, the Red Room (1935–); Sukanai Ibēsa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Inamesa** (the Hona physicist at Washington (26 Jan 1939); secretary of the Uranium Committee, a woman; Ihomi Inamesa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Inoberu** (director-general of the Imperial Railways (1935–); Asonai Inoberu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Imbaru** (head of the Plan Shares Trust (1935–); Sukanai Imbaru, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Imaudo** (a founder of the Communist Party (1921), a Hona-Han; Moisan Imaudo, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Inosade** (commandant of the Imperial Military Academy (1935–38); Mēdahono Inosade, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Iranode** (commander of the 7th Division (1939–); Ruwatuna Iranode, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Isabeno** (commander of the 20th Division (1939–); Hōsēbane Isabeno, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Idasun** (Ekera's elder son, Hokubi's heir; a colonel of the Hokubi school (Kin); Hokubi Idasun, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ikēdu** (military attaché at Washington (1935–); Inēmoda Ikēdu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Imaseru** (military attaché at London (1936–); Tumēra Imaseru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ihanu** (colonel of the 4th Naval Infantry Regiment; Kēmuba Ihanu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Irasen** (first captain of Henkowa (Jul 1940–); Bunomi Irasen, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Imra** (head of the Coast Guard (1929–37); Rinai Imra, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Itau** (commandant of the naval air training station, Hakorakai (1935–); Nogimira Itau, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Imehīsu** (commander of the naval air wing, North Tungning (1938–); Gutu Imehīsu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ibādara** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Inēmoda** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Irutiru** (the Nursing Medal, 1891; alts Tiruno, Tiruho; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Ihōhiku** (the Long Service Medal, 1881; alts Hikūtōro, Tōrohiku; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Imohen** (chair of the Home house trust (1936 →) (b. c.1880); Nasenomu Imohen, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Inbunjun Hunri** (the navy's provost corps; alt Inbunjun Netusu; 2026-10-30) → `LR_vocab_governance.md`
+- **Inoseri** (high jumper, bronze 1932; Muraka Inoseri, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Itorenisa** (Kanbeto actress (*The Girl Who Flew*, 1935); refused by the China volunteers, a woman; Moihen Itorenisa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Ikanume** (mathematician (algebra), of Emmy Noether's circle at Göttingen, a woman; Rehinai Ikanume, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Inse** (geodesist of the Admiralty Hydrographic Office; Sukanai Inse, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Imēwa** (astronomer; first director of the Hill Observatory, a woman; Kahubo Imēwa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Imerasa** (pathologist; Rector of the Imperial University of Tarakuna, a woman; Rahotuna Imerasa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Inaisuha** (led the 1925 escape; Ohimtu Inaisuha, personal name, "rain on the leaves"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Iseruna** (London branch head of Jikomachu (from 1931); Kanrai Iseruna, personal name, "the evening lamp", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+
+### J
+- **Jungo** (the military, all services — soldiers' slang, never formal) → `LR_vocab_military.md`
+- **Juranu** (swimmer, 4×200 m relay bronze 1936; Odaneme Juranu; in America, Jerry Odaneme, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Jōsoka** (booby (the seabird); *the Booby*, the Dive Bomber 39's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+
+### K
+- **Kahin** (Kachin hills and people) → `LR_vocab_geographic.md`
+- **Kénmena** (the native script, "blade-letters" — square, straight strokes; **90%+ of all Hona writing**. ← *Kén* the blade + *Mena*. Angular because the native hand was formed on **bamboo, wood and stone**, not palm leaf. **⚠ INSCRIPTIONAL, not administrative, until Heruna 1290+.** Three hands: carved-monumental, chancery-formal, running-fast. Write **`Kenmena`** in running text, diacritic in the dictionary only. RETIRES ~~Hontomena~~; **LOCKED 2026-09-29**) → `LR_vocab_cultural.md`, `LR_script.md`
+- **Kazonuma** (the **command register** — the third, situational axis. A **SWITCH, not a ladder**: suspends courtesy and rank entirely; no closers, no topic marker, no honorific/humble prefixes, no classifiers. **The on-duty-and-under-arms tongue, not the wartime tongue** — live in peacetime drill. **Cannot mark gender. Cannot be inherited.** Yes/no = `Da`/`Naa`; **DEPLOYED 2026-09-29**) → `LR_registers.md`
+- **Kasekehu** (the Crown Party — party name, 'blossom-flame', the padauk; 2026-10-09) → `LR_vocab_governance.md`
+- **Kasenuma** (the modern name for the **taught standard** — *Kase* standard + *numa*; what every child born since the 20th century is schooled in. Older formal name **`Nantanuma`** (palace-tongue); the rename is political. **A VARIETY, not a register** — the roof over the regional tongues, not one of them. Author coining 2026-09-29; the standard itself is Etomi's school standard of the 1820s–40s) → `LR_diachronic.md` § The regional tongues
+- **Kaibū / Bū / Kaibū Hanma** (war horn / horn / coded signature horn-signal) → `LR_vocab_military.md`
+- **Kamazara** (the Hanura ruler; Hanmei-era; WIP) → `LR_vocab_cultural.md`
+- **Ken** (nine; replaces retired numeral *Koki*) → `LR_vocab_core.md`
+- **Koki** (reserved ancient mountain range; retired as the numeral nine) → `LR_vocab_geographic.md`, `LR_vocab_core.md`
+- **Koina** (ritual self-extinction — the Crossing-cut; NOT seppuku) → `CULT_warrior.md`
+- **Kōhinma** (Mone's capital ~650–900, the pre-Fall name of Menumori; re-coined 2026-10-02 — was *Narakota*) → `LR_vocab_geographic.md`
+- **Kosekota** (living -kota town (Kyaukse)) → `LR_vocab_geographic.md`
+- **Kurenda the Wrathful** (the Heruna crusade-preaching warrior-abbot) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Kaunda** (the formal head-cloth) · **Kintana** (the gilt sacred manuscript) → `LR_vocab_cultural.md`
+- **Kana** (the crow-omen) → `LR_vocab_religious.md`
+- **Keta** (era / age; native root) → `LR_vocab_governance.md`; the ten era-names (Tana/Gi/Mone/Sotowa/Heruna/Sakantatei/Kurama/Sataro Keta) → `LR_vocab_cultural.md`
+- **Koren the Pretender** (Korenda warlord; claimed the Henko title) → `LR_vocab_cultural.md`
+- **Kura Nomada** (the unifier; 1st emperor) → `LR_vocab_cultural.md`, also `FR_3rdUnification.md` / `FR_interregnum.md`
+- **Kuranamei / Kurarenmei** (the two founding proclamation-names; *Kurarenmei* official, *Kuraren* the common and foreign form — the 2026-10-02 re-coin reversed, author ruling 2026-10-11, ledger #51; the state names: Kurarenmei 1820–1930 → Hona Haikoku 1930–33, the Republic → Miraren from 1935) → `LR_vocab_governance.md`
+- **Kanda Tunai** (Cardamom Mountains) → `LR_vocab_geographic.md`
+- **Kanrai / Kemoi / Kenra** (family names; re-spelled 2026-10-02 — were Khera/Khora; *Katori* struck 2026-10-29 → Katemi) → `LR_naming.md`
+- **karma** (Pali) → `LR_vocab_religious.md`
+- **Keirino** (Guilin) → `LR_vocab_geographic.md`
+- **Keto** (lead) → `LR_vocab_other.md`
+- **Kikona Ronai** (Java volcanic chain) → `LR_vocab_geographic.md`
+- **Kingdom-naming three-era principle** → `LR_naming.md`
+- **Kobamori** (Cao Bang) → `LR_vocab_geographic.md`
+- **Kohau** (coffee; replaces `Kofa` 2026-10-11) → `LR_vocab_culinary.md`
+- **Koi** (copper) → `LR_vocab_other.md`
+- **Koku** (government, productive root) → `LR_vocab_governance.md`
+- **Kokhu** (present/modern) → `LR_vocab_other.md`
+- **Komira** (Comilla) → `LR_vocab_geographic.md`
+- **Kontomori** (Can Tho) → `LR_vocab_geographic.md`
+- **Kora Giko / Kura Giko** (imperial clan + extinct main line) → `LR_vocab_cultural.md`
+- **Korato Mori / Koratomori** (Korat) → `LR_vocab_geographic.md`
+- **Kowamori** (Guangzhou) → `LR_vocab_geographic.md`
+- **Kujo** (sugarcane) → `LR_vocab_other.md`
+- **Kunaisen** (island-banishment-for-life sentence) → `LR_vocab_governance.md`
+- **Kunara** (peninsula) → `LR_vocab_geographic.md`
+- **Kunmino** (Kunming) → `LR_vocab_geographic.md`
+- **Kura Niden** (local name of the Grand Palace — the old Kura-built palace at Tarakuna, a museum since the Republic; Hona name of "the Grand Palace" to coin; replaces `Kura Nantai` 2026-10-11) → `LR_vocab_governance.md`
+- **Kaduri** (carrier air group, "the brood") → `LR_vocab_military.md`
+- **Kahasu / Kahasuda** (brigade / Brigadier) → `LR_vocab_military.md`
+- **Kānita / Kānitada** (swallow (new root) / the signals rating) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Kareisa (navy use)** (*a Seal* — sailors' nickname for three year-notches) → `LR_vocab_religious.md`, `LR_vocab_military.md`
+- **Kehan** (the Master Sergeant's field clip) → `LR_vocab_military.md`
+- **Kema (rank use)** (the rank prefix "head"; the Captain's field clip) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Kemada / Kemagahan / Kemahirun** (Captain (army) / Master Sergeant / Senior Lieutenant (navy)) → `LR_vocab_military.md`
+- **Kemasoihu / Kematanheda** (Chief Air Marshal / Flight Captain (1923–35)) → `LR_vocab_military.md`
+- **Kijun** (the Army ("Foot Walkers"); *Kijun Tiko* = Army Aviation) → `LR_vocab_military.md`
+- **Kenaro** (the Mukden captain, 1904–05; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Kanorehina** (the Bengal line commander, 1917; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Kēsonade** (house name: a Saigi retainer house, struck 1936; 2026-10-24) → `LR_vocab_military.md`
+- **Komuren Tekuna / Komuren Iranusu** (the commoner siblings who founded Tarinase, the airline, 1921; personal names, 2026-10-24) → `LR_vocab_military.md`
+- **Keridōma** (head of Mone; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Kodemina** (consul-general at Johannesburg 1905–10; personal name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Kemarodu** (cavalry general, the face of the light-tank school; personal name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Kaibe** (the Hatenmori registry clerk who sold the dead household's entries (1925); Miranomu Kaibe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kibena** (Tekira's school friend from the back streets (b. 1925), in Tarakuna from c.1938; Numi Kibena, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kadeso** (an army sergeant of Mēsom's columns (1935); Tumri Kadeso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kanube** (chair of the House's Defence Committee (Jan 1940–); Hahenomu Kanube, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kasarūdi** (the Southern Bloc's leader (1935–), a Hona-Han commoner; Saihado Kasarūdi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kanēwa** (permanent delegate to the League (May 1935–), a woman; Maruna Kanēwa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kaudi** (ambassador at Moscow (1938–), at Kuibyshev from Oct 1941, a woman; Sasemi Kaudi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kēdora** (consul-general at Shanghai (1933 – Sep 1939); Sedēhe Kēdora, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kamaresu** (head of the Berlin embassy's consular section (1934–39); Ruwanai Kamaresu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kanoru** (consul-general at Hamburg (Apr 1939–); Murumi Kanoru, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kahubo** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kirunto** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Kēseni** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Koinehi** (head of Hona's malaria doctors in Ceylon (1934–35), a woman; Meketuna Koinehi, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kemuranō** (chief minister of Yunatei (Jun 1938–), a Bai of the Dunari family; Dunari Kemuranō, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kaserudo** (Director of Naval Intelligence (1935–); Senōbade Kaserudo, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kesaime** (watch officer at the Tungning listening station (1940–), a woman; Wame Kesaime, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Katiru** (director of the Gumadaru dam (1935–); Gugitunai Katiru, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kaudere** (head of the Memorial Commission (c.1912–34); Mone Kaudere, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kemirāha** (permanent head of the Foreign Ministry (1935–), a woman; Nasenomu Kemirāha, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kansudo** (permanent head of Power (1935–); Hikituna Kansudo, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Kaseba** (East Army Inspector (1936–39); Kaibōsu Kaseba, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kodu** (the army's Provost Marshal (1939–); Iruhumi Kodu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kuneda** (chair of the loyalists' Review Board (1935–36); Gesēbaru Kuneda, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kaitu** (head of the General Staff's Japan desk (1936–); Hatoran Kaitu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kuiti** (commander of the Upland Command (1936–38); Eogimira Kuiti, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kemudaru** (commander of the 5th Division (1935–38); Wanuma Kemudaru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kaumedu** (commander of the 12th Division (1935–39); Bērudomo Kaumedu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kenēso** (military attaché at Paris, then Vichy (1935–); Raumida Kenēso, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kidi** (one of the eleven of 1925 (a commoner major; later the Works Corps); Tuhemi Kidi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kehou** (captain with the Boers in the Transvaal (1899–1901); Sokuno Aunu's father; Sokuno Kehou, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kodenahu** (naval attaché, Tokyo (1936–); Tēnobe Kodenahu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kaisoru** (commander of the Pacific District (1935–39); commander of the Capital District (1939–); Gōnade Kaisoru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kudenu** (commander of the Keelung detachment; Senior Naval Officer, Tungning (1938–); Gōnade Kudenu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kebo** (commander of the Tarikomori Station (1935–39); Kēmuba Kebo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kodem** (head of the Coast Guard (1919–29); Ohonai Kodem, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kemahonita** (commandant of the Air Cadet College (1935–); Ibādara Kemahonita, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Keradai** (head of the naval fighter staff (Jun 1939–); Erawa Keradai, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kuhui** (the capital's air defence controller (1938–); Asonai Kuhui, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kironu** (head of the Women's Volunteer Service's signals branch, a civilian (1939–), a woman; Kenra Kironu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kaumo** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kēmuba** (a Mara retainer family, registered under its own household name in 1884; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kaibōsu** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kūdenari** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kēdabo** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Kasenu** (the Padauk Medal, 1936/37; alts Tūkase, Kasetūta; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Komasena** (Sinka's head, elected by the Lion's Council at Goho (Apr 1941) after Danehu stepped aside (Feb 1941); Sinka Komasena, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Kononai** (the submission-name of the Mugarawa main line's survivors (1936); family name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Kehumon** (the Samomori works' dedication name; alts Anesakehu · Sēsoren; 2026-10-30) → `LR_vocab_geographic.md`
+- **Kahē · Mihu** (the Hēmba twin refineries' dedication names, "Gold and Silver"; alts Kuke · Tōma, Rehi · Naku; 2026-10-30) → `LR_vocab_geographic.md`
+- **Kenteni** ("the Nine Pillars", the Hinamori bridge's nickname; 2026-10-30) → `LR_vocab_other.md`
+- **Kunemira** ("the Empty River", the Bar Cut's nickname; 2026-10-30) → `LR_vocab_other.md`
+- **Kijun Hunri** (the army's provost corps; alt Kijun Netusu; 2026-10-30) → `LR_vocab_governance.md`
+- **Kiraune** (platform diver, bronze 1936, a woman; Raunesa Kiraune, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Kesaure** (latex chemist; director of the Rubber Research Institute, a woman; Ruwanai Kesaure, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Kanbeto** (studio — the Cantonese studio at Kowamori (1925); company name, 2026-10-30, people and learning) → `LR_vocab_governance.md`
+- **Kesahinu** (first secretary of the China embassy (1936–); Sanūmi Kesahinu, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Kanune** (eel; *the Eel*, the Electric Torpedo 37's nickname; 2026-11-17, naming pass) → `LR_vocab_military.md`
+- **Koneseka** (passenger; *the Passenger*, the Medium Bomber 37's nickname; 2026-11-17, naming pass) → `LR_vocab_military.md`
+- **Kunai Girakai** (the Island Fortress Works' register name, "island citadel"; alts Tuhe Girakai · Emau Girakai; C5, 2026-11-21) → `LR_vocab_geographic.md`
+- **Kuwōen** (koel; *the Koel*, the Medium Bomber 39 and the Reconnaissance 39's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Kōrumo** (pond heron, the paddybird; *the Paddybird*, the Liaison 39's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Kitiri** (lapwing; *the Lapwing*, the Attack 37's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Kourati** (Onasebu's son, m. Ruth Callender 1928; Hiku Kourati, personal name, names batch 7, 2026-11-29) → `LR_vocab_cultural.md`
+- **Kēsoka** (Nakehu's Tokyo representative (from 1934), for Japan's fuel buyers; Tikemi Kēsoka, personal name, "the quiet moon", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Kiōre** (head of Tehomi's London agency (from 1918); Hotemo Kiōre, personal name, "the cool shade", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Kuiraki** (a Kowamori yard driver, plot row 11; Tukanai Kuiraki, personal name, "good fortune", piece 12, 2026-12-04) → `LR_vocab_cultural.md`
+- **Kadehu** (the master armourer of the white-and-gold armour; Resami Kadehu, personal name, "steady", piece 12, 2026-12-04) → `LR_vocab_cultural.md`
+- **Kainedo** (the exile adviser to Japan's Army Hona desk; Senuhōrida Kainedo, personal name, "the kept oath", piece 13, 2026-12-05) → `LR_vocab_cultural.md`
+- **Kesada** (abbot, the sealed reserve heir; Kura Kesada, personal name, "still water"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Kōdatu** (read the ledger at the Tirumei Trial; Runōre Kōdatu, personal name, "the bell at dusk"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Kumhi** (commander of the Empress's guard; Kamora Kumhi, personal name, "the sea-mist"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+
+### L
+- **Nanmei** (alliance / pact) → `LR_vocab_governance.md`
+- **Enkora** (the Hona tea-rite; an eaten course of `Hahom` + a poured course) → `LR_vocab_cultural.md`, `CULT_arts.md`
+- **Ehunda** (the eastern liberator whose rising, 1418–27, ended the Ming's war of seasons, the victory shared on the roll; his House `Sehura` from 1428) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Library of Menumori** (the Mone script-and-scripture hall; burned at the Sack; era-3) → `LR_vocab_religious.md`
+- **Emira** (the warrior-monk martyred for calling the Cleansing slaughter; era-6) → `LR_vocab_cultural.md`
+- **Endu** (the flag-captain who opened the boom at Hokumari; era-6) → `LR_vocab_cultural.md`
+- **Nankun Affront** (the Ming seizing a king on Ho Nankun; deep root of the recover-Sri-Lanka obsession) → `FR_heruna.md`, `DIPLOMATIC.md`
+- **Rana Giko** (Sokaitei sub-Giko) → `LR_vocab_cultural.md`
+- **Nanha / Nanha Giko** (Setatei sub-Giko + city) → `LR_vocab_cultural.md`, `LR_vocab_geographic.md`
+- **Setatei** (Tei #5) → `LR_vocab_geographic.md`
+- **Nasakai** (Lao Cai) → `LR_vocab_geographic.md`
+- **Enko** (tea) → `LR_vocab_other.md`
+- **Enkomori** (Pu'er, Tea City) → `LR_vocab_geographic.md`
+- **Ekano** (Lijiang) → `LR_vocab_geographic.md`
+- **Lim Si** (Tungning Hokkien-Chinese clan) → `LR_vocab_governance.md`
+- **Rinantei** (Tei #8) → `LR_vocab_geographic.md`
+- **Nuorai** (plains/plateau) → `LR_vocab_geographic.md`
+
+### M
+- **Mabeto** (Ronbe's romantic lead; a one-year volunteer in signals; Raisado Mabeto, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Mahona** ("the not-Hona"; internal-other legal category; ← *ma-* + Hona; replaces *Enhona*) → `LR_vocab_cultural.md`
+- **Maugamori** (planned deep-water port (Tanjung Priok slot)) → `LR_vocab_geographic.md`
+- **Meitekota** (living -kota town (Meiktila)) → `LR_vocab_geographic.md`
+- **Meto** (cradle-decrees; pro-natalist edicts; ← *mwe* + -to) → `LR_vocab_governance.md`
+- **Machu** (road / major road / trunk route — NOT an ordinary street; *ch* /tʃ/ legal per the 2026-07-29 ruling) → `LR_vocab_geographic.md`
+- **Mihekamori** (planned deep-water port (Belawan slot)) → `LR_vocab_geographic.md`
+- **Morasu** (show / display) → `LR_vocab_governance.md`
+- **Museru** (museum) → `LR_vocab_governance.md`
+- **Meito** (steamed bun ← Sinicized *Mantou*; the Sinka founding-trade) → `LR_vocab_cultural.md`
+- **Migu** (league; names the **Tama Migu**) → `LR_vocab_governance.md`
+- **mihada** (the everyday cloth-window; sacred form *Nakorahin*) → `LR_vocab_cultural.md`, `CULT_material.md`
+- **Mongi Tora** (Heseru's signature Anti-Mongol victory at the northern gate-pass) · **the Mongi-sora** ("the Sky-Gate Sorrow"; the armada-disaster grief-name) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Menumi** (the Mone court hand's exemplar canon, incl. the first Hona-made characters — a character practice, not a script) → `LR_vocab_religious.md`
+- **Menuseda** (the Great Stupa of Menumori; era-3) → `LR_vocab_religious.md`
+- **Mone emperors** (Tenura / Sonuda / Mirena / Honuka; + the locked Hunara) → `LR_vocab_cultural.md`
+- **Menumori** (the Mone capital's post-Fall and 1940 name; archaic **`Kōhinma`**) → `LR_vocab_geographic.md`
+- **Mone Fall episodes** (the Compact of Five / the Refusal / the Turning / the Sack of Kōhinma; [mythologized]) → `LR_vocab_cultural.md`
+- **Mintai** (sanctified civil dynasty; Mone only) → `LR_vocab_governance.md`
+- **Monda** (clan-crest) → `LR_vocab_cultural.md`
+- **Mekara** (the delta gunpowder-realm; era-6; retires "Banda") → `LR_vocab_geographic.md`
+- **Monkara** (the False Dawn near-unifier; era-6) → `LR_vocab_cultural.md`
+- **Magu Giko / Eru Giko / Haka Giko / Sai Giko** (Irawatei sub-Giko) → `LR_vocab_cultural.md`
+- **Mikowamori** (Malacca; a Hona name from its founding, never renamed) → `LR_vocab_geographic.md`
+- **Mēyu** (Malay) → `LR_vocab_cultural.md`
+- **Mēyukunara** (Malay Peninsula) → `LR_vocab_geographic.md`
+- **Mandara** (Mandalay) → `LR_vocab_geographic.md`
+- **Mara** ("middle"; *Mara Nunka*, the Strait realm's self-styled "Middle Kingdom") → `LR_vocab_cultural.md` *(Maphora retired 2026-10-02)*
+- **The sea tongue** (the maritime regional dialect; a second standard in the islands) → `LR_strata.md`; the seven tongues → `LR_diachronic.md` § The regional tongues
+- **Matrilineal element rule** → `LR_naming.md`
+- **Mekoa Giko** (Sokunatei sub-Giko) → `LR_vocab_cultural.md`
+- **Mekona Mira** (Mekong) → `LR_vocab_geographic.md`
+- **Mekoruji** (era-6 coining) → `LR_vocab_military.md`
+- **Meikumori** (Mergui/Myeik) → `LR_vocab_geographic.md`
+- **Mengiso** (Mengzi) → `LR_vocab_geographic.md`
+- **Mihai Kunai** (Caroline Islands) → `LR_vocab_geographic.md`
+- **Miha** (Sri Lanka NE monsoon) → `LR_vocab_geographic.md`
+- **Mikowa Tora** (Strait of Malacca) → `LR_vocab_geographic.md`
+- **Mira** (river) → `LR_vocab_geographic.md`
+- **Mirada Giko** (HimaTei sub-Giko) → `LR_vocab_cultural.md`
+- **Miraren** (Miraren Banko 1882; the realm's formal name from 1935) → `LR_vocab_governance.md`
+- **Horen / Horenese** (modern international exonym, 19th century onward; replaces *Mirarenese*) → `LR_vocab_cultural.md`
+- **Mitomori** (My Tho) → `LR_vocab_geographic.md`
+- **Modifier-before-noun (head-final, Burmese)** → `LR_grammar.md`
+- **Mogo Giko / Mogomori** (Sokaitei sub-Giko + Mogok) → `LR_vocab_cultural.md`, `LR_vocab_geographic.md`
+- **Mone Giko / Mone / Mone Henkokai** (Tenaritei major clan + the Mone dynasty — never a people) → `LR_vocab_cultural.md`, also `LR_diachronic.md`
+- **Mori / Morihei / Morēi** (city / downtown / suburbs) → `LR_vocab_geographic.md`
+- **Morika** (living) → `LR_vocab_cultural.md`
+- **Mori Continuous Suffix Rule** → `LR_phonology.md`
+- **Morpheme aesthetic** → `LR_aesthetic.md`
+- **Mudoi** (soldiers; plural of *Mudai*) → `LR_vocab_military.md`
+- **Mugarawa Giko** (Sokaitei major clan) → `LR_vocab_cultural.md`
+- **Musomari** (era-6 coining) → `LR_vocab_military.md`
+- **Magida** (the engine rating, "the fire") → `LR_vocab_military.md`
+- **Mautiko** (the black eagle (the living bird), "the dark hawk") → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Meke (nickname)** (*the Leaf* — the Second Lieutenant) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Merobe** (department — a ship's, or a ministry's or bureau's) → `LR_vocab_military.md` · `LR_vocab_governance.md`
+- **Mihakin** (company (army), "one rice") → `LR_vocab_military.md`
+- **Mirobi** (the Ring, the Boatswain's mark and nickname) → `LR_vocab_military.md`
+- **Miteika** (ship's division, "one tea") → `LR_vocab_military.md`
+- **Mituram** (the Single Wing, the aircrew badge) → `LR_vocab_military.md`
+- **Moini** ("the lead bird" = leader (the old Air Force's titles)) → `LR_vocab_military.md`
+- **Mūkanu** (battalion, "battle-body") → `LR_vocab_military.md`
+- **Munire** (the Chief of the Naval War Staff, 1935–41; personal name, 2026-10-23) → `LR_vocab_military.md`
+- **Mekairu** (Saigi's general at the Pearl River, 1877; the first War Minister; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Mehiru** (Senai's niece and secretary; personal name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Mukena** (minister in London 1903–14; personal name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Mosuhe** (the Foreign Ministry's senior English interpreter, a woman; Kenra Mosuhe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Medaruseni** (keeper of the palace chancery's archive (1890s–1925); Sokuno Medaruseni, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Mairan** (presiding judge at the Tirumei Trial (1933); Tuhemi Mairan, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Mirahe** (the Republic's Finance Minister (1930 – Apr 1933), the gold man; Nogimira Mirahe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Mitaunesa** (Vice-president of the Senate (1940–), a woman; Meha Mitaunesa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Moharo** (consul-general at Calcutta (Jul 1930 – Jun 1936); Tikemi Moharo, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Mōsana** (governor of the Miraren Banko 1935–42; personal name, 2026-10-28) → `LR_vocab_cultural.md`
+- **Moinada** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Mouneta** (Imperial Liaison at Colombo (1918 – May 1935), a woman; Nogimira Mouneta, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Munume** (Imperial Liaison at Eogimori (Jul 1935–); Kenau Munume, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Mautahe** (chair of the Pearl Industrial Board (1936–); Kusau Mautahe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Maisene** (head of the Treasury's Kowamori sub-treasury (1937–), a woman; Kenra Maisene, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Mouro** (chief minister of Sokunatei (Oct 1936–); Hākonai Mouro, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Moredasu** (chair of the Uranium Committee (1939–); Nogimira Moredasu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Mesaune** (head of the IIA's Room 3, the Green Room (1935–), a woman; Meha Mesaune, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Moranine** (head of the Memorial Commission (1935–), a woman of a Mone cadet line; Mone Moranine, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Mūrida** (governor of the Land Bank (1935–); Iruhumi Mūrida, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Menrōsa** (permanent head of Industry (1935–); Bunraso Menrōsa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Moisan** (a Hona form of a Han family name (Hona-Han, Kowamori); family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Moheiru** (the army's first Provost Marshal (1935–39); one of the eleven; Sukanai Moheiru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mubaren** (commander of the Capital Command (1936–); Hiku Mubaren, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mairesu** (commander of the Western Command (1939–); Enu Mairesu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Muhare** (commander of the Islands Command (1939–); Erawa Muhare, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mabēsa** (commander of the 20th Division (1935–39); Sedanōbe Mabēsa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Midē** (one of the six ringleaders of the November 1936 plot (prison, no execution); Kanino Midē, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mōdani** (a Kora nephew, a serving lieutenant killed in a "bandit ambush" on the Kahin frontier road (1925); Kora Mōdani, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Moredu** (commander of the Western District (1935–38); Tēnobe Moredu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mēgaru** (head of the Submarine Office (1935–); Kanino Mēgaru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Moiniso** (head of the China volunteers' programme and its selection board (Aug 1937–); Nonai Moiniso, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mōnari** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mēdahono** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mūrasena** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mairōde** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mōganeru** (a lesser titled house of the Centre; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Mekeno** (mentioned in orders, the bronze leaf; alts Mekesu, Rehumeke; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Mangeru** (Enōbi's son and heir (b. c.1899), a baptismal name in Hona sound (as Rorenso); Mika Mangeru, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Maite** (Enōbi's wife (b. c.1880), born Sebana, a baptismal name in Hona sound; Sebana Maite, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Meisu Koku** (the Ministry of Provinces; alts Nōken Koku · Osonoi Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Mano Machu** (the Works Corps roads' dedication name; alts Hiri Machu · Kuta Machu; 2026-10-30) → `LR_vocab_geographic.md`
+- **Mongi Merobe** (the Border and Aliens Office; its head *Mongi Kogu*; alts Kerasu Merobe · Gakado Merobe; 2026-10-30) → `LR_vocab_governance.md`
+- **Mongi Hunri** (the border police, by rule; 2026-10-30) → `LR_vocab_governance.md`
+- **Mehane** (coach of the women swimmers, a woman; Teikera Mehane, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Mōsa** (Ronbe's house director from 1912 (~90 films), its head of production; Tikemi Mōsa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Medauri** (malariologist; director of the Institute of Tropical Medicine, a woman; Ohonai Medauri, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Merenusa** (sugarcane breeder at the Hasuruwan station; the "wonder cane", a woman; Murumi Merenusa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Muraka** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Moihen** (a Hona form of a Han family name (Hona-Han); family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Mendosa** (a Saronese register form of a Spanish family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Mōnehu** (radio chain — the commercial radio chain (1937); company name, 2026-10-30, people and learning) → `LR_vocab_governance.md`
+- **Mōtena** (retired High Court judge of the Irawa valley; chaired the Ranguru dock-riot inquiry (Jul 1938); Ruwatuna Mōtena, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Makanu** (the Hona form of the Cantonese family name *Mak* 麥; family name, 2026-10-30, batch 8) → `LR_naming.md`, `LR_vocab_cultural.md`
+- **Mamokinita** (the Unwatched Years, 3 Oct 1940 → 10 Dec 1941, "the years that did not look"; native; 2026-11-26) → `LR_vocab_governance.md`
+- **Maruna Giko** (Sogi Kunaitei major clan; "the clove wind", a house tradition; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Mihu Kunai** (Pratas, "Silver Island"; alts Hūrere Kunai · Hahe Kunai; names batch 7, 2026-11-29) → `LR_vocab_geographic.md`
+- **Merauno** (manager of the Erawa trading company's London head office abroad; Kusau Merauno, personal name, "the full tide", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Mīrebe** (head of Madasa's three engineers at Essen for the Krupp licence; Hikituna Mīrebe, personal name, "the slow river", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Meduromi** (Kehu Machu's London chartering desk (no kin of Tinukemi Gaumei); Tinukemi Meduromi, personal name, "the quiet depth", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Mēsom** (first commander of the single army; Sēdaru Mēsom, personal name, "the standing stone"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Mika Giko** (Sarona major clan; "the bay-mouth", a house tradition; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Minara** (Honara II from 3 Oct 1940; Kora Minara, personal name, "first light"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+
+### N
+- **Namatae** (the name-death rite; ← Pali *nāma* + -tae; civil-death status = the locked *Toru*) → `LR_vocab_governance.md`
+- **Nagaramori** (a new, Tei-unassigned city; *Nagara* + *-mori*) → `LR_vocab_geographic.md`
+- **Nanhuro / Nanhei** (the China-collaboration sin / the collaborator) → `LR_vocab_cultural.md`, `DIPLOMATIC.md`
+- **Nanda-hei** (the Nalanda refugee-scholars, ~1200) → `LR_vocab_religious.md`
+- **Nigudeiko** (warlord-over-allied-houses) → `LR_vocab_governance.md`
+- **Nokatada** (the common Hona blade; the SEA *dha*; one word — *Nokata Da* retired 2026-10-14) → `LR_vocab_military.md`
+- **Nigu / Niguko / Nigugiko / Giko** (the warrior-caste chain → the Founding abolition) → `LR_vocab_cultural.md`
+- **Naekai Kunai** (Wake) → `LR_vocab_geographic.md`
+- **Naeogi Kunaitei** (Tei #17) → `LR_vocab_geographic.md`
+- **Nandam Hin** (Andaman Sea) → `LR_vocab_geographic.md`
+- **Nankan** (sovereign-member nation — Tungning 1860, the Kingdom of Ceylon 1917) → `LR_vocab_governance.md`
+- **Hona Haikoku** (the Republic's state-name, 1930–33; replaces the retired *Henkohai*) → `LR_vocab_governance.md` §Haikoku
+- **Nozanuma** (High Tongue — **maximum extension**, every word in its longest form, delivered as slowly as possible. ← *nozan* upper + *numa*. **The far end of the High side, not a separate thing.** Full 15-syllable form **died of cost, not prohibition**; survives at 7–9 syllables only where speech is scripted, one-way and performed — court, liturgy, proclamations, **the radio**. Honara does not have it; **DEPLOYED 2026-09-29**) → `LR_registers.md`
+- **Nantanuma** (palace-tongue — the older formal name of the taught standard, the palace speech Etomi's schools taught; superseded in modern use by **`Kasenuma`**) → `LR_diachronic.md` § The regional tongues
+- **Numena** (the empire's own Latin romanization, "speech-script"; *numa* + *Mena*. State instrument of the Kura modernization, forced by the telegraph; two hands — taught (marks `Medium` with an acute) and wire (unmarked); **LOCKED 2026-09-29**) → `LR_vocab_cultural.md`, `LR_script.md` §Numena
+- **Nankandeiko / Nankandeikowa** (Tungning governor titles) → `LR_vocab_governance.md`
+- **Nanmori** (Nanning) → `LR_vocab_geographic.md`
+- **Nanogi Kunai** (Marcus Island) → `LR_vocab_geographic.md`
+- **Nantai** *(RETIRED 2026-10-11 → **Niden**; the household minister is **Niden Sogi**)* → `LR_vocab_governance.md`
+- **Naoru Kunai** (Nauru) → `LR_vocab_geographic.md`
+- **Natumori** (Vung Tau) → `LR_vocab_geographic.md`
+- **Natumori Shipyard** → `LR_vocab_governance.md`
+- **Niden / Niden Tori / Niden Sogi** (palace / royal steward / the minister of the household — a title only before 1935, the Steward does the work from 1935; replace `Nantai` / `Nantai Tori` 2026-10-11; *Niden Tori* = the Steward of the Household in lore, glossary row 2026-10-30) → `LR_vocab_governance.md`
+- **Nihoka Kunai** (Nicobar Islands) → `LR_vocab_geographic.md`
+- **Nikhu** (young) → `LR_vocab_other.md`
+- **Nirure** (Project Nirure, the atomic project from 1939; replaces the illegal `Marmia`, retired 2026-10-09) → `LR_vocab_military.md`
+- **No-G-Only-J Pronunciation Rule (retroactive)** *(RETIRED 2026-07-29 — g is now a hard /g/; grandfathered in old names only)* → `LR_phonology.md`
+- **Tonal — two level pitches: `Soft` (default, unmarked) and a rare `Medium` (acute `á`)**, marked by an outer-margin dot in the native script and, in romanization, only where two words would otherwise be spelled alike *(two levels since 2026-09-30, replacing the three tones of the 2026-08-29 sound revamp; the goal is homophony, not tone)* → `LR_phonology.md`
+- **Nogi Nuorai** (Shan Plateau) → `LR_vocab_geographic.md`
+- **Nosaka** (fishing) → `LR_vocab_other.md`
+- **Nuko** (Hona currency) → `LR_vocab_governance.md`
+- **Numbers 1–10 (Mi/Gi/Ho/Nu/Ha/Ru/Wa/Ro/Ken/Ten)** → `LR_vocab_other.md`
+- **Nunka** (archaic kingdom) → `LR_vocab_cultural.md`
+- **Nōharen** (the pairing of sky-gods with Buddha-forms under Mone — a 1930s scholars' label; formerly "the Honji Concord") → `LR_vocab_religious.md`
+- **Nasesu** (flying-boat squadron, "the herons") → `LR_vocab_military.md`
+- **Nato / Natojun / Natoda** (fly / the Fly Army (1930–33) / Aircraftman (1923–35)) → `LR_vocab_military.md`
+- **Netuhoton** (patrol group) → `LR_vocab_military.md`
+- **Netusu** (watch (a ship's)) → `LR_vocab_military.md`
+- **Netutiko** (the Watching Hawk, the observer's badge) → `LR_vocab_military.md`
+- **Nihāta** (field army, "the Armed") → `LR_vocab_military.md`
+- **Nitane** (year-notch) → `LR_vocab_military.md`
+- **Nobakemada** (Commander (navy), "teak-frigate captain") → `LR_vocab_military.md`
+- **Nume** (fire team, "four people") → `LR_vocab_military.md`
+- **Nuoraidā** (the Great General's award sword, "field-blade" (replaces *Nikatada*)) → `LR_vocab_military.md`
+- **Nehari** (the army's China hand; liaison chief at Chiang's headquarters 1938–41; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Narise Mubena** (Odorana's tank designer; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Notēsa** (house name: the consort house Ikumari entered under, 1899; 2026-10-24) → `LR_vocab_military.md`
+- **Nūbaro** (head of Maruna; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Ninaida** (Rekaidu's eldest son, a test pilot; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Nauredi** (court physician (1935–), German-trained; Rakemi Nauredi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nōre** (lay clerk of Ōmana's register, a widow; Sukanai Nōre, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Neiru** (Minister of Industry (Apr 1940–); Resami Neiru, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nudēsa** (the first Auditor-General (1935 – Dec 1939); Sokuno Nudēsa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Neruba** (Deputy Speaker (Jan 1940–), a woman; Kunaimi Neruba, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nēsabe** (a Commons member, a woman; Murumi Nēsabe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nōrine** (consul-general at Calcutta (Jul 1936–), a woman; Mone Nōrine, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Naido** (ambassador in Berlin (1930 – Mar 1936); Notu Naido, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nauge** (ambassador at Rome (Jul 1935–); Kusau Nauge, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nibe** (observer with Franco's army (1937–38), a Tankettes captain; Wame Nibe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Naibi** (the Kriegsakademie (1938–40); Meketuna Naibi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Nenatume** (chief minister of Hohatei (Oct 1936–), a woman — the first to head a provincial government; Kanrai Nenatume, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nouto** (Imperial Liaison at Taipei (1930 – Jun 1935); Koiresa Nouto, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Niroho** (chair of Yunatei's Mining Council (1935–); Sotemira Niroho, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nāsedo** (head of the IIA's Room 4, the Grey Room (1935–); Notu Nāsedo, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nadiro** (head of the IIA's China desk (1935–), a Hona-Han; Ōyan Nadiro, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nainesa** (director-general of the national broadcasting chain (1936–), a woman; Tumri Nainesa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nebisa** (director of the Red Cross border camps (1937–39), a woman; Kenau Nebisa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nedanu** (director-general of the Imperial Railways (1918–31), the first Hona head; Wakutuna Nedanu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nesuro** (commandant of Endakaitoru (1922–34); Sotemira Nesuro, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ninbadu** (chief engineer of the Grand Trunk doubling (1936–); Notu Ninbadu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nōmide** (a founder of the Communist Party (1921), a woman; Meha Nōmide, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Nakēse** (South Army Inspector (1939–); Sinka Nakēse, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nuine** (commander of the 1st Division (1935–38); one of the eleven; Hākonai Nuine, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nēgu** (commander of the 3rd Division (1939–); Mōnari Nēgu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Naudeso** (commander of the 19th Division (cadre) (1941); Hiku Naudeso, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Natē** (one of the six ringleaders of the November 1936 plot (prison, no execution); Reidaru Natē, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nahemo** (military attaché at Rome (1935–); Sūdaimo Nahemo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nadēmu** (commander of the Islands District (1935–38); commander of the Amethyst Lotus, the Home Fleet (1938–); Mara Nadēmu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Neisa** (commander of the Tarikomori Station (1939–); Gōnade Neisa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nikadu** (head of the Submarine Office (1918–29); Resami Nikadu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nīraseniso** (director of the China programme's Mandarin course, a civilian (1937–), a woman; Rinai Nīraseniso, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nātote** (chair of the Saiga board, the Defence Minister's delegate (1935–), a woman; Sotemira Nātote, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nūhanara** (founder and chair of the Women's Volunteer Service (1938–), a woman; Sasemi Nūhanara, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Narēbu** (a Mika retainer family, registered under its own household name in 1884; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nūsarade** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nēgoraba** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Nohesō** (the Merit Medal, 1936; alts Kutasō, Mirūkuta; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Naherami** (Ranmu's elder daughter (b. c.1914); Kamora Naherami, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Neike** (chair of the Eiko house trust (1936 →), a woman (b. c.1886); Etuno Neike, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Nohadeso** (Rōbadi's son and heir (b. c.1901); Sinha Nohadeso, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Nonenai** (the submission-name of the Saigi main line's survivors (1936); family name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Netuda** (inspector (the office kit), a police inspector too; alts Rehuda · Rōrire; 2026-10-30) → `LR_vocab_governance.md`
+- **Nurosē Koku** (the Ministry of Health and Schools; alts Sēgida Koku · Arane Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Nita Merobe** (the Plan Office's Schedule Department; 2026-10-30) → `LR_vocab_governance.md`
+- **Nihu Merobe** (the Plan Office's Allocation Department; 2026-10-30) → `LR_vocab_governance.md`
+- **Netu Merobe** (the Plan Office's Inspection Department; 2026-10-30) → `LR_vocab_governance.md`
+- **Neho Merobe** (the Plan Office's Gates Desk; alts Sonatai Merobe · Yumose Merobe; 2026-10-30) → `LR_vocab_governance.md`
+- **Netu Kere** (the War Book (1939), spoken *Kere*; alts Rīda Kere · Rīda Hesade; 2026-10-30) → `LR_vocab_governance.md`
+- **Nahō** (also the Wunin Line's dedication name; alts Nurerokai · Hitikai; 2026-10-30) → `LR_vocab_geographic.md`
+- **Nirahe Merobe** (the Security Branch, spoken *Nirahe*; its head *Nirahe Kogu*; alts Netusu Merobe · Heyo Merobe; 2026-10-30) → `LR_vocab_governance.md`
+- **Nirahe** (security, safeguard; 2026-10-30) → `LR_vocab_other.md`
+- **Ninaro** (Goumera's chief sound man; in Hollywood's sound departments 1929–36; Tinukemi Ninaro; in America, Nick Tinukemi, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Namaire** (deputy head of the Union Office — trade and money, the registers (Nov 1936 →); a Treasury officer at the 1936 currency reform, a woman; Ruwatuna Namaire, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Ninae** (volcanologist; first head of the Volcano Watch, a woman; Tamānomu Ninae, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Nauda** (biochemist; the anti-beri-beri factor in crystals, a woman; Kunaimi Nauda, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Nemaura** (Nūsuna's daughter; head of the bark house Tehomi, a woman; Hotemo Nemaura, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Nūdaso** (petroleum geologist of Nakehu's office; Okeri Nūdaso, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Nāgesa** (economist; President of the Central University of Kowamori, a woman; Nonai Nāgesa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Nabaro** (a Saronese register form of a Spanish family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Nankanten** (the Union Office (June 1935); its head *Nankanten Kogu*; alts Manoten · Hasumeten; 2026-10-30) → `LR_vocab_governance.md`
+- **Nankan Odeso** (a member nation's envoy at Tarakuna, the register form; 2026-10-30) → `LR_vocab_governance.md`
+- **Nano (nickname)** (*the Buffalo* — the Medium Tank 37) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Neda (nickname)** (*the Grandmother* — the Primary Trainer 29) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Nimihu** (myna; *the Myna*, the Fighter 37's nickname; 2026-11-17, naming pass) → `LR_vocab_military.md`
+- **Nakoramei** (the Sky realm; from 2026-11-21 also the Great Hull's name at launch, a HOOK; C5) → `LR_vocab_religious.md`, `LR_vocab_military.md`
+- **Nakoranta** (the Sky Dragons — the nickname of the class of four great battleships; the author's form, worn from Nakoranata = Nakora + Nata; 2026-11-26) → `LR_vocab_military.md`
+
+### O
+- **Odeno** (400 m hurdler, bronze 1936; Ruimoka Odeno, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Old / Middle / Modern forms** → `LR_diachronic.md`
+- **Orphan rule (matrilineal from caretakers)** → `LR_naming.md`
+- **Otoga** (era-6 coining) → `LR_vocab_military.md`
+- **Otaigudi** (the Mone Sky-Bureau / omen-and-rites office; era-3; re-coined 2026-10-02 — was *Sonahora*) → `LR_vocab_governance.md`
+- **Ogasena** (Erawa's head; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Obanuhe** (founder and leader of the Crown Party (1935–38); Tedaiga Obanuhe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Obesadu** (the Republic's War Minister (1930 – Nov 1933), of Saigi's retainer house; Kēsonade Obesadu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Odabesana** (consul-general at Bombay (c.1911 – Aug 1917; Tumri Odabesana, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Onasebu** (ambassador at Washington (1919–26); Hiku Onasebu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Obaido** (minister to China (1928 – May 1935); Eogimira Obaido, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Okeri** (a Hona-Han family name; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Otanisa** (the crown's envoy at Colombo (Jun 1935–; the Imperial Liaison before her), a woman; Tumri Odabesana's daughter; Tumri Otanisa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Okuheba** (the first civil governor of Naeogi Kunaitei (Jul 1935 – Apr 1939); Hahenomu Okuheba, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Otume** (chief minister of HimaTei (Jan 1938–); Gugitunai Otume, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Otoi** (chief minister of Sogi Kunaitei (Jul 1940–); Tinukemi Otoi, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Odaruse** (chief of the Imperial Intelligence Agency (1935–); Sotemira Odaruse, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ōrinade** (head of the IIA's Room 8 (1935–) and chair of the Joint Intelligence Committee (1936–), a woman; Sasemi Ōrinade, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Osurade** (commissioner of the capital police (Apr 1935–); Tarei Osurade, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Oderin** (head of the IIA's Middle East desk (1935–); Hahetesa Oderin, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ondurese** (head of the IIA's Room 7, stations abroad (1935–); Etuno Ondurese, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ōnido** (chairman of the Rice Export Board (1936–); Etuno Ōnido, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Obunde** (Postmaster-General (1930–); Ruwanai Obunde, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Onaride** (president of the Hona Red Cross (1913–35), a woman of Hiku; Hiku Onaride, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ōriban** (director of the crater-lake outlet scheme (1936–); Kanrai Ōriban, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Obōsen** (permanent head of Defence (1935–); Kanino Obōsen, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ōyan** (a Hona form of a Han family name (Hona-Han, the Pearl delta); family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Onaruke** (a rare-tail family name of a Tarakuna family; family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Obēra** (commandant of the Staff College (1935–38); one of the eleven; Nūsarade Obēra, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Oinaru** (commandant of the Supply School (1936–); Sinka Oinaru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ogē** (commander of the 10th Division (1939–); Sasemi Ogē, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Odinu** (commander of the 21st Division (cadre) (1941); Ruwosa Odinu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Obaren** (one of the eleven of 1925 (a house captain; later a schoolmaster); Baudēnu Obaren, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Odem** (chief of the Navy Personnel Office (1935–); Kamora Odem, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Oisu** (commander of the Chūku lagoon station; Tarei Oisu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Odēsara** (a Mara retainer family, registered under its own household name in 1884; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ōbedane** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ondaseru** (historian of the critical school; *The Count of the Building Years*; Ruwatuna Ondaseru, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Odaneme** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Odeso** (envoy; the crown's envoy *Henko Odeso*, a member nation's envoy at Tarakuna *Nankan Odeso*; alts Meruda · Seroha; 2026-10-30) → `LR_vocab_governance.md`
+- **Orumi** (college; alts Ōhiren · Awēmo; 2026-10-30) → `LR_vocab_governance.md`
+- **Oronaho Hinrekai** (the deep bay — real Subic Bay, named for its dock city Oronaho; alts Tuki Hinrekai · Kisariko Hinrekai; C5, 2026-11-21) → `LR_vocab_geographic.md`
+- **Odarimu** (Diethelm's Hona manager at Goho; Kenra Odarimu, personal name, "the old banyan", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Ohimtu** (the Hiku brides' servant line; family name, "the inner door"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+
+### P
+- **Petana** (the palm-leaf manuscript) → `LR_vocab_cultural.md`
+- **Hakobi Hin** (Philippine Sea, local) → `LR_vocab_geographic.md`
+- **Hakowa Ronai** (Petchabun Range) → `LR_vocab_geographic.md`
+- **Pali religious register** → `LR_registers.md`, `LR_vocab_religious.md`
+- **Rīdobo Mori** (ancient burned city; was *Hama Mori*, re-coined 2026-11-19) → `LR_vocab_geographic.md`
+- **Phonotactic constraints (locked)** *(see `LR_phonology.md` — the authority; the old A→E law and the kr/kl/pr/pl/tr onset clusters are RETIRED. Durable constraints: no -nu endings; no medial lu/lo (medial-only intra-morpheme); no word-initial L in new coinings; /sh/ rare Sinic-stratum)* → `LR_phonology.md`
+- **Orthographic depth (same-sound / different-spelling → future character-system)** *(RETIRED 2026-07-03)* → `LR_phonology.md`
+
+### R
+- **Romkota** (living -kota town (Prome)) → `LR_vocab_geographic.md`
+- **Rumato / Rumahai** (relocation charter / transplanted populations) · **Rumakoku** (recurring relocation commission; replaces *Honakoku*) · **Ronaika** (Tai-Kadai highland holdout) → `LR_vocab_governance.md`, `LR_vocab_cultural.md`
+- **Rotaha** (coalition) → `LR_vocab_governance.md`
+- **Renada** (the sky-blue áo-dài-style woman's dress; bridal form *Nakorada*) · **Ruwatai** (the bamboo stilt-house) · **Rakuto** (the warrior death-verse) → `LR_vocab_cultural.md`
+- **Renduro Raid** (the Hona name for the Chola raid ~1025) → `LR_vocab_cultural.md`, `DIPLOMATIC.md`
+- **Renoma the Sky-Struck** (the spirit-medium of the Three Pillars mercy-vision) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Dōren** (Monkara's dismissed chief field-mind; era-6) → `LR_vocab_cultural.md`
+- **Remba sea-houses** (the maritime spice constellation) → `LR_vocab_cultural.md`, `FR_maritime.md`
+- **Ronahonma** (← archaic *Yonahonma*; the First Loom covenant-myth) → `LR_vocab_religious.md`
+- **Ronahonma imperative** (the political reading — reunification-as-sacred-debt) → `LR_vocab_religious.md`, `FR_premodern.md`
+- **Ronahonma Suta** (the founding scripture) → `LR_vocab_religious.md`
+- **/r/-for-/y/ orthographic convention** *(RETIRED 2026-07-29 — /y/ is now its own glide; survives only frozen in already-coined names)* → `LR_phonology.md`
+- **Rakuka** (death) → `LR_vocab_cultural.md`
+- **Rakukamei** (Land of the Dead) → `LR_vocab_cultural.md`
+- **Rā** (Sri Lanka SW monsoon) → `LR_vocab_geographic.md`
+- **Ranguru** (ruined Yangon/Rangoon) → `LR_vocab_geographic.md`
+- **Rasiomori** (Lashio) → `LR_vocab_geographic.md`
+- **Rauka / Renka / Raukai / Renkai** (royal titles) → `LR_vocab_governance.md`
+- **Real-language-irregularity principle** → `LR_grammar.md`
+- **Register-stratified consonant usage** → `LR_phonology.md`
+- **Rejected words** → `LR_vocab_other.md`
+- **Riusumori** (Liuzhou) → `LR_vocab_geographic.md`
+- **Anao** (art) → `LR_vocab_cultural.md`
+- **Romanization standard** → `LR_phonology.md`
+- **Ronai** (massive mountain / range) → `LR_vocab_geographic.md`
+- **Royal vs. commoner spacing privilege** → `LR_naming.md`
+- **Rua Mori / Ruam** (civilian Ruam city / island) → `LR_vocab_geographic.md`, `LR_vocab_governance.md`
+- **Rukoniwa** (Y-boat folk designation) → `LR_vocab_military.md`
+- **Rukahu** (the Jikomachu collier stopped by the Royal Navy, winter 1939–40; the *Rukahu* incident) [new-coining 2026-10-09, Claude under author delegation] → `LR_glossary.md` §4
+- **Yunatei** (Tei #4) → `LR_vocab_geographic.md`
+- **Ruwa** (village) → `LR_vocab_geographic.md`
+- **Ruwamori** (Luang Prabang) → `LR_vocab_geographic.md`
+- **Ruwa Giko** (Sokaitei sub-Giko) → `LR_vocab_cultural.md`
+- **Ruwosa Ronai** (Barisan Mountains) → `LR_vocab_geographic.md`
+- **Raire / Rairegahan / Rairemoini** (air squadron / Squadron Sergeant / Squadron Leader) → `LR_vocab_military.md`
+- **Remhā / Tasan** (armed (the first and the second word)) → `LR_vocab_military.md`
+- **Renahirun / Renahauhirun / Renakemada** (Sub-Lieutenant ("Water Lieutenant") / Lieutenant (navy) / Captain (navy)) → `LR_vocab_military.md`
+- **Renasadema / Renameheri** (Naval Cadet / Midshipman) → `LR_vocab_military.md`
+- **Rīda / Riada / Rigoda** (war (short forms / the modern common word)) → `LR_vocab_military.md`
+- **Rīdamei** (theatre (of war), "war-land") → `LR_vocab_military.md`
+- **Rihu (rank use)** (the Staff Sergeant's field clip and nickname, *the Tally*; the navy's tally bar) → `LR_vocab_cultural.md`, `LR_vocab_military.md`
+- **Rihugahan** (Staff Sergeant) → `LR_vocab_military.md`
+- **Rinsa** (division (army), "a part, a share") → `LR_vocab_military.md`
+- **Rohau / Rohauhirun / Rohi** (Colonel / Lieutenant Colonel / its field clip) → `LR_vocab_military.md`
+- **Romhe** (pair (aircraft), "the brace") → `LR_vocab_military.md`
+- **Rūda** (Private, "walker") → `LR_vocab_military.md`
+- **Ruimo** (Major, "the greater") → `LR_vocab_military.md`
+- **Ruwasu** (squad, "village group") → `LR_vocab_military.md`
+- **Rugane** (the commodore of Aodi, 1895; personal name, 2026-10-23) → `LR_vocab_military.md`
+- **Rohasen** (Hiku's Guards officer, the Northern Column 1933; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Rōbadi** (head of Sinha; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Raunade** (Speaker of the House (Mar 1936–); Kemoi Raunade, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Rukone** (Interior Minister (Apr 1940–); Nasenomu Rukone, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ruha** (Minister of Railways (Apr 1940–); Kanino Ruha, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Raihe** (Minister of Ports for Sea and Islands (1935 – Dec 1939; Tamānomu Raihe, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Raube** (Clerk of the House (1930–); Nogimira Raube, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ruidan** (the Communist Party's leader (1935–), a Hona-Han woman; Tūdi Ruidan, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ruden** (ambassador in London (Sep 1935–); Miranomu Ruden, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Rudahi** (delegate at Geneva (1930 – Jun 1935), a woman; Kemoi Rudahi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Rorenso** (head of the mission to Pius XII's coronation (12 Mar 1939), a Catholic of the Mika house; Mika Rorenso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ruisa** (consul-general at Shanghai (Sep 1939–), a woman; Kanrai Ruisa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Raiku** (the first army attaché at Moscow (1930 – Jul 1936); Gugitunai Raiku, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Rigo** (observer at the Soviet manoeuvres (Sep 1936); Kenau Rigo, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Rebuni** (observer with Franco's army (1937–38); Resami Rebuni, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ruidō** (the Kriegsakademie (1939–41); Sotemira Ruidō, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Rēbaso** (naval courses at Kiel and Mürwik (1935–36); Hahenomu Rēbaso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Raisado** (a lesser titled house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Remohen** (imperial governor of Rinantei (Apr 1937–); Etuno Remohen, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Renēsuna** (the crown's envoy at Taipei (Jul 1935–; the Imperial Liaison before her), a woman; Rehinai Renēsuna, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ritaimi** (head of Enuro Giko; the Tungning Council's first minister (1927–); Enuro Ritaimi, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Raitega** (Imperial Liaison at Kunmino (Jul 1935–); Kemoi Raitega, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Raidōse** (head of the Interior's Security Branch (1935–); Kenra Raidōse, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Raunobi** (officer in charge of the naval listening station on Tungning (1939–); Tumri Raunobi, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Rasekeru** (the IIA's station chief in Berlin (1936–); Sokuno Rasekeru, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ruigobe** (the IIA's station chief in Shanghai (1935–); Hahenomu Ruigobe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Robenu** (director of the Memorial Commission's Mikowamori headquarters (1931–), a woman; Emaunai Robenu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Roiden** (master of the Tarakuna mint (1927–); Onaruke Roiden, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Ranēsa** (controller of the Post Office Savings Bank (1936–), a woman; Numi Ranēsa, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Rasabo** (Inspector-General of Training (1935 – Sep 1939); one of the eleven; Etuno Rasabo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ronaro** (West Army Inspector (1936–40); Home Ronaro, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rumebo** (chair of the house officers' Review Board (1935–36); Mone Rumebo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Raidun** (commandant of the reserve-officer course (1939–); Miranomu Raidun, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rainaho** (commander of the Guards Division (1935 – Sep 1939); Hiku Rainaho, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Raibeno** (commander of the 9th Division (1939–); Gokari Raibeno, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rebi** (commander of the 15th Division (cadre) (1941); Hanbari Rebi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Roho** (commander of the 18th Division (cadre) (1941); Bōnaga Roho, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rēsadu** (commander of the 1st Tank Regiment (1939–); Gōsabane Rēsadu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ronbesa** (a Kora nephew, a serving lieutenant killed in a "bandit ambush" on the Sichuan-border road (1925); Kora Ronbesa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Remsa** (Chief of the Naval War Staff (Mar 1917–26); Kamora Remsa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ruiben** (commander of the Strait District (1935–39); commander of the Emerald Lotus, the Indian Ocean Fleet (1939–); Tēnobe Ruiben, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Raiso** (commandant of the Naval War College (1938–); Tēnobe Raiso, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ruhēsa** (commander of the Amethyst Lotus, the Home Fleet (1935–38); Odēsara Ruhēsa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rōsu** (the Saukai duty officer who held the ready-ammunition keys, 9/10 Dec 1941; Meha Rōsu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Raduni** (the Construction Office's overseer at Madasa's capital-ship yard (1939–); Eogimira Raduni, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ribasendu** (naval attaché, Washington (1937–); Kanrai Ribasendu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rinagesa** (commander of the northern air division (Jul 1939–); Rebairo Rinagesa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Renaini** (commander of the women's ferry and liaison flights (1936–), a woman; Burasera Renaini, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rēhado** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Reidaru** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rosabi** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rebairo** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rēsunadu** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rōmaheno** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rōdabena** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Raumida** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rēmonade** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Rīdanohe** (war medal, the generic word; alts Rīdane, Noherīda; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Remun** (Ranmu's son and heir (b. c.1923), a cadet of the Naval Academy; Kamora Remun, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Ruhena** (Ranmu's younger daughter (b. c.1926); Kamora Ruhena, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Reidu** (chair of the Hiku house trust (1936 →), a Tarakuna trust lawyer (b. c.1885); Nāmunai Reidu, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Raunido** (Ebun's son and heir (b. c.1902), of the Imperial Kin; Eiko Raunido, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Ruhei** (chair of the Rana line's house trust (1936 →), a woman (b. c.1887); Katemi Ruhei, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Rasehi** (Ogasena's daughter (b. c.1907); Erawa Rasehi, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Rekino** (room, chamber; new word; alts Sorira · Dutomu; 2026-10-30) → `LR_vocab_other.md`
+- **Radaiha** (bench of judges; new word, in *Henkoto Radaiha*; 2026-10-30) → `LR_vocab_other.md`
+- **Rihaisa** (store, reserve; new word, in *Rīda Rihaisa* (the War Stocks; alts Rīda Ohosu · Rīda Dedahe); 2026-10-30) → `LR_vocab_other.md`
+- **Rari Koku** (the Ministry of Works (from Apr 1940); alts Sōni Koku · Dēraso Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Rariren** (the Plan; the commons say *Ru Nita*; alts Emorehake · Wa Nita; 2026-10-30) → `LR_vocab_governance.md`
+- **Rariren Deiten / Rariten** (the Plan Office; alt Emorari Deiten; its director *Rariten Kogu*; 2026-10-30) → `LR_vocab_governance.md`
+- **Rahosu Machu** (the China transit road's dedication name; alts Hore Machu · Sēne Machu; 2026-10-30) → `LR_vocab_geographic.md`
+- **Rotunhēre** (the Hakora barrage's dedication name; alts Ohosurena · Tohake; 2026-10-30) → `LR_vocab_geographic.md`
+- **Ridahe** (detective; alts Īhun · Edunu; 2026-10-30) → `LR_vocab_governance.md`, `LR_vocab_other.md`
+- **Renohi** (marathon runner, silver at Berlin 1936, "the plateau runner"; Tauyan Renohi, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Raumi** (sprinter, 4×100 m relay bronze 1936, a woman; Daunero Raumi; in America, Grace Daunero, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Rēsena** (fencer, women's foil bronze 1936, a woman; Hokubi Rēsena, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Ruisu** (swimmer, 200 m breaststroke bronzes 1928 and 1932; Nabaro Ruisu, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Rāne** (harbour singer; star of the island-language musical, a woman; Wanaro Rāne, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Rahedu** (chemist (fixed nitrogen and fuel); Koeda's research director; Taimo Rahedu, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Raiga** (the Lord of Enu, President of the Senate; Enu Raiga, personal name, "the river-mouth"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Ranmu** (fleet admiral, Great Lord of Kamora from 1937; Kamora Ranmu, personal name, "the deep tide"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Reuno** (radio engineer of the navy's Signals Laboratory; Hōgeru Reuno, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Rēsaina** (economist; head of the Plan Office's Statistics Department, a woman; Tūdi Rēsaina, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Ruimoka** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Raunesa** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Rōbana** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Rauhen** (a Hona form of a Han family name (Hona-Han) — Cantonese *Lau* 劉; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Ronbe** (studio and cinema chain — the stage-troupe house of the capital plain, its family's registered name (opaque, 1884); company name, 2026-10-30, people and learning) → `LR_vocab_governance.md`
+- **Rikēna** (counsellor of the Berlin embassy (Apr 1936–); Wakutuna Rikēna, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Rannedo** (Hamburg branch head of Jikomachu (from 1933); Tumri Rannedo, personal name, "the steady star", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Ruserugi** (head of the shipping department (Tari Buno) in Jikomachu's London branch; Nanomi Ruserugi, personal name, "the growing year", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Ronikui** (manager of Tarihu Banko's Berlin branch; Resami Ronikui, personal name, "the kept promise", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Rehitunai** (the grand armour — "the bright mountain"; a word, piece 12, 2026-12-04) → `LR_vocab_cultural.md`
+- **Rohaimu** (the Lord of Hiku, Privy Seal; Hiku Rohaimu, personal name, "the long shade"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Runōre** (the heir and the house renamed for him (1935); personal and family name, "of mercy"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Ruwetiko** (the Ruwemi tramp burned at Narvik, Apr 1940 — "Ruwemi's hawk"; a merchant ship name, piece 12, 2026-12-04) → `LR_vocab_military.md`
+- **Rakimu** (Ronbe's head of sales abroad; Ronbe Rakimu, personal name, from *Raki* "fortune", piece 13, 2026-12-05) → `LR_vocab_cultural.md`
+- **Rukedan** (the grenade's thrower, 1941; Nogimira Rukedan, personal name, from *Ruke* "loyalty", piece 13, 2026-12-05) → `LR_vocab_cultural.md`
+- **Ruwosa** (Erawa's sub-clan for Sumara; family name, "the sheltered strand"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+
+### S
+- **Sagekota** (living -kota town (Sagaing)) → `LR_vocab_geographic.md`
+- **Sinka Kunai** (Singapore island) → `LR_vocab_geographic.md`
+- **Sonatai** (the souls-and-fields census-cadaster; ← Sona- + -tai; matures from the registers of the Mone bureau `Otaigudi`) → `LR_vocab_governance.md`
+- **Sejune** (research) → `LR_vocab_governance.md`
+- **See / Sē** (medicine) → `LR_vocab_other.md`
+- **Sōrenmori** (planned deep-water port (Kampong Som slot)) → `LR_vocab_geographic.md`
+- **Sotan Mira** (Sittaung River) → `LR_vocab_geographic.md`
+- **Sotuhe** (limestone) → `LR_vocab_other.md`
+- **Surato** (temple; the established temple word, used for new coining; beside *Sotei*) → `LR_vocab_other.md`
+- **Sanka** (the sangha / monastic order; vernacular of *sangha*; deliberate near-echo of *Sinka* "lion," not a shared root) → `LR_vocab_religious.md`
+- **Sotei** (shrine, the sky's house ← Pali *cetiya*, Pali stratum) → `LR_vocab_religious.md`, `CULT_tokun_legacy.md`
+- **Sangharaka** (the Heruna warrior-sangha primate; crowns dhamma-defenders) · **Sonadama the Iron Abbot** → `LR_vocab_cultural.md`, `FR_heruna.md`
+- ~~**Sonahora**~~ *(retired 2026-10-02 → **`Otaigudi`**; its -hora was Sanskrit horā, constraint #8)* → `LR_vocab_governance.md`
+- **Senaki** (the Blood-Sworn oath) · **Rōsume** (the Blood-Sworn oath-death, track 4) → `CULT_warrior.md`
+- **Sentence-final honorific particles (-rewa/-ba/-kam/-rin)** (2nd honorific system; Thai/Burmese-modeled, gendered speaker particles, distinct from CJK name-suffixes) → `LR_naming.md`
+- **Samomori** (Zhanjiang / Tsamkong; nativized toponym, /ts/ → s; replaces `Tsamomori` 2026-10-09) → `LR_vocab_geographic.md`
+- **Sambaka** (champaca / court-perfume) → `LR_vocab_cultural.md`
+- **Soneka the Gatherer** (the first failed near-unifier) → `LR_vocab_cultural.md`
+- **Sumora Henkokai** (the Strait Empire; Srivijaya-analogue) → `LR_vocab_cultural.md`, `FR_maritime.md`
+- **Sodara line** (the Javanese-Eastern thalassocracy) → `LR_vocab_cultural.md`
+- **Sanaru the Oath-Breaker** (the Sana warlord) → `LR_vocab_cultural.md`
+- **Sky-Loom** (Mone's civil relic; lost at the Fall) → `LR_vocab_religious.md`
+- **Sakanta** (successor; names Sakantatei Keta) → `LR_vocab_cultural.md`
+- **Sokarei Tora** (the Field of the Severing; era-6) → `LR_vocab_geographic.md`
+- **Sendoa Tora** (the inner-islands strait-gate; era-6) → `LR_vocab_geographic.md`
+- **Sehoda** (fire-rafts; era-6) → `LR_vocab_cultural.md`
+- **Seketa** (Kura's scout/ranger corps; era-6, the doctrine of the unseen) → `LR_vocab_military.md`
+- **Sengada** (the Field of the Five Roads Hōsōran; era-6) → `LR_vocab_cultural.md`
+- **Sēngi** (the Sea-Wall sea-house; era-6; phonotactically legal — the Selangor echo is authorial taste, not a rule flag) → `LR_vocab_cultural.md`
+- **Sea-Wall, the** (the Sēngi guard-fleet burned at Hokumari; era-6) → `LR_vocab_military.md`
+- **Sōkoran / Sotokoku** (the War-Government / the Sōkoranate) → `LR_vocab_governance.md`
+- **Sa** (salt) → `LR_vocab_other.md`
+- **Saigamori** (Saigon) → `LR_vocab_geographic.md`
+- **Saiga Aeronautical Research Bureau** → `LR_vocab_governance.md`
+- **Saigi Giko** (Sokunatei major clan) → `LR_vocab_cultural.md`
+- **Sairamori** (Chiang Rai) → `LR_vocab_geographic.md`
+- **Sakokuri** (Sylhet) → `LR_vocab_geographic.md`
+- **Sankamori** (Chiang Mai) → `LR_vocab_geographic.md`
+- **Sankan** (rice basin) → `LR_vocab_geographic.md`
+- **Sano Giko** (Sokaitei sub-Giko) → `LR_vocab_cultural.md`
+- **sangha** (Pali) → `LR_vocab_religious.md`
+- **Santomori** (Shantou) → `LR_vocab_geographic.md`
+- **Sahakumori** (Champasak) → `LR_vocab_geographic.md`
+- **Sasamori** (Sanya) → `LR_vocab_geographic.md`
+- **Sataro** (industry) → `LR_vocab_other.md`
+- **Saukai** (Pacific naval base on Ruam) → `LR_vocab_governance.md`, `LR_vocab_geographic.md`
+- **Saumai / Saumai Koku** (personal female attendant / cabinet) → `LR_vocab_governance.md`
+- **Sabanamori** (Savannakhet) → `LR_vocab_geographic.md`
+- **SIDF** (Special Infiltration and Demolition Force) → `LR_vocab_military.md`
+- **sila** (Pali) → `LR_vocab_religious.md`
+- **Sinicized loanword stratum** → `LR_strata.md`
+- **Sinka** (lion) → `LR_vocab_cultural.md`
+- **Sinka Tora** (Singapore Strait) → `LR_vocab_geographic.md`
+- **Sinkamori** (Lion City / Singapore-equivalent) → `LR_vocab_geographic.md`
+- **Sinkamorikai** (integrated fortification-shipyard) → `LR_vocab_geographic.md`
+- **16th-Century Hohatei-Sokunatei Split** → `LR_diachronic.md`
+- **Sitora** (Akyab/Sittwe) → `LR_vocab_geographic.md`
+- **Soda Tora** (Sunda Strait) → `LR_vocab_geographic.md`
+- **Sokai Giko / Sokana Giko** (Sokaitei + Setatei sub-Giko) → `LR_vocab_cultural.md`
+- **Sokaitei** (Tei #6) → `LR_vocab_geographic.md`
+- **Sokunatei** (Tei #10) → `LR_vocab_geographic.md`
+- **Sokutomori** (Soc Trang) → `LR_vocab_geographic.md`
+- **Songora** (Songkhla) → `LR_vocab_geographic.md`
+- **Sorada the Setter-Down** (the Heruna Gikona codifier of written-standard Honanuma) → `LR_vocab_cultural.md`, `FR_heruna.md`
+- **Sori / Suri** (highland autumn / winter) → `LR_vocab_geographic.md`
+- **Sorimori** (KL-equivalent) → `LR_vocab_geographic.md`
+- **Sosino** (Qujing area) → `LR_vocab_geographic.md`
+- **Sound aesthetic** → `LR_aesthetic.md`
+- **Sub-Giko Terminology Convention** → `LR_phonology.md`
+- **Sukowā Mira** (Salween) → `LR_vocab_geographic.md`
+- **Susu** (pearl) → `LR_vocab_other.md`
+- **Susu Mira** (Pearl River) → `LR_vocab_geographic.md`
+- **Syllable structure (C)V(ː)(F)** — no glide slot (`CGV` banned 2026-09-29); F = nasal **-n / -m** OR a light stop **-k/-t** *(2026-09-29: **`-ng` RETIRED** as a coda, merged into `-n`; **`-l` gone with the /l/ ban**; -k/-t ~3% of codas, Tier 3, and **no name ends in -k or -t**; -p + voiced-stop codas + onset clusters remain retired)* → `LR_phonology.md`
+- **Sadema** (Officer Cadet (army)) → `LR_vocab_military.md`
+- **Sanahō** (fleet (the generic word), "the float") → `LR_vocab_military.md`
+- **Sēboi** (banner / standard / colours) → `LR_vocab_military.md`
+- **Sekaru** (squadron (of ships), "the square") → `LR_vocab_military.md`
+- **Sēmora** (platoon, "the march") → `LR_vocab_military.md`
+- **Sēnuna** (the medical rating, "the healing hand") → `LR_vocab_military.md`
+- **Sēru** (Boatman, "the rower") → `LR_vocab_military.md`
+- **Soihu** (Air Vice-Marshal, "marshal" (1923–35)) → `LR_vocab_military.md`
+- **Sononda** (the supply-and-pay rating) → `LR_vocab_military.md`
+- **Sotowa (war word)** (war, formal (also the era name: the Sotowa Age)) → `LR_vocab_military.md`, `LR_vocab_cultural.md`
+- **Senodari** (the Director of Naval Construction; personal name, 2026-10-23) → `LR_vocab_military.md`
+- **Sahū** (the class name of the four fast battlecruisers, 1931–36: *Sahū*, *Mamian*, *Kosomei*, *Mota*; accepted 2026-10-23) → `LR_vocab_military.md`
+- **Ship names of 1846–1941** (Ranguru, Tonmira, Heruna, Nomada, Menumori; the Ages class; the German dreadnoughts; Hokukai; the ships of 1886–1914 (the Henada, Etomi, Hanura, Saiwa, Kura classes and the cruiser classes); the Taokai class; the Hamburg cruisers; the Sahū class; Ason; the naming and gap rules; 'Fraulen-' retired; 2026-10-23) → `LR_vocab_military.md`
+- **Sukera Benmo** (Nobura's gun designer; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Sodenaru** (military attaché in Berlin; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Seruhame** (Tarada's field commander, 1933–35; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Senuhōrida** (house name: a Tarada retainer house, struck 1936; 2026-10-24) → `LR_vocab_military.md`
+- **Sadegu** (Teresaino's son, the Staff College 1937; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Sōmeira** (the laying-down of the crowns, 1935; event name, 2026-10-24) → `LR_vocab_cultural.md`
+- **Sēbo** (keeper of the Kora seal and the court copy of the annals (1936–); Ubesena Sēbo, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Sabedu** (a judge of the Constitutional Bench (1935–); Kenau Sabedu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Sairu** (the Republic's Air Minister (1931 – Apr 1933), a Tirumei house officer; Baidani Sairu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Seriban** (the Republic's public prosecutor at the Tirumei Trial (1933); Egatī Seriban, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Saurena** (head of the commercial division (1937–); Rakemi Saurena, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Senarine** (consul-general at San Francisco (1931–), a Hona-Han woman; Wēsari Senarine, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Saudu** (minister in Tokyo for the Republic (1930 – May 1935); Sokuno Saudu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Sēdaru** (a sword-descent family; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Saihado** (a Hona-Han shop-sign name; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Sedēhe** (a Hokubi retainer family; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Sanamita** (Kura Anrehi's robe-name, Pali; 2026-10-29) → `LR_vocab_cultural.md`
+- **Sanaige** (imperial governor of Naeogi Kunaitei (May 1939–); Kanino Sanaige, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Sarogo** (chief minister of Setatei (Nov 1937–); Tikemi Sarogo, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Saunēra** (president of the Hona Red Cross (1935–), a woman of Enu; Enu Saunēra, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Sobitara** (the Sangha council's presiding elder (1929–35), a robe-name; Sobitara, robe-name, a Pali contact loan, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Senōbade** (a Kamora retainer family, registered under its own household name in 1884; family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Saunebu** (East Army Inspector (1939–); Toranomu Saunebu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Senbadu** (commander of the Wunin Frontier (1936 – Jul 1938); the observer with the Ottomans at Çatalca (1912); Hokubi Senbadu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sudaho** (commander of the 9th Division (1935–39); Rōmaheno Sudaho, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sehu** (commander of the 24th Division (cadre) (1941); Gaumira Sehu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Seidun** (commander of the 2nd Tank Regiment (1939–); Nāmunai Seidun, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Soimi** (commander of the Bengal Line Fortress Regiment (1935–); Rinai Soimi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sarinu** (commander of the Sixth (1935–39); Tausēre Sarinu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sēmadu** (a Commander of the Naval War Staff's plans section (Kin); Kamora Sēmadu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Saidēno** (one of the six ringleaders of the November 1936 plot (prison, no execution); Rōdabena Saidēno, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sumē** (army attaché at Tokyo (1935–38); Gērasu Sumē, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sukem** (captain of the heavy cruiser Eogimori (1935–37; Kobe, Spithead); Kamora Sukem, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sebanu** (commander of the Islands District (1938–); Tigēru Sebanu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Senaruda** (superintendent of the Hakorakai navy yard (1936–); Nasenomu Senaruda, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sumden** (colonel of the 3rd Naval Infantry Regiment; Murumi Sumden, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sōrima** (commandant of the fighter school (1937–); Unhare Sōrima, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sodane** (Inspector of women signals officers, Army Signals (1936–), a woman; Enida Sodane, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sēhadoro** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sedanōbe** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sāibedo** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sedōbane** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sūdaimo** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Sēbokema** (the Banner Medal, 1936; alts Kemaboi, Kemasēbo; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Sēnemu** (the Life-Saving Medal, 1893; alts Runōsēne, Sēnoha; award name, 2026-10-30, honours deploy) → `LR_vocab_military.md`
+- **Sukani Koku** (the Ministry of Ports; alts Hinsukani Koku · Jēkeru Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Saumai Koku Hei** (the permanent head of the cabinet office; 2026-10-30) → `LR_vocab_governance.md`
+- **Sōnihai** (the Works Corps (a man: *Sōni*); alts Rari Chemi · Haikimo; 2026-10-30) → `LR_vocab_governance.md`
+- **Sonaten** (the state audit office (the Auditor-General *Sonaten Kogu*); alts Taeta Deiten · Hube Deiten; 2026-10-30) → `LR_vocab_governance.md`
+- **Suhun** (also the Grand Trunk's dedication name and nickname; alts Tenisuhun · Sorenu; 2026-10-30) → `LR_vocab_geographic.md`
+- **Sotari** (the Soraba strait bridge's dedication name; alts Sasenuru · Kahanuru; 2026-10-30) → `LR_vocab_geographic.md`
+- **Sūnehire** (also the Mikanakai capital dock's dedication name; alts Ōrobe · Tōrohiti; 2026-10-30) → `LR_vocab_geographic.md`
+- **Sērehi** (the broadcasting chain's dedication name; alts Risunōmi · Merusēne; 2026-10-30) → `LR_vocab_geographic.md`
+- **Sinkamori Hunri** (Sinkamori's police, by rule; its chief *Sinkamori Hunri Kogu*; 2026-10-30) → `LR_vocab_governance.md`
+- **Sorendo** (modern pentathlete, bronze 1936; Hōmarune Sorendo, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Sanaraka** (Goumera's studio manager; Rehinai Sanaraka, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Sehōrina** (comparative linguist; Malagasy's closest kin in Ma'anyan, a woman; Hokubi Sehōrina, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Sōheru** (oceanographer, the Hydrographic Office's civilian scientist; the eastern seas expedition (Aug 1929 – Nov 1930); Iruhumi Sōheru, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Seudara** (theoretical physicist; professor at the Technical Academy; Kanrai Seudara, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Sarenaho** (a rare-tail family name — Koeda's family, re-coins *Komaru*; alts Hodamira · Tēgadu; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Sēteba** (cinema chain — the islands' and the strait's cinema chain (1908), born behind the Rebosa shadow-play screen; company name, 2026-10-30, people and learning) → `LR_vocab_governance.md`
+- **Sēnemeru** (broadcaster — the Imperial Broadcasting Corporation's on-air name (1936); company name, 2026-10-30, people and learning) → `LR_vocab_governance.md`
+- **Semudo** (vice-consul at Hamburg (1935 – Oct 1939), recalled; the passport office (Oct 1939–); Sankami Semudo, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Semeti** (pipe; *the Pipes*, the 38 cm Naval Gun 37's nickname; 2026-11-17, naming pass) → `LR_vocab_military.md`
+- **Serose** (pangolin; *the Pangolin*, the Fighter 40's nickname; 2026-11-17, naming pass) → `LR_vocab_military.md`
+- **Saitine** (head of Yazomeisu's lamp export company; Kenau Saitine, personal name, "the patient bloom", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Sobosa** (manager of Ezudana's Calcutta office, Jikomachu's agent for the Jharia colliers; Kanrai Sobosa, personal name, "the open field", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Sanseha** (Dagunesa's export manager; Sasemi Sanseha, personal name, "the bright morning", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Saitomene** (chief of Army Intelligence's foreign-staff section; Tikemi Saitomene, personal name, "patience and quiet strength", piece 12, 2026-12-04) → `LR_vocab_cultural.md`
+- **Senoruka** (commander of the marines in the capital; Hōgeru Senoruka, personal name, "tiger"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Sumedana** (chief keeper of the Roll at Inara; Utenōra Sumedana, personal name, "the wise one" (Pali-type); name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+
+### T
+- **Tabunuma** (the cradle tongue of the Irawa Mira; the deep substrate / skeleton) → `LR_diachronic.md`
+- **Taheno** (actor: a Hollywood extra and bit player; Tukanai Taheno; in America, Harry Tukanai, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Takau** (Kaohsiung — Hokkien, Tungning) → `LR_vocab_geographic.md`
+- **Tama** (the Dhamma; vernacular of *dhamma*) → `LR_vocab_religious.md`
+- **the Tama Migu** (the Cleansing's mainland Buddhist holy-league, "the Dhamma League") → `LR_vocab_cultural.md`, `LR_vocab_governance.md`; FR_sakantatei §6
+- **Taikon** (the taikpon-style jacket) · **Tekaro** (the calligraphic struck-stroke) · **Tanarasa** (the gong-chime orchestra) → `LR_vocab_cultural.md`, `CULT_arts.md`
+- **Tenura** (the Mone founder / First Henko) → `LR_vocab_cultural.md`
+- **Tachia** (Tachilek) → `LR_vocab_geographic.md`
+- **Takowa** (eternal) → `LR_vocab_other.md`
+- **Takowahona Ronai** (Mt. Everest) → `LR_vocab_geographic.md`
+- **Tananomori** (Da Nang) → `LR_vocab_geographic.md`
+- **Tanno** (ironworking/metallurgy) → `LR_vocab_other.md`
+- **Tondikota** (living -kota town (Taungdwingyi)) → `LR_vocab_geographic.md`
+- **Tumri / Tarei / Sokuno / Nonai / Rinai** (family names; *Tomi*, *Sorei*, *Sumi*, *Honai* struck 2026-10-29 → Tuhemi, Sogituna, Sukanai, Hākonai) → `LR_naming.md`
+- **Tarakuna Hinrekai** (Gulf of Thailand, modern) → `LR_vocab_geographic.md`
+- **Tau / Yu / Ko / Ma / Lei-Lai** (honorifics) → `LR_naming.md`
+- **Tawamori** (Dawei) → `LR_vocab_geographic.md`
+- **Tea-as-food (parking-grade)** → `LR_vocab_culinary.md`, `LR_vocab_other.md`
+- **Tei** (province, modern administrative) → `LR_vocab_geographic.md`
+- **TeiDeiko** (Regional Lord) → `LR_vocab_governance.md`
+- **Tenaritei** (Tei #7) → `LR_vocab_geographic.md`
+- **Tenara Giko** (Tenaritei sub-Giko) → `LR_vocab_cultural.md`
+- **Three Great Unifications** → `LR_diachronic.md`
+- **Three forms of the language (locked)** → `LR_diachronic.md`
+- **Tho** (new) → `LR_vocab_other.md`
+- **Hodura Sisters / Hodura sword** → `LR_vocab_cultural.md`
+- **Loan-tone adaptation** (two pitch levels; loans default to `Soft`, Pali all-`Soft` chant, Chinese contour discarded; Burmese source retired) → `LR_strata.md`
+- **Tongamori** (Taunggyi) → `LR_vocab_geographic.md`
+- **Topic-comment sentence structure** → `LR_grammar.md`
+- **Tora** (strait) → `LR_vocab_geographic.md`
+- **Tora Kunai** (Marshall Islands) → `LR_vocab_geographic.md`
+- **Toru / Toruda** (prison/inmate) → `LR_vocab_governance.md`
+- **/ts/ in Sinicized stratum** *(RETIRED 2026-07-03 — /ts/ stratum retired)* → `LR_phonology.md`
+- **Tsamomori** *(RETIRED 2026-10-09 → **Samomori**; the /ts/ broke the sound laws)* → `LR_vocab_geographic.md`
+- **Tumaguha** (era-6 coining; Guha family) → `LR_vocab_military.md`
+- **Tenraka** ("the Cold Sun"; the Shattering's victor at the Field of the Severing; era-6) → `LR_vocab_cultural.md`
+- **the doctrine of the unseen** (Kura's concealment + command-by-intent + deception; era-6) → `LR_vocab_military.md`
+- **the dual-mounted skirmisher** (era-6 Kura cavalry) → `LR_vocab_military.md`
+- **Tunai** (mountain) → `LR_vocab_geographic.md`
+- **Tuhemigu** (the Southern Bloc — party name, 'the stone league'; 2026-10-09) → `LR_vocab_governance.md`
+- **Tuhere** (the Settlement — party name, 'the way of stone'; 2026-10-09) → `LR_vocab_governance.md`
+- **Tunai Kunai** (Marianas-equivalent) → `LR_vocab_geographic.md`
+- **Tunara Ronai** (parking-grade for Titiwangsa) → `LR_vocab_other.md`
+- **Tunkari Kunai** (Gilbert Islands) → `LR_vocab_geographic.md`
+- **Two-tier vocabulary principle** → `LR_strata.md`
+- **Tanhe / Tanheda / Tanhegahan / Tanhehirun** (flight (aircraft) / Flight Officer / Flight Sergeant / Flight Master) → `LR_vocab_military.md`
+- **Tegukemada** (Lieutenant Commander, "war-junk captain") → `LR_vocab_military.md`
+- **Teima** (Corporal, "the freed one") → `LR_vocab_military.md`
+- **Teron / Teronhirun / Teronruimo** (Admiral / Vice Admiral / Rear Admiral) → `LR_vocab_military.md`
+- **Tikoda** (the navy aviation rating, "the hawk") → `LR_vocab_military.md`
+- **Tikorinsa** (air division) → `LR_vocab_military.md`
+- **Tinukesu / Tinukesuda** (flotilla, "the shoal" / Commodore) → `LR_vocab_military.md`
+- **Tōsosa** (Guard (in the forces' names)) → `LR_vocab_military.md`
+- **Tuhani** ("the Berth", the Staff Mate's nickname) → `LR_vocab_military.md`
+- **Turam** (a bird's wing (new root)) → `LR_vocab_core.md`, `LR_vocab_military.md`
+- **Tutono / Tutonomoini** (air wing, "the eyrie" / Wing Leader) → `LR_vocab_military.md`
+- **Tenaho** (the first Chief of Army Aviation, 1935–41; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Tenume** (Tomeneso's second daughter, d. 1925; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Teresaino** (the Rana line, head of the Mugarawa house from 1935; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Tudenō** (the Steward of the Household (1935–), of a lesser titled house of the Centre; Moinada Tudenō, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Tasuhene** (an orderly of the columns' medical service (1935); Nasekan Tasuhene, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Teidōranesu** (President of the Republic (1930 – Feb 1935); Miranomu Teidōranesu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Toiben** (caretaker chancellor (Apr 1933); Meha Toiben, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Taise** (the chancellor's private secretary (Apr 1940–), a woman; Etuno Taise, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Teibu** (chair of the House's Defence Committee (Mar 1936 – Dec 1939); Kirunto Teibu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Taneira** (a judge of the Constitutional Bench (1935–), a woman; Kemoi Taneira, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Tumaso** (naval observer at Geneva (1927); Toranomu Tumaso, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Tainu** (naval courses at Kiel and Mürwik (1937–39); Toranomu Tainu, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Tedaiga** (a lesser court house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Tigēru** (a Mara retainer line; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Tūdi** (a Hona-Han shop-sign name; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Toirone** (imperial governor of Rinantei (Sep 1931 – Mar 1937); the Commune report (Nov 1933); Ihomi Toirone, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tehinsero** (chief minister of Rinantei (Jun 1937–), a Hona-Han of the Taimo family; Taimo Tehinsero, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tenamatu** (head of the Union Office and secretary-general of the Imperial Conference (1935–); Eogimira Tenamatu, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tuimite** (chief minister of Sokaitei (Sep 1936–); Ruwanai Tuimite, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tūberan** (chief of Sinkamori's police (c.1922 – Dec 1936); Toranomu Tūberan, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tonasue** (commissioner of the capital police (1928 – Apr 1935); Kemoi Tonasue, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tuibe** (director of the Bar Cut (1936–39); Nasenomu Tuibe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tōseru** (permanent head of Provinces (Mar 1937–); Tuhemi Tōseru, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Teguno** (permanent head of Works (Apr 1940–); Nasekan Teguno, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Teihan** (a Hona form of a Han family name (Hona-Han, Kowamori); family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Tanudo** (Centre Army Inspector (Sep 1939–); Rēsunadu Tanudo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tauren** (the senior long-leave adviser with a Chinese division in Hunan (1938–41); Gausan Tauren, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tōnubi** (commander of the 10th Division (1935–39); Soda Tōnubi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tirane** (commander of the 11th Division (1938–); Mūrasena Tirane, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tenōba** (commander of the 17th Division (1939–); Kaumo Tenōba, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Teriman** (commander of the 13th Division (cadre) (1941); Nobu Teriman, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Teigano** (commander of the 1st Tank Regiment (1936–39); Sāibedo Teigano, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tahome** (the Hiku cousin, a Guards major on the Guards' staff (Kin); Hiku Tahome, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tunhe** (one of the six ringleaders of the November 1936 plot (prison, no execution); Bunomi Tunhe, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tihoi** (liaison officer at Tianjin (1900); Okeri Nehari's father; Okeri Tihoi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tanmi** (commander of the Strait District (1939–); Kamora Tanmi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tobaneru** (Chief of the Naval War Staff (1926–35); Gōnade Tobaneru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Taurene** (the radar operator on Ruam's northern ridge who made the ~06:45 plot, 10 Dec 1941, a woman; Sokuno Taurene, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tunahemaire** (commander of Henkowa's air group (Jul 1940–); Notu Tunahemaire, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tesōru** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tanehasu** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Taribe** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Teisokaru** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tēnobe** (a Kamora retainer family, registered under its own household name in 1884; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Teiseburu** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tausēre** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tumēra** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Tīsera** (Ekera's daughter (b. c.1906), of the Imperial Kin; Hokubi Tīsera, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Tarimei Koku** (an alternative for the Ministry of Foreign Affairs — the ★ until her 07:20 pick of *Asozu Koku*, 2026-10-30; one letter from *Tarimai*) → `LR_vocab_governance.md`
+- **Tōsosa Koku** (the Ministry of Defence; the minister *Tōsosa Sogi*, spoken *Tōsogi*; alts Hen̄gososa Koku · Tohai Koku; 2026-10-30) → `LR_vocab_governance.md`
+- **Tōsosa Kau** (the Defence Council; alts Netukau · Hen̄gososa Kau; 2026-10-30) → `LR_vocab_governance.md`
+- **Tei Sogi** (a province's chief minister (from 1936); alts Tei Deisogi · Tei Kogu; 2026-10-30) → `LR_vocab_governance.md`
+- **Tamārena** (the crater-lake scheme's dedication name; alts Sohenōmi · Tukinōmi; 2026-10-30) → `LR_vocab_geographic.md`
+- **Tomenerena** (the western gorge dam's dedication name; alts Nihuraki · Emorenihu; 2026-10-30) → `LR_vocab_geographic.md`
+- **Tarisone** ("the Long Arm", the Soraba strait bridge's nickname; 2026-10-30) → `LR_vocab_other.md`
+- **Tarakuna Hunri** (the capital police, by rule; its commissioner *Tarakuna Hunri Kogu*; 2026-10-30) → `LR_vocab_governance.md`
+- **Tei Hunri** (a province's police, by rule; 2026-10-30) → `LR_vocab_governance.md`
+- **Tararuko** (police, registered 2026-06-27 — RETIRED 2026-10-30 by the author; now *Hunri*) → `LR_vocab_other.md`
+- **Teodoro** (Hona's first IOC member; Mika Teodoro, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Toimara** (Kanbeto's singing star from 1937, a woman; Rauhen Toimara; in America, Rose Lau, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Tobanu** (temple-fair clown; Ronbe's silent comic, Goumera's talkie comedian, the people's comic; Nanomi Tobanu, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Tōhadu** (rubber breeder of the Medamori station; Wēsari Tōhadu, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Tesāhi** (chief chemist of the Tea Station, a woman; Katemi Tesāhi, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Tarunei** (archaeologist; the register of the bronze drums; Tikemi Tarunei, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Tehōra** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Teikera** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Tauyan** (a Hona form of a Han family name (Hona-Han); family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Teiro** (cipher clerk of the Tokyo embassy (1938–); Ohonai Teiro, personal name, 2026-10-30, batch 8) → `LR_vocab_cultural.md`
+- **Tikito** (cicada; *the Cicada*, the Light Machine Gun 37's nickname; 2026-11-17, naming pass) → `LR_vocab_military.md`
+- **Tuhe Buno** ("the Stone Ship", the yard's nickname for the rock fort of the Island Fortress Works; C5, 2026-11-21) → `LR_vocab_geographic.md`
+- **Tubutu** (dabchick, the little grebe; *the Dabchick*, the Floatplane 38's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Toguru** (rooster; *the Rooster*, the Carrier Fighter 35's nickname; 2026-11-29, aircraft identity) → `LR_vocab_core.md`
+- **Tisuka** (postboy; *the Postboy*, the Carrier Fighter 40's nickname; 2026-11-29, aircraft identity) → `LR_vocab_military.md`
+- **Tehasae** (bee-eater; *the Bee-eater*, the Dive Bomber 34's nickname; 2026-11-29, aircraft identity) → `LR_vocab_military.md`
+- **Taiguno** (head of Eusa Magi's New York selling company; Nanomi Taiguno, personal name, "the open delta", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Tekira** (Minara's milk-sister; Ohimtu Tekira, personal name, "the sea-swallow"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Tenreni** (Hatesu Mosano's overseer at Rio for Brazil's submarines (1936–38); Iruhumi Tenreni, personal name, "the sure step", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+- **Tenusō** (finance minister from 1935; Nonai Tenusō, personal name, "full harvest"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Tesom** (Great Lord of Kamora 1935–37; Kamora Tesom, personal name, "the keel"; name meanings batch 1, 2026-12-04) → `LR_vocab_cultural.md`
+- **Torerehi** (the Kowamori banner-maker's brother, killed over Chongqing; Kenau Torerehi, personal name, "brave and bright", piece 12, 2026-12-04) → `LR_vocab_cultural.md`
+- **Taneruse** (the voice of Radio Tokyo's Hona talk; Hikadure Taneruse, personal name, "the clear page", piece 13, 2026-12-05) → `LR_vocab_cultural.md`
+- **Tōrohen** (the escort's section leader at the market escape; Hikituna Tōrohen, personal name, from *Tōro* "steadfastness", piece 13, 2026-12-05) → `LR_vocab_cultural.md`
+- **Tumiwa** (Saiwa's elephant-queen, d. 1548; from Feb 1941 the name of the Henkowa class's second ship, piece 13, 2026-12-05) → `LR_vocab_cultural.md` · `LR_vocab_military.md`
+
+### U
+- **Utoda / Matoda / Rutoda** (upper/middle/lower spatial morphemes) → `LR_vocab_geographic.md`
+- **Udami** (the Blackroom's first chief (1935–), a woman of the Nanha line; Eiko Udami, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Uremaha** (the neighbour in the next shack (c.1930–34), a woman; Ruwanai Uremaha, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Ubesena** (Kora's annalist house; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Unebira** (the IIA's station chief in Tokyo (1937–), a woman; Miranomu Unebira, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Udesan** (a founder of the Communist Party (1921); Tarei Udesan, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Utenōra** (Inara's keepers, a lay hereditary line — the chief keeper Sumedana's; family name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Udase** (Inspector-General of Training (Sep 1939–); Meha Udase, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ubedan** (a Lieutenant Commander, a destroyer of the Amethyst Lotus (Kin); Mara Ubedan, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Uderu** (one of the eleven of 1925 (a house major; killed 1934); Gōbaida Uderu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Unho** (observer in Libya (1911); Resami Rebuni's uncle; Resami Unho, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ugadeso** (observer with the French (1914–17); Rēmonade Ugadeso, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ubaren** (commander of the Sarona District (1935–38); Mika Ubaren, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ubemo** (Provost Marshal of the Navy (1935–); Narēbu Ubemo, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ubēnu** (commander of the Saihan station; Kenra Ubēnu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ukoi** (the Inspector of Reserves (1940–); Bosutode Ukoi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Unhare** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Ūnobare** (a lesser titled house of the army's officers; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Uranede** (Hōnaru's daughter and heir (b. c.1905), a woman; Home Uranede, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Ugaseru** (chair of the Erawa house trust (1936 →) (b. c.1884); Emaunai Ugaseru, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Unaresa** (newsreel camera-woman; chief director of the Plan Film Unit, a woman; Hikituna Unaresa, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Unasemo** (statistician; head of the Registry's census office; Rakemi Unasemo, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Unesarodi** (botanist; director of the Imperial Botanic Garden at Bogoro; Wakutuna Unesarodi, personal name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+- **Uruboka** (sampan; *the Sampan*, the Transport 38's nickname; 2026-11-29, aircraft identity) → `LR_vocab_military.md`
+- **Udarein** (manager of the Erawa trading company's Hamburg office (re-opened 1935); Notu Udarein, personal name, "the tall teak", firms abroad, 2026-12-03) → `LR_vocab_cultural.md`
+
+### V
+- **Head-final SOV architecture (SOV, verb-final, postpositional)** → `LR_grammar.md` *(retires the old Vietnamese-template framing, 2026-06-26)*
+- **Huna / Hona** (sky, older/modern) → `LR_vocab_cultural.md`
+- **Heno- / Henoese / Henology / Henologist / Henophile** (Latin combining form) → `LR_vocab_cultural.md`
+
+### W
+- **White Beast That Turned Away** (the Mone white-elephant withdrawal-omen) → `LR_vocab_religious.md`
+- **Warrior register** → `LR_registers.md`
+- **Warrior-vocabulary etymology principle (compressed forms)** → `LR_registers.md`
+- **Waku / Wakuren** (bamboo / bamboo shoot; replace `Dake` / `Dakeno` 2026-10-11) → `LR_vocab_exile.md`, `LR_vocab_cultural.md`
+- **Wuso** (Wuzhou) → `LR_vocab_geographic.md`
+- **Wunin** (Wuling, the Hona form (the Five Ranges; the Wunin Frontier); the 1867 pass = the Wunin Pass, register form *Wunin Mongi*) → `LR_vocab_geographic.md` · `LR_vocab_military.md`
+- **Wenaku** (the Ceylon landing commander, 1917; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Wembadu** (Tomeneso's son, d. 1925; personal name, 2026-10-24) → `LR_vocab_military.md`
+- **Wanedi** (presiding judge of the High Court's criminal division (Nov 1933–); Daitoma Wanedi, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Wēsari** (a Hona-Han family name; family name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Wenebu** (commandant of the Staff College (1938–); Kanrai Wenebu, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wedōsa** (commander of the Western Command (1936–39); Hōmanire Wedōsa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wedaro** (commander of the 25th Division (1939–); Sebana Wedaro, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wēgoru** (one of the six ringleaders of the November 1936 plot (prison, no execution); Dōmarihe Wēgoru, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wenosa** (chief of the Construction Office (1935–); Mara Wenosa, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wenagi** (captain of the Ruam escort cruiser (Apr 1939); Mika Wenagi, personal name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wanuma** (a rare-tail family name; family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wēdon** (a Hona form of a Han family name (Hona-Han); family name, 2026-10-30, batch 5) → `LR_vocab_cultural.md`
+- **Wedo** (chair of the Sinha house trust (1936 →) (b. c.1890); Kenau Wedo, personal name, 2026-10-30, batch 7) → `LR_vocab_cultural.md`
+- **Wanaro** (a rare-tail family name; family name, 2026-10-30, people and learning) → `LR_vocab_cultural.md`
+
+### Y
+- **Yimi** (the pre-modern province-word, center-and-fading-edge; "Tei" is Honara's modern 1935 designation) → `LR_vocab_geographic.md`
+- **Yano** (crude oil, fossil /y/) → `LR_vocab_other.md`
+- **Yoyamoru Koku** (Imperial Heritage Ministry; optional Henko- prefix parking) → `LR_vocab_governance.md`
+- **Yanomori** (Yenangyaung) → `LR_vocab_geographic.md`
+- **Y-boat** — struck 2026-11-29: no foreign code name for Hona's submarines before 1942 → `LR_vocab_military.md`
+- **Yukotaya Mori** (Saiwa-era heritage city; two words) → `LR_vocab_geographic.md`, `LR_vocab_other.md`
+- **Yunesa** (Minister of Health and Schools (Apr 1940–), the first woman minister; Sokuno Yunesa, personal name, 2026-10-29) → `LR_vocab_cultural.md`
+- **Yorena** (general secretary of the union federation; personal name, 2026-10-28) → `LR_vocab_cultural.md`
+- **Yorabe** (Inspector-General of Police (1935–); Kanino Yorabe, personal name, 2026-10-29, batch 6) → `LR_vocab_cultural.md`
+- **Yanotari** (Jikomachu's Europe-line freighter, laid up at Rotterdam, 1940 — "the far oil"; a merchant ship name, piece 12, 2026-12-04) → `LR_vocab_military.md`
+
+### Tokun stratum (Age 1, the Drum Age — the ancient sky-faith)
+
+Grouped (vocabulary in `LR_vocab_religious.md`; myth in `[[FR_tokun_cosmology]]`; living legacy in `[[CULT_tokun_legacy]]`):
+
+- **Tokun** (the sky-faith) · **Nakora** (sky-goddess) · **Koso** (sea-king) · **Hoso** (hell-king) · **Naraka** (love-goddess) · **Takowahona** (the Eternal Sky / Sky Emperor)
+- **Nata** (the Five Custodian-Dragons: Ronka/Mirun/Runama/Mirakun/Rukoniwa) · **Na** (spirit) · **Sonara** (guardian-spirits; retires Saunhana) · **Toema/Tokoma** (mediums / noblewomen)
+- **Wokana** (soul) · **Sora Mira** (River of Sorrow) · **Sorana** (wandering coinless dead) · **Kuto Buno** (death-ferry) · **Koi** (toll-coin) · **Mibo** (first-hearth shrine)
+- **Kareisa** (the Twelve Seals) · **Hogo** (the Six sea-generals: Renika/Raina/Mauna/Sagana/Gama/Hena) · **Mota** (storm) · **Munu / Tata Munu** (moon / full moon)
+- **Honma** (the sky-covenant = Mandate of Heaven) · **Tanahin** (sea-barring of unwed women)
+- *Sinitic-administrative (pending full registration in LR_vocab_military/other):* **Hengun** (navy), **Rundai** (legion), **Tana** (drum) · **Kyo/Kyotai** (stone/megalith — legal archaic survivals: `ky` is never illegal, author ruling 2026-10-11) → `LR_vocab_religious.md`
+
+## Categories
+
+### Productive morphemes
+
+- **-hai** (people-suffix): Honahai, Tunahai, Hinhai, Henkahai → `LR_vocab_cultural.md`, `LR_vocab_other.md`
+- **-mei** (land-suffix, native root): Honamei, Tunamei, Hinmei, Rakukamei → `LR_vocab_cultural.md`, `LR_vocab_other.md`
+- **-numa** (speech/language): Honanuma → `LR_vocab_cultural.md`
+- **-no** (provisional possessive) → `LR_vocab_other.md`, `LR_grammar.md`
+- **-kai** (fortification): Hakai, Gikai, Girakai, Nukukai, Saukai, Sinkamorikai, Endakaitoru → `LR_vocab_geographic.md`
+- **-gi** (directional): Nogi, Sogi, Eogi, Gugi → `LR_vocab_geographic.md`
+- **-da** (person-of): Toruda; Netuda, Hokunetuda, Hunrida (2026-10-30) → `LR_vocab_governance.md`; every rank-person (Kemada, Kahasuda, Tinukesuda; the trade ratings Guhada, Magida…) → `LR_vocab_military.md`
+- **-sen** (banishment): Kunaisen → `LR_vocab_governance.md`
+- **-ten** (department): Deiten → `LR_vocab_governance.md`
+- **-ko** (lord/ruler suffix): Henko, Deiko, TeiDeiko → `LR_vocab_governance.md`
+- **-kau** (council/assembly): Henkau; Humenō Kau, Tōsosa Kau, Gubukau (2026-10-30) → `LR_vocab_governance.md`
+- **-kunara** (peninsula): Mēyukunara, parking-grade Korarakunara/Bharatakunara → `LR_vocab_geographic.md`
+- **Hen-** (state-institution prefix): Henko, Henkai, Henkau, Henkahai, Henkotei, Henko Dakuso → `LR_vocab_governance.md`
+- **Hen-** for state-institution; **Hi-** for HiToru-disambiguation; **Na-** (far): Naekai, Nanogi, Naeogi, Naoru → `LR_vocab_geographic.md`
+- **-Hei** (upper) / **-Nei** (lower) suffixes; *[root] Hei* = a ministry's permanent head (2026-10-30) → `LR_vocab_governance.md`
+- **-sogi** (archaic 'gate': an office of state): Henkosogi, Deisogi, Niden Sogi; from 2026-10-30 every minister, *[root] Sogi* (Heyo Sogi, Tōsogi, Humenō Sogi, Tei Sogi) → `LR_vocab_governance.md`
+- **Mori** continuous suffix (city) → `LR_phonology.md` rule, `LR_vocab_geographic.md` lexicon
+- **Tunai / Ronai / Tuna** (mountain-scale family) → `LR_vocab_geographic.md`
+- **Mira** (river) — productive across rivers → `LR_vocab_geographic.md`
+- **Hin-** (sea/maritime root — ARCHAIC, names only; the modern everyday word is *Emau*, 2026-10-14) → `LR_vocab_geographic.md`, `LR_vocab_cultural.md`
+- **-jun** (force, the formal element): Kijun, Inbunjun, Natojun → `LR_vocab_military.md`
+- **Rena-** (the navy's Water marker on the *zur See* rungs): Renahirun, Renahauhirun, Renakemada, Renasadema, Renameheri → `LR_vocab_military.md`
+- **Ihan- / Hau- / Ro- / Rihu- / Kema-** (the rank prefixes: middle / upper / intensifier / staff (tally) / head) → `LR_vocab_military.md`
+- **Dei-** ("grand"; replaces *Dai-*): Deihārasu, Deiko, Deiten, Deitai, Honmadei, Deisogi → `LR_vocab_military.md`
+- **Tora** (strait) → `LR_vocab_geographic.md`
+- **Kunai** (island) — productive across Pacific island groups → `LR_vocab_geographic.md`
+
+### Cross-Tei vocabulary
+
+- **TeiDeiko** rank applied across major-clan-governed Tei → `LR_vocab_governance.md`
+- **Henkotei Kogu** rank applied across IRG Tei (Yunatei, Rinantei, Naeogi Kunaitei, Sri Lanka) → `LR_vocab_governance.md`
+- **Nankandeiko/Nankandeikowa** for sovereign-member nation Tei (Tungning) → `LR_
+- **Kaisa Mi** ("Box One", the yard's register name for the Great Hull, from Dec 1940; replaces "Caisson 1"; author pick 2026-11-22) → `LR_vocab_geographic.md`

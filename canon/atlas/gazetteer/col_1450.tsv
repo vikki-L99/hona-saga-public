@@ -1,0 +1,504 @@
+uid	holder_1450	status_1450	seat_here	note	ref
+W-BUR-AKY	Mohugo	core	Y — Ukuno (Mrauk-U) W-P046	L-b sworn; restored 1429/30 at Ukuno; Chittagong still Bengal's in 1450 (real 1459)	FR_heruna.md:352; TIMELINE_sectors.md:247
+W-BUR-AHT	unregistered (hill/forest peoples)	unregistered	N	Upper Kaladan hill peoples; Mohugo's writ ends at the plain	(m)
+W-BUR-KYP	Mohugo	core	N	Ramree governorate under Ukuno	FR_heruna.md:352; TIMELINE_sectors.md:247; (m)
+W-BUR-SDW	Mohugo	core	N	Thandwe coast and Taungup pass held by Ukuno (real Min Khayi)	FR_heruna.md:352; TIMELINE_sectors.md:247; (m)
+W-BUR-RGN	Baheri	core	N	L-b sworn; delta crown's Dagon shrine-port	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-INS	Baheri	core	N	delta crown's register	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-HTW	Baheri	core	N	Syriam reach; Heruna's sea-door to the Bay	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-PEG	Baheri	core	Y — Pegu (Bugo) W-P028	the delta crown's hall; Retumaha's line, Ekewa accedes 1454	FR_heruna.md:361; TIMELINE_sectors.md:246
+W-BUR-THW	Baheri	contested	N	Baheri and Doroni both claim; the Forty Years' Rivalry's line, truce 1424	FR_heruna.md:357; (m)
+W-BUR-PRO	Doroni	core	N	Prome reach of Sana's old core; Menumori ruin W-P001, Mone Giko keepers there	FR_heruna.md:350; TIMELINE_sectors.md:245; FR_heruna.md:353
+W-BUR-BSN	Baheri	core	N	western delta port province (real Hanthawaddy's Bassein)	FR_heruna.md:351; TIMELINE_sectors.md:246; (m)
+W-BUR-HZD	Baheri	march	N	delta crown's northern frontier against Doroni after the 1424 truce	FR_heruna.md:357; TIMELINE_sectors.md:246; (m)
+W-BUR-MYA	Baheri	core	N	delta rice	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-MAU	Baheri	core	N	delta rice	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-PYP	Baheri	core	N	delta rice and salt coast	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-TGO	the Heruna Guardianate (Hanrakai)	core	N	[chair-call v2] Korenda's demoted ground, part of the War-Government (FR_heruna:110)	FR_heruna.md:179
+W-BUR-THT	Baheri	core	N	Martaban W-P034 and the Thaton coast under the delta crown	FR_heruna.md:351; TIMELINE_sectors.md:246; (m)
+W-BUR-AMH	Baheri	core	N	Moulmein coast; Honasogi (Three Pagodas) W-P037 on its edge	FR_heruna.md:351; TIMELINE_sectors.md:246
+W-BUR-SAL	Tegura	core	Y — Tegura's mountain hall (unsited in canon; no pid)	[chair-call] Korenda's submission-name at a poor hall on the West–Centre seam	TIMELINE_sectors.md:241; CLANS_inventory.md:281
+W-BUR-TAV	Tūbaka's heirs (the portage House)	core	N	[chair-call] Tenasserim coast is Peninsula; real Hanthawaddy hold (to 1488) overridden	FR_heruna.md:421; TIMELINE_sectors.md:264; TIMELINE_sectors.md:73
+W-BUR-MRG	Tūbaka's heirs (the portage House)	core	Y — the Mergui landing W-P041; Tenasserim town W-P042	landing under the portage licence; Mone Giko keepers hold Tusk at Meikumori, no ground	FR_heruna.md:421; TIMELINE_sectors.md:264; FR_heruna.md:272
+W-BUR-TYM	Doroni	core	N	Prome reach of Sana's old core	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-MBU	Doroni	core	N	granary weirs of the dry zone	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-MGW	Doroni	core	N	dry zone; Būkeraka ruin W-P003; oil seeps at Yanomori	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-PKK	Doroni	core	N	dry zone west bank	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-PHT	unregistered (hill/forest peoples)	unregistered	N	Chin-Yoma hill peoples above Doroni's plain	(m)
+W-BUR-CHN	unregistered (hill/forest peoples)	unregistered	N	Chin hills; no crown registers	(m)
+W-BUR-MDY	Doroni	core	N	Irawa core beside the confluence	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-KSE	Doroni	core	N	Sana's weirs, the granary heart; Terunkai W-P010	FR_heruna.md:350; TIMELINE_sectors.md:245; FR_sotowa.md:295
+W-BUR-MKT	Doroni	core	N	dry-zone tanks and rice	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-MYG	Doroni	core	N	old Pagan field W-P007 in Doroni's register	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-YMT	Doroni	core	N	dry zone south toward the Sittaung head	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-RBM	the Heruna Guardianate (great lord's grant: Mongmit)	core	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); [chair-call] Mogok ruby tracts under the Mongmit lord (real 	FR_heruna.md:355,143
+W-BUR-SGG	Doroni	core	Y — Doroni at the confluence (Ava) W-P013	kin-appanage crown raised 1365; L-b sworn, the Guardianate's first levy	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-SHW	the Heruna Guardianate (Hanrakai)	core	N	[chair-call] the granary valley beneath the gorges; Obomhe ruin W-P002; L-a	FR_heruna.md:179; FR_mone.md:189
+W-BUR-LCH	Doroni	core	N	lower Chindwin rice	FR_heruna.md:350; TIMELINE_sectors.md:245
+W-BUR-UCH	the Heruna Guardianate (Hanrakai)	march	N	Kale-valley Shan lords send gifts to Hanrakai; no register	FR_sotowa.md:295; (m)
+W-BUR-BNG	unregistered (hill/forest peoples)	unregistered	N	Naga hills	(m)
+W-BUR-KTH	the Heruna Guardianate (Hanrakai)	core	N	[chair-call] Murenda's old northern march folded into Heruna; Nemkota W-P004	FR_heruna.md:179; FR_mone.md:355
+W-BUR-BMO	the Heruna Guardianate (Hanrakai)	core	Y — Hanrakai citadel and town (siting held; Bhamo defile call; no pid)	[chair-call] gorge-set iron citadel facing Yunnan's Dali road; Kaungsin W-P023 beside	FR_heruna.md:248; FR_heruna.md:248; FR_heruna.md:179
+W-BUR-MKN	the Heruna Guardianate (Hanrakai)	core	N	[chair-call] gorge-head forts above the citadel; Mogaung-valley lords kept, jade Hakan	FR_heruna.md:179; (m)
+W-BUR-PTO	unregistered (hill/forest peoples)	unregistered	N	Hkamti plain, no crown before the 16th c.	(m)
+W-BUR-HKW	unregistered (hill/forest peoples)	unregistered	N	Hukawng forest; jade and amber paths only	(m)
+W-BUR-TRI	unregistered (hill/forest peoples)	unregistered	N	Kachin hills between the two rivers	(m)
+W-SHN-KTG	Howa	tributary	N	Kengtung lord sends gifts to Howa (real Lan Na sphere)	FR_heruna.md:372; TIMELINE_sectors.md:252; (m)
+W-SHN-MPN	the Heruna Guardianate (great lord's grant: Mongnai)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); Salween-crossing petty state under the Mongnai lord	FR_heruna.md:355,143
+W-SHN-MNI	the Heruna Guardianate (great lord's grant: Mongnai)	core	Y — Mongnai (no pid)	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); [chair-call] largest southern Shan lord; gifts to Doroni and	FR_heruna.md:355,143
+W-SHN-MKM	the Heruna Guardianate (great lord's grant: Mongnai)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); petty state under Mongnai	FR_heruna.md:355,143
+W-SHN-LKO	the Heruna Guardianate (great lord's grant: Mongnai)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); petty state under Mongnai	FR_heruna.md:355,143
+W-SHN-LHK	the Heruna Guardianate (great lord's grant: Mongnai)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); Laihka cluster, gifts to Mongnai	FR_heruna.md:355,143
+W-SHN-YWG	the Heruna Guardianate (great lord's grant: Yawnghwe)	core	Y — Yawnghwe W-P057	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); [chair-call] Inle lake lord (founded 1359); gifts to Doroni	FR_heruna.md:355,143
+W-SHN-CSP	the Heruna Guardianate (great lord's grant: Yawnghwe)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); central petty states under the lake lord	FR_heruna.md:355,143
+W-SHN-MYL	Doroni	tributary	N	Myelat chiefs on Doroni's eastern rim send gifts	FR_heruna.md:350; TIMELINE_sectors.md:245; (m)
+W-SHN-LKS	Doroni	tributary	N	Lawksawk on the escarpment above Doroni's plain	FR_heruna.md:350; TIMELINE_sectors.md:245; (m)
+W-SHN-HPW	the Heruna Guardianate (great lord's grant: Hsipaw)	core	Y — Hsipaw (Onbaung) W-P051	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); [chair-call] Namtu valley lord; gifts to Hanrakai and Doroni	FR_heruna.md:355,143
+W-SHN-TPG	the Heruna Guardianate (great lord's grant: N. Hsenwi)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); Palaung tea hills under the Hsenwi lord	FR_heruna.md:355,143
+W-SHN-NHW	the Heruna Guardianate (great lord's grant: N. Hsenwi)	core	Y — Hsenwi W-P052	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); [chair-call] the Yunnan-road valley lord; gifts to Hanrakai;	FR_heruna.md:355,143
+W-SHN-KKG	unregistered (hill/forest peoples)	unregistered	N	Kokang hills; no chief before c.1739	(m)
+W-SHN-SHW	the Heruna Guardianate (great lord's grant: N. Hsenwi)	march	N	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); southern Hsenwi lands under the Hsenwi lord	FR_heruna.md:355,143
+W-SHN-MMT	the Heruna Guardianate (great lord's grant: Mongmit)	core	Y — Mongmit (Momeik) W-P050	[chair-call v2] a great lord's grant under the lords' oath, ledger (a) (FR_heruna:110,143); [chair-call] Momeik lord holds the ruby tracts; gifts to Han	FR_heruna.md:355,143
+W-SHN-MLN	unregistered (hill/forest peoples)	unregistered	N	Wa-Lahu hills east of the Salween	(m)
+W-SHN-WAS	unregistered (hill/forest peoples)	unregistered	N	Wa hills	(m)
+W-KRN-KAR	unregistered (hill/forest peoples)	unregistered	N	Karenni hills; no chief registered before the 18th c.	(m)
+W-AND-AND	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island hunter-gatherers	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+W-AND-NIC	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Nicobar villages trade with passing ships	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+W-BEN-DAC	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-MYM	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-FAR	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-BAK	Bengal Sultanate	foreign	N	outside; Chandradwip Hindu lords under the sultan	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-TIP	Bengal Sultanate	foreign	N	outside; Comilla plain, Tripura raids from the hills	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-NOA	Bengal Sultanate	foreign	N	outside; Bhulua lords under the sultan	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-CTG	Bengal Sultanate	foreign	N	outside; sultanate port; Mohugo takes it only later (real 1459)	ATLAS_gazetteer.md:218 (perimeter); (m); FR_heruna.md:352; TIMELINE_sectors.md:294
+W-BEN-CHT	unregistered (hill/forest peoples)	unregistered	N	outside; hill peoples between Bengal, Tripura and Mohugo	ATLAS_gazetteer.md:216 (perimeter); (m)
+W-BEN-RAJ	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-BOG	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-PAB	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-RNG	Kamata kingdom	foreign	N	outside; Kamata's southern plain, border with the sultanate	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-DNE	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-DNW	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-JPP	Kamata kingdom	foreign	N	outside; Kamata ground	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-JPW	Kamata kingdom	foreign	N	outside; Kamata Duars	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-MLN	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-MLW	Bengal Sultanate	foreign	Y — Gaur W-P076 (from Pandua W-P077 c.1450)	outside; sultan's capital; Mohugo's 'vassalage' is paper here	ATLAS_gazetteer.md:218 (perimeter); (m); FR_heruna.md:352
+W-BEN-NAE	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-NAW	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-JES	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-JEB	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-KHU	Bengal Sultanate	foreign	N	outside; Khan Jahan's Bagerhat W-P075 settlements	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-MSH	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-24P	Bengal Sultanate	foreign	N	outside the five sectors; Ilyas Shahi sultanate restored 1437	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-DJL	unregistered (hill/forest peoples)	unregistered	N	outside; Lepcha hills	ATLAS_gazetteer.md:216 (perimeter); (m)
+W-BEN-COO	Kamata kingdom	foreign	Y — Kamatapur (no pid)	outside; Khen kings (c.1440) at Kamatapur	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-BEN-TRP	Tripura kingdom	foreign	Y — Tripura's hall (Udaipur W-P080 is later, 1501)	outside; Manikya kings	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-GOA	Kamata kingdom	foreign	N	outside; Kamata ground	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-KAM	Kamata kingdom	foreign	N	outside; Kamata to the Barnadi; Kamakhya W-P085	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-DAR	the Patkai kin-crown (Ahom template; name pending)	kin	N	[author go 2026-10-03] the kin-crown's western march	DECISIONS_FINAL.md A3/C1
+W-ASM-NOW	Dimasa Kachari kingdom	foreign	N	outside; Dimasa south bank, Bhuyan chiefs north	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-SIB	the Patkai kin-crown (Ahom template; name pending)	kin	Y — the kin-crown hall (Sibsagar site)	[author go 2026-10-03] Shan-plateau House crossed the Patkai 1228; Hona kin-crown outside the sectors	DECISIONS_FINAL.md A3/C1
+W-ASM-LAK	Chutiya kingdom	foreign	N	outside; Chutiya north bank, Ahom pressing	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-SYL	Bengal Sultanate	foreign	Y — Jaintiapur W-P082 (Jaintia kingdom)	outside; sultanate since 1303; Jaintia court at its north-east edge	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-CAC	the Heruna Guardianate (great lord's grant: the western march)	march	N	[author go 2026-10-03] the road to Bengal; held (DECISIONS_FINAL C1)	DECISIONS_FINAL.md A3/C1
+W-ASM-KJH	Jaintia kingdom	foreign	N	outside; Jaintia kingdom and Khasi chiefs	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-GAR	unregistered (hill/forest peoples)	unregistered	N	outside; Garo hills	ATLAS_gazetteer.md:216 (perimeter); (m)
+W-ASM-LUS	unregistered (hill/forest peoples)	unregistered	N	outside; Lushai hills	ATLAS_gazetteer.md:216 (perimeter); (m)
+W-ASM-NAG	the Heruna Guardianate (great lord's grant: the western march)	march	N	[author go 2026-10-03] the Kohima road (Kohimamori later Hasenda's seat)	DECISIONS_FINAL.md A3/C1
+W-ASM-SFT	Chutiya kingdom	foreign	Y — Sadiya W-P095	outside; Chutiya seat	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-BFT	unregistered (hill/forest peoples)	unregistered	N	outside; Aka-Nyishi hills; Ita fort W-P099	ATLAS_gazetteer.md:216 (perimeter); (m)
+W-ASM-TAW	Tibetan local lords	foreign	N	outside; Monyul under Tibetan lords	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-ASM-LFT	unregistered (hill/forest peoples)	unregistered	N	outside; Patkai pass W-P096, Singpho-Naga hills	ATLAS_gazetteer.md:216 (perimeter); TIMELINE_sectors.md:272; (m)
+W-ASM-MAN	the Heruna Guardianate (great lord's grant: the western march)	core	Y — Ehamori (Imphal)	[author go 2026-10-03] taken and settled in the western drive (1400s); seat at Ehamori; Hasenda's root	DECISIONS_FINAL.md A3/C1
+W-YUN-KMG	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-CJG	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-QJG	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-DCH	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-ZTG	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-GXZ	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-GNN	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-KHF	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-LAN	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-YJZ	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-PER	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-SPN	Ming China	foreign	N	outside; Tai kingdom of Cheli under Ming paper	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-ZBT	Ming China	foreign	N	outside; Menglian tusi, Lahu-Wa hills	FR_heruna.md:297 (Rule 1); (m)
+W-YUN-ZYT	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-JDT	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-SNF	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-MHT	Ming China	foreign	N	Dingbian W-P106: Hona bid to retake Dali broken 1388	FR_heruna.md:357; FR_heruna.md:198
+W-YUN-CXF	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-WDZ	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-DLF	Ming China	foreign	N	Dali basin held as a Hona march c.1362–81, lost 1381–82; kin households beyond the line	FR_heruna.md:136
+W-YUN-YBT	Ming China	foreign	N	outside the five sectors; Ming province since 1381–82	FR_heruna.md:482 (Rule 1); (m)
+W-YUN-LJF	Ming China	foreign	N	outside; Mu native chiefs under Ming titles	FR_heruna.md:297 (Rule 1); (m)
+W-YUN-NWT	Tibetan local lords	foreign	N	outside; Tibetan local lords	ATLAS_gazetteer.md:218 (perimeter); (m)
+W-YUN-NUJ	unregistered (hill/forest peoples)	unregistered	N	outside; Nu-Dulong gorges	DISC_canon_rules.md:101 (perimeter); ATLAS_gazetteer.md:216; (m)
+W-YUN-YCF	Ming China	foreign	N	outside; the Dali road's Ming end; part of the lost Dali march	FR_heruna.md:295
+W-YUN-TYT	Ming China	foreign	N	outside; Tengyue walled 1445 during the gorge war	FR_heruna.md:219; (m)
+W-YUN-DHT	Ming China	foreign	N	outside; Mēhese W-P024 here; Ming tusi after the gorge war (1436/38–49)	FR_heruna.md:219; FR_heruna.md:297
+C-THA-PNK	Saiwa	core	N	L-b sworn; on Saiwa's register; river-mouth villages on Saiwa's register	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-TBR	Saiwa	core	N	L-b sworn; on Saiwa's register; river-mouth villages on Saiwa's register	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-NBI	Saiwa	core	N	L-b sworn; on Saiwa's register; lower river rice	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-PTE	Saiwa	core	N	L-b sworn; on Saiwa's register; lower river rice	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-SPK	Saiwa	core	N	L-b sworn; on Saiwa's register; river mouth and its customs post	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-SKN	Saiwa	core	N	L-b sworn; on Saiwa's register; Tha Chin mouth, salt pans	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-SKM	Saiwa	core	N	L-b sworn; on Saiwa's register; Mae Klong mouth	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-NPT	Saiwa	core	N	L-b sworn; on Saiwa's register; old Hebegi league town PC-007	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-CCO	Saiwa	core	N	L-b sworn; on Saiwa's register; Bang Pakong valley	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-NYK	Saiwa	core	N	L-b sworn; on Saiwa's register; eastern rim of the plain	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-CBI	Saiwa	core	N	L-b sworn; on Saiwa's register; gulf coast	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-RBR	Saiwa	core	N	L-b sworn; on Saiwa's register; Hebegi western town	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-SPB	Saiwa	core	N	Hebegi's Suphannaphum half, one of Saiwa's two royal lines PC-009	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-AYA	Saiwa	core	Y — Yukotaya (Ayutthaya) PC-001	founded 1351 by Somto; golden spell from 1448; Dōda takes the Code's chapters as issued; L-b sworn	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-ATG	Saiwa	core	N	L-b sworn; on Saiwa's register; river plain	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-SBR	Saiwa	core	N	L-b sworn; on Saiwa's register; river plain	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-LRI	Saiwa	core	N	L-b sworn; on Saiwa's register; old Hebegi town PC-006	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-SRI	Saiwa	core	N	L-b sworn; on Saiwa's register; eastern plain edge	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-CNT	Saiwa	core	N	L-b sworn; on Saiwa's register; head of the plain	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-UTI	Saiwa	core	N	L-b sworn; on Saiwa's register; western plain edge	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-NSN	Saiwa	core	N	L-b sworn; on Saiwa's register; confluence town	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-KRI	Saiwa	march	N	Three Pagodas road PC-018; frontier toward Baheri and Tegura	FR_heruna.md:213; TIMELINE_sectors.md:249; FR_heruna.md:237
+C-THA-PBI	Saiwa	core	N	L-b sworn; on Saiwa's register; Phetchaburi PC-021; Hebegi's gulf-side town	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-PKN	Saiwa	core	N	southern gulf shore down to the portage House	FR_heruna.md:421; TIMELINE_sectors.md:249
+C-THA-PRI	Saiwa	core	N	L-b sworn; on Saiwa's register; eastern plain	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-RYG	Saiwa	core	N	L-b sworn; on Saiwa's register; eastern gulf coast	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-CTI	Saiwa	core	N	L-b sworn; on Saiwa's register; eastern gulf port; Kanimei's old claim lapsed	FR_heruna.md:213; TIMELINE_sectors.md:249
+C-THA-TRT	Saiwa	march	N	frontier with Kanimei's coast	FR_heruna.md:375; TIMELINE_sectors.md:249; (m)
+C-THA-KPT	Saiwa	core	N	L-b sworn; on Saiwa's register; Unoru ground, merged 1438	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-TAK	Saiwa	march	N	Rahaeng crossing; front of the Saiwa–Howa war (from 1441)	FR_heruna.md:378
+C-THA-STI	Saiwa	core	N	Unoru's old hall PC-002, merged by marriage 1438	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-PLK	Saiwa	core	N	L-b sworn; on Saiwa's register; Unoru ground, merged 1438; front against Howa	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-PCT	Saiwa	core	N	L-b sworn; on Saiwa's register; Unoru ground, merged 1438	FR_heruna.md:370; TIMELINE_sectors.md:249
+C-THA-UTD	Saiwa	march	N	Unoru's northern edge; contested in the Saiwa–Howa war	FR_heruna.md:378; (m)
+C-THA-PNB	Saiwa	march	N	Si Thep PC-010; thin register on the Phetchabun ridge	FR_heruna.md:213; TIMELINE_sectors.md:249; (m)
+C-THA-CMI	Howa	core	Y — Chiang Mai PC-031	rim-led Ping-valley crown; L-b per chancery [contested]; at war with Saiwa since 1441	FR_heruna.md:378; TIMELINE_sectors.md:252
+C-THA-LPN	Howa	core	N	the old Ping-valley hall PC-033, kept at a lesser hall	FR_heruna.md:372; TIMELINE_sectors.md:252; FR_sotowa.md:332
+C-THA-LPG	Howa	core	N	Wang valley	FR_heruna.md:372; TIMELINE_sectors.md:252
+C-THA-CRI	Howa	core	N	Chiang Rai PC-035, Chiang Saen PC-036	FR_heruna.md:372; TIMELINE_sectors.md:252
+C-THA-PRE	Howa	core	N	taken in the 1440s (real 1443)	FR_heruna.md:378; TIMELINE_sectors.md:252; (m)
+C-THA-NAN	Howa	sworn	N	Nan's House kept under Howa (real taken 1449–50)	FR_heruna.md:372; TIMELINE_sectors.md:252; (m)
+C-THA-MHS	unregistered (hill/forest peoples)	unregistered	N	Karen-Lawa hills west of the Ping	(m)
+C-THA-NMA	Nogone	core	Y — Phimai PC-011 (the Mun-town hall)	salt House; yearly salt to Inara's herd; L-b sworn	TIMELINE_sectors.md:254; FR_sotowa.md:318
+C-THA-CPM	Nogone	tributary	N	[chair-call] thin Chi-basin forest settlement	TIMELINE_sectors.md:254; (m)
+C-THA-BRM	Nogone	core	N	Mun salt and iron; Phanom Rung PC-012	TIMELINE_sectors.md:254
+C-THA-SRN	Nogone	tributary	N	Kui forest villages pay gifts	TIMELINE_sectors.md:254; (m)
+C-THA-SSK	Nogone	core	N	lower Mun	TIMELINE_sectors.md:254
+C-THA-UBN	Nogone	core	N	Mun mouth toward Inara	TIMELINE_sectors.md:254
+C-THA-RET	Nogone	tributary	N	[chair-call] Chi-basin towns, gifts to the salt House	TIMELINE_sectors.md:254; (m)
+C-THA-MKM	Nogone	tributary	N	[chair-call] Chi-basin	TIMELINE_sectors.md:254; (m)
+C-THA-KKN	Nogone	tributary	N	[chair-call] upper Chi	TIMELINE_sectors.md:254; (m)
+C-THA-UDN	Ruwamori	core	N	Nong Han country under the upland crown (real Lan Xang)	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-THA-NKI	Ruwamori	core	N	Mekong bank opposite the Vientiane reach	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-THA-LEI	Ruwamori	tributary	N	Dan Sai hills	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-THA-SNK	Ruwamori	core	N	Sakon lake country	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-THA-NPM	Ruwamori	core	N	Phra That Phanom PC-040	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-THA-CPN	Tūbaka's heirs (the portage House)	core	N	eastern end of the northern crossings	FR_heruna.md:421; TIMELINE_sectors.md:264; FR_sotowa.md:372
+C-THA-RNG	Tūbaka's heirs (the portage House)	core	Y — portage halls (no pid)	Karabu crossing, western end	FR_heruna.md:421; TIMELINE_sectors.md:264
+C-THA-SNI	Rinrihe	sworn	N	[chair-call] Hesaho kept as a House with own register; Chaiya PC-024	FR_heruna.md:421; TIMELINE_sectors.md:211
+C-THA-PNA	Rinrihe	core	N	western crossing PC-025 registered to the gulf's captains c.1230	TIMELINE_sectors.md:210
+C-THA-PKT	Rinrihe	core	N	Thalang tin island	FR_heruna.md:421; TIMELINE_sectors.md:261; (m)
+C-THA-KBI	Rinrihe	core	N	Andaman-shore rivers	FR_heruna.md:421; TIMELINE_sectors.md:261
+C-THA-NRT	Rinrihe	core	Y — Ligor PC-026	gulf crown; personal union with Saiwa; L-c tributary; 1419 award	FR_heruna.md:421; TIMELINE_sectors.md:261
+C-THA-TRG	Rinrihe	core	N	gulf crown's western port	FR_heruna.md:421; TIMELINE_sectors.md:261
+C-THA-PLG	Rinrihe	core	N	lake country	FR_heruna.md:421; TIMELINE_sectors.md:261
+C-THA-SKA	Rinrihe	core	N	Satingpra PC-027	FR_heruna.md:421; TIMELINE_sectors.md:261
+C-THA-STN	Kerimre and Senugai	core	N	Setul shore under the lenders' court	TIMELINE_sectors.md:262; (m)
+C-THA-PTN	Hībori	core	Y — Pattani/Yarang PC-029	[chair-call] crown of the recall (Langkasuka slot) on the east coast	LR_vocab_geographic.md:1405; FR_sinicdawn.md:1072
+C-THA-YLA	Hībori	core	N	Pattani river upland	LR_vocab_geographic.md:1405
+C-THA-NWT	Hībori	tributary	N	Bang Nara coast	LR_vocab_geographic.md:1405; (m)
+C-LAO-VTE	Ruwamori	core	N	Vientiane reach, second hall of the upland crown	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-LAO-LPB	Ruwamori	core	Y — Ruwamori (Luang Prabang) PC-043	upland crown founded 1353 by Tasau; Eiko's daughter-herd	FR_heruna.md:371; TIMELINE_sectors.md:253
+C-LAO-SAY	Ruwamori	core	N	west-bank hills	FR_heruna.md:371; TIMELINE_sectors.md:253
+C-LAO-HMK	Howa	contested	N	Howa and Ruwamori both claim the Chiang Khong–Houei Sai crossing	FR_heruna.md:372; TIMELINE_sectors.md:252; FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-LAO-PSL	Ruwamori	tributary	N	northern hill chiefs	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-LAO-HPH	Ruwamori	march	N	frontier with the East's hill rim (struck 1479–80)	FR_heruna.md:404
+C-LAO-XKH	Ruwamori	sworn	N	plateau House kept, own register; Muang Khoun PC-048	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-LAO-THK	Ruwamori	core	N	Sikhottabong PC-050	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-LAO-SVK	Ruwamori	tributary	N	middle-Mekong forest villages	FR_heruna.md:371; TIMELINE_sectors.md:253; (m)
+C-LAO-SRV	unregistered (hill/forest peoples)	unregistered	N	Bolaven upland peoples	(m)
+C-LAO-BSC	Inara (the keepers; no crown)	unregistered	Y — Inara on Utimto (Wat Phou) PC-045	in no sector; certifies every crown, registers no ground (#9)	TIMELINE_sectors.md:76
+C-LAO-ATP	unregistered (hill/forest peoples)	unregistered	N	Sekong upland peoples	(m)
+C-KHM-PNH	Kanimei (at Sumakori)	core	Y — Sumakori (Phnom Penh) PC-062	lake crown moved downriver after 1431; L-b sworn	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KDL	Kanimei (at Sumakori)	core	N	Mekong-Bassac fork	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KCM	Kanimei (at Sumakori)	core	N	Mekong rice	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KCH	Kanimei (at Sumakori)	core	N	Tonle Sap outlet	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KSP	Kanimei (at Sumakori)	core	N	western uplands	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KTM	Kanimei (at Sumakori)	core	N	Koh Ker PC-058, Sambor Prei Kuk PC-059	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KMT	Kanimei (at Sumakori)	core	N	gulf coast	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-KRT	Kanimei (at Sumakori)	core	N	Sambor PC-066, upper river	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-PVG	Kanimei (at Sumakori)	core	N	east bank rice	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-PST	Kanimei (at Sumakori)	core	N	lake's south-west shore	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-SRP	Saiwa	core	N	lake city and districts taken and registered by Saiwa 1431; Enuhei Mori PC-055	FR_heruna.md:377
+C-KHM-BTB	Saiwa	march	N	[chair-call] lake's north-west shore held as Saiwa's frontier after 1431	FR_heruna.md:377; (m)
+C-KHM-STG	Kanimei (at Sumakori)	tributary	N	[chair-call] river chiefs between Kanimei and Inara	FR_heruna.md:377; TIMELINE_sectors.md:250; (m)
+C-KHM-SVR	Kanimei (at Sumakori)	core	N	delta edge	FR_heruna.md:377; TIMELINE_sectors.md:250
+C-KHM-TKO	Kanimei (at Sumakori)	core	N	Angkor Borei PC-065	FR_heruna.md:377; TIMELINE_sectors.md:250
+E-TKN-HAN	Hunada (Sehura House)	core	Y — Hurika (Thang Long) PE-004	Ehunda's House certified 1428; a regency court after the garden case (1442); L-d beside	FR_heruna.md:402; TIMELINE_sectors.md:259; FR_heruna.md:394
+E-TKN-HPG	Hunada (Sehura House)	core	N	sea-mouth villages	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-HDG	Hunada (Sehura House)	core	N	delta rice	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-BNH	Hunada (Sehura House)	core	N	Luy Lau PE-003	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-BGG	Hunada (Sehura House)	core	N	north road	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-HDU	Hunada (Sehura House)	core	N	Van Kiep PE-007	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-HYN	Hunada (Sehura House)	core	N	delta rice	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-TBH	Hunada (Sehura House)	core	N	dike country	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-NDH	Hunada (Sehura House)	core	N	Trần-era delta seat country	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-HNM	Hunada (Sehura House)	core	N	delta rice	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-NBH	Hunada (Sehura House)	core	N	Hoa Lu PE-005	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-STY	Hunada (Sehura House)	core	N	upper delta	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-PYN	Hunada (Sehura House)	core	N	Co Loa PE-001	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-VYN	Hunada (Sehura House)	core	N	upper delta	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-PTO	Hunada (Sehura House)	core	N	Hung temples PE-014	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-KAN	Hunada (Sehura House)	core	N	sea-mouth	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-QYN	Hunada (Sehura House)	core	N	Uhobo Mira PE-006, Van Don PE-008	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-HNH	Hunada (Sehura House)	march	N	north-east coast toward the Ming line	FR_heruna.md:394; TIMELINE_sectors.md:259; (m)
+E-TKN-LSN	Hunada (Sehura House)	march	N	Hāmurone pass PE-010 (1427); northern border garrison	FR_heruna.md:287
+E-TKN-CBG	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; Nùng hill lords send gifts	FR_sotowa.md:362; (m)
+E-TKN-BKN	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; hill rim	FR_sotowa.md:362; (m)
+E-TKN-TNN	Hunada (Sehura House)	core	N	northern midlands	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-TKN-TQG	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; hill rim	FR_sotowa.md:362; (m)
+E-TKN-HGG	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; hill rim	FR_sotowa.md:362; (m)
+E-TKN-LCI	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; Red River gate, hill rim	FR_sotowa.md:362; (m)
+E-TKN-YBI	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; hill rim	FR_sotowa.md:362; (m)
+E-TKN-SLA	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; Tai valley lords	FR_sotowa.md:362; (m)
+E-TKN-LCU	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; Tai valley lords; Muong Thanh PE-016	FR_sotowa.md:362; (m)
+E-TKN-HBH	Hunada (Sehura House)	tributary	N	the hill rim pays by gift; Muong lords	FR_sotowa.md:362; (m)
+E-ANM-THA	Hunada (Sehura House)	core	Y — Lam Kinh PE-023 (Sehura's home hall); Tondu PE-021	[chair-call] Kirina's plain; the upland House behind Kirina	FR_heruna.md:287; FR_heruna.md:394
+E-ANM-NGA	Hunada (Sehura House)	core	N	southern march country of the East	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-ANM-HTH	Hunada (Sehura House)	core	N	southern march; Hoanh Son pass PE-025	FR_heruna.md:394; TIMELINE_sectors.md:259
+E-ANM-QBH	Hunada (Sehura House)	core	N	the 1069 ransom districts, a live Bukotu grudge	TIMELINE_sectors.md:199
+E-ANM-QTI	Hunada (Sehura House)	core	N	1069 and 1306 districts; Kodōgima moved people, never ground	TIMELINE_sectors.md:255; FR_heruna.md:376
+E-ANM-TTH	Hunada (Sehura House)	core	N	Umusai's bride-price districts, registered by treaty 1306	FR_heruna.md:399
+E-ANM-TRN	Bukotu	core	N	south of Hai Van pass PE-027; Bukotu's northern coast	FR_heruna.md:372; TIMELINE_sectors.md:255
+E-ANM-QNM	Bukotu	core	N	My Son PE-029; Bukotu's northern line's country, taken by the East only 1471	FR_heruna.md:403; TIMELINE_sectors.md:255
+E-ANM-QNG	Bukotu	core	N	coast plain	FR_heruna.md:372; TIMELINE_sectors.md:255
+E-ANM-BDH	Bukotu	core	Y — Bukotu's seat (Vijaya) PE-033	coast House; seat stands until 1471; L-b per chancery [contested]	FR_heruna.md:219; TIMELINE_sectors.md:255; FR_heruna.md:403
+E-ANM-PYN	Bukotu	core	N	coast plain	FR_heruna.md:372; TIMELINE_sectors.md:255
+E-ANM-KHH	Bukotu	core	N	Nakora shrine-town PE-036	FR_heruna.md:372; TIMELINE_sectors.md:255
+E-ANM-NTN	Bukotu	core	Y — Bukotu's southern hall (Panduranga) PE-038	second line's hall, kept after 1471	FR_heruna.md:403; TIMELINE_sectors.md:255
+E-ANM-BTN	Bukotu	core	N	southern coast	FR_heruna.md:372; TIMELINE_sectors.md:255
+E-ANM-KTM	Bukotu	tributary	N	highland chiefs send gifts to the coast House	FR_heruna.md:372; TIMELINE_sectors.md:255; (m)
+E-ANM-PKU	Bukotu	tributary	N	highland chiefs send gifts to the coast House	FR_heruna.md:372; TIMELINE_sectors.md:255; (m)
+E-ANM-DLC	Bukotu	tributary	N	highland chiefs send gifts to the coast House	FR_heruna.md:372; TIMELINE_sectors.md:255; (m)
+E-ANM-LBN	unregistered (hill/forest peoples)	unregistered	N	Lang Bian upland peoples	(m)
+E-ANM-HDN	unregistered (hill/forest peoples)	unregistered	N	Dong Nai upland peoples	(m)
+E-COC-SGC	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; Prey Nokor PE-044, a river port	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-GDH	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; river port hinterland	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-CLN	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; river port hinterland	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-BHA	unregistered (hill/forest peoples)	unregistered	N	Dong Nai forest peoples between Kanimei and Bukotu	(m)
+E-COC-TDM	unregistered (hill/forest peoples)	unregistered	N	forest	(m)
+E-COC-TNH	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; Vaico uplands	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-BRA	unregistered (hill/forest peoples)	unregistered	N	forest coast between Kanimei and Bukotu	(m)
+E-COC-CSJ	unregistered (hill/forest peoples)	unregistered	N	cape and fishing coves	(m)
+E-COC-TAN	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-MTO	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-GCG	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta coast	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-BTE	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta islands	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-VLG	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-TVH	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta, Khmer-settled	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-SDC	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-LXN	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; Oc Eo PE-042 ruin	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-CDC	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; Bassac head	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-HTN	Kanimei (at Sumakori)	tributary	N	mangrove gulf coast, gifts only	FR_heruna.md:377; TIMELINE_sectors.md:250; (m)
+E-COC-RGA	Kanimei (at Sumakori)	tributary	N	mangrove gulf coast	FR_heruna.md:377; TIMELINE_sectors.md:250; (m)
+E-COC-CTO	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; delta	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-STG	Kanimei (at Sumakori)	core	N	lower Mekong on Kanimei's register; Srok Kleang PE-052	FR_heruna.md:377; TIMELINE_sectors.md:250; TIMELINE_sectors.md:71
+E-COC-BLU	Kanimei (at Sumakori)	tributary	N	Ca Mau swamps	FR_heruna.md:377; TIMELINE_sectors.md:250; (m)
+E-COC-PCD	unregistered (hill/forest peoples)	unregistered	N	island watering-place for passing ships	(m)
+E-GDG-GZF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-CXT	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-FGT	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-SZF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-NXZ	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-LZZ	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-LST	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-HZF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-CZF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-JYZ	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-ZQF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-LDZ	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-GZH	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-LZF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-GZW	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-LIF	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GDG-QZZ	Ming China	foreign	N	outside the five sectors; Ming Guangdong	FR_heruna.md:285 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-GLF	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-PLF	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-WZF	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-XZF	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-YLZ	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-LZF	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-QYF	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-SEF	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-SCF	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-BST	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-NNF	Ming China	foreign	N	outside the five sectors; Ming Guangxi	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-TPF	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-LZT	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-SST	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-ZAF	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-GXI-GSZ	Ming China	foreign	N	outside; Zhuang native chieftaincies under Ming titles	DISC_canon_rules.md:103 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-HAI-QZF	Ming China	foreign	N	outside the five sectors; Ming Hainan	ATLAS_gazetteer.md:218 (Rule 1); (m)
+E-HAI-YZZ	Ming China	foreign	N	outside; Li highlands thinly held	ATLAS_gazetteer.md:218 (Rule 1); (m)
+E-FOR-HKG	Ming China	foreign	N	outside; Ming coast county	DISC_canon_rules.md:102 (Rule 1); ATLAS_gazetteer.md:218; (m)
+E-FOR-MAC	Ming China	foreign	N	outside; Ming coast, before the 1557 lease	TIMELINE_ripples.md:650 (Rule 1); ATLAS_gazetteer.md:218; (m)
+M-MYS-SGP	Eunara	tributary	N	Temasek M-P-013 sea-people owe allegiance; register comes only c.1456–70s	FR_heruna.md:425
+M-MYS-PNG	Kerimre and Senugai	core	N	Wellesley shore and an islet anchorage	TIMELINE_sectors.md:262; (m)
+M-MYS-MLK	Eunara	core	Y — Malacca (Melaka) M-P-009	strait crown ~1400, Muslim court since 1420s; high noon; L-c tributary	FR_heruna.md:422; FR_heruna.md:422
+M-MYS-LBN	the north Borneo crown	core	N	Brunei Bay island	TIMELINE_sectors.md:270
+M-MYS-CXI	unregistered (uninhabited)	unregistered	N	outside the five sectors	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-MYS-CCK	unregistered (uninhabited)	unregistered	N	outside the five sectors	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-MYS-PRK	Kerimre and Senugai	tributary	N	[chair-call] tin-river House M-P-003 lineage, gifts to the lenders' court	TIMELINE_sectors.md:262; (m)
+M-MYS-SEL	Eunara	tributary	N	Klang river chiefs owe allegiance; no register yet	FR_heruna.md:422; (m)
+M-MYS-NSN	Eunara	tributary	N	upland chiefs owe allegiance; no register yet	FR_heruna.md:422
+M-MYS-PHG	Hahan	core	Y — Pekan M-P-010	[chair-call] Hahan's House free; Eunara's grip only later (real c.1454)	TIMELINE_sectors.md:214; (m)
+M-MYS-JHR	Eunara	tributary	N	river chiefs owe allegiance; Peninsula-shore register only after c.1456	FR_heruna.md:425
+M-MYS-KDH	Kerimre and Senugai	core	Y — Kedah coast (Kalah slot) M-P-002; Bujang M-P-001	the lenders' court on the Bay coast; ledger unstated	TIMELINE_sectors.md:262
+M-MYS-PLS	Kerimre and Senugai	core	N	Bay coast	TIMELINE_sectors.md:262
+M-MYS-KTN	Tūkadu	core	Y — Kelantan delta M-P-017	[chair-call] Red-Earth crown, siting contested (Kelantan vs Songkhla)	TIMELINE_sectors.md:214; LR_vocab_geographic.md:1403
+M-MYS-TRG	Tūkadu	tributary	N	[chair-call] Kuala Berang river lord M-P-016; no Age 5 crown in canon	(m)
+M-BRN	the north Borneo crown	core	Y — Kota Batu M-P-075	king died at the northern court 1408; ledger unstated in canon	TIMELINE_sectors.md:270
+M-SWK-1	unregistered (hill/forest peoples)	unregistered	N	Santubong M-P-076 long faded	(m)
+M-SWK-2	unregistered (hill/forest peoples)	unregistered	N	Batang Lupar peoples	(m)
+M-SWK-3	unregistered (hill/forest peoples)	unregistered	N	Rejang-Melanau coast and interior	(m)
+M-SWK-4	the north Borneo crown	tributary	N	Baram coast chiefs	TIMELINE_sectors.md:270; (m)
+M-SWK-5	the north Borneo crown	core	N	Limbang river	TIMELINE_sectors.md:270; (m)
+M-NBO-WC	the north Borneo crown	tributary	N	Papar-Kimanis coast	TIMELINE_sectors.md:270; (m)
+M-NBO-IN	unregistered (hill/forest peoples)	unregistered	N	interior hills	(m)
+M-NBO-KD	unregistered (hill/forest peoples)	unregistered	N	Kudat peninsula	(m)
+M-NBO-SD	unregistered (hill/forest peoples)	unregistered	N	Kinabatangan forest	(m)
+M-NBO-EC	unregistered (hill/forest peoples)	unregistered	N	east coast	(m)
+M-IDN-BTM	the western Java crown	core	N	Banten river port	TIMELINE_sectors.md:266; (m)
+M-IDN-BTV	the western Java crown	core	N	Sunda Kelapa M-P-039 harbour	TIMELINE_sectors.md:266; (m)
+M-IDN-BUI	the western Java crown	core	N	Pakuan M-P-042 (later seat)	TIMELINE_sectors.md:266; (m)
+M-IDN-PRI	the western Java crown	core	Y — the western crown's hall (Kawali; no pid)	Konāhira's crown; never on a tribute list since 1357	TIMELINE_sectors.md:266; FR_heruna.md:440
+M-IDN-CRB	the western Java crown	core	N	Caruban harbour, a Muslim quarter licensed	TIMELINE_sectors.md:266; (m)
+M-IDN-PKL	Retiga	core	N	north coast, west edge of the forest crown	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-BMS	Retiga	core	N	border with the western crown	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-KDU	Retiga	core	N	Odōba M-P-047 keepers' villages	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-SMG	Retiga	core	N	north-coast port	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-JPR	Retiga	core	N	north-coast ports	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-DJK	Retiga	core	N	old Mataram plain	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-SKT	Retiga	core	N	Pajang plain	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-KLT	Retiga	core	N	Intāneri M-P-048	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-MDN	Retiga	core	N	Brantas–Solo country	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-BJN	Retiga	core	N	Tuban M-P-053 port	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-KDR	Retiga	core	Y — Daha (Kediri) M-P-050, second hall	the open line's other hall	FR_heruna.md:435; TIMELINE_sectors.md:265; FR_sotowa.md:466
+M-IDN-SBY	Retiga	core	Y — Trowulan M-P-052	forest crown's hall; L-d beside; Retiga waning after Nēwa (d.1447)	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-MLG	Retiga	core	N	Singhasari M-P-051	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-BSK	Retiga	sworn	Y — the east hall (Blambangan) M-P-063	east-hall House kept after the 1404–06 war, own register	FR_heruna.md:435
+M-IDN-MDR	Retiga	core	N	strait island	FR_heruna.md:435; TIMELINE_sectors.md:265
+M-IDN-ACH	the converted harbour crown of north Sumatra	core	Y — Samudera Pasai M-P-022	Muslim since 1290s; Rūhi's line; L-c tributary	TIMELINE_sectors.md:268
+M-IDN-TPN	unregistered (hill/forest peoples)	unregistered	N	Batak highlands; Barus M-P-024 camphor harbour	(m)
+M-IDN-OKS	an east-Sumatran harbour crown (unnamed)	core	N	[chair-call] a converted harbour crown of the east coast; Kota Cina M-P-027	FR_heruna.md:214
+M-IDN-WKS	a Sumatran highland gold crown (unnamed)	core	Y — Pagaruyung M-P-029	[chair-call] highland gold crown; Retiga's poem claims it [contested]	(m)
+M-IDN-JMB	the river seat at Naukinra	core	Y — Muara Jambi M-P-020	river seat re-seated after 1407; L-c tributary	TIMELINE_sectors.md:267; FR_heruna.md:436
+M-IDN-BKL	unregistered (hill/forest peoples)	unregistered	N	Rejang hills	(m)
+M-IDN-PLB	Hēmba's crown (unnamed)	core	Y — Hēmba M-P-019	[chair-call] Hēmba's own crown licenses the Chinese quarter (1407)	FR_heruna.md:293
+M-IDN-LMP	unregistered (hill/forest peoples)	unregistered	N	pepper hills; no crown registers	(m)
+M-IDN-RIO-IND	the river seat at Naukinra	tributary	N	[chair-call] Indragiri river House; Eunara's tolls reach it	TIMELINE_sectors.md:267; FR_heruna.md:436
+M-IDN-RIO-TPI	Eunara	tributary	N	Bintan M-P-034 sea-people owe Eunara allegiance	FR_heruna.md:422; FR_heruna.md:422; (m)
+M-IDN-BNK-BKA	Hēmba's crown (unnamed)	tributary	N	Kota Kapur M-P-021 tin island	FR_heruna.md:293; (m)
+M-IDN-BNK-BLT	unregistered (hill/forest peoples)	unregistered	N	sea peoples	(m)
+M-IDN-WBO-SKW	unregistered (hill/forest peoples)	unregistered	N	Sambas river peoples	(m)
+M-IDN-WBO-PNK	unregistered (hill/forest peoples)	unregistered	N	Landak-Kapuas mouth	(m)
+M-IDN-WBO-KTP	a west-Borneo river crown (unnamed)	core	Y — Sukadana M-P-080	[chair-call] west-coast river crown; Retiga's poem claims it	(m)
+M-IDN-WBO-STG	unregistered (hill/forest peoples)	unregistered	N	upper Kapuas	(m)
+M-IDN-ZOB-KKP	unregistered (hill/forest peoples)	unregistered	N	Kahayan-Kapuas forest	(m)
+M-IDN-ZOB-BJM	a south-Borneo river crown (unnamed)	core	N	[chair-call] Barito mouth	(m)
+M-IDN-ZOB-HSG	a south-Borneo river crown (unnamed)	core	Y — Amuntai M-P-074	[chair-call] Negara river crown under the forest crown's cultural pull	(m)
+M-IDN-ZOB-SMD	Mamtu	core	Y — Muara Kaman M-P-072	[chair-call] feast-post House; Age 5 register silent	TIMELINE_sectors.md:222
+M-IDN-ZOB-BLB	unregistered (hill/forest peoples)	unregistered	N	Berau-Bulungan coast	(m)
+M-IDN-BLL-SGR	Retiga	core	N	Bara registered 1343	FR_heruna.md:435
+M-IDN-BLL-ZBL	Retiga	core	N	Bara registered by land 1343; Gelgel M-P-064	FR_heruna.md:435
+M-IDN-BLL-LMB	Retiga	tributary	N	on the court poem's list [contested]	FR_heruna.md:435
+M-IDN-TMR-SBW	Retiga	tributary	N	Bima M-P-066 coast; poem's list [contested]	FR_heruna.md:435; (m)
+M-IDN-TMR-SMB	unregistered (hill/forest peoples)	unregistered	N	on the poem's list only	FR_heruna.md:351
+M-IDN-TMR-FLR	unregistered (hill/forest peoples)	unregistered	N	on the poem's list only	FR_heruna.md:351
+M-IDN-TMR-TMR	unregistered (hill/forest peoples)	unregistered	N	sandalwood lords; poem's list only	FR_heruna.md:351; (m)
+M-TLS	unregistered (hill/forest peoples)	unregistered	N	sandalwood lords; poem's list only	FR_heruna.md:351; (m)
+M-IDN-CEL	a south-Sulawesi crown (unnamed)	core	Y — Malangke (no pid)	[chair-call] paramount south-Sulawesi crown; raiders at Hogonmei Tora 1484	FR_heruna.md:317; (m)
+M-IDN-MND-MND	unregistered (hill/forest peoples)	unregistered	N	Minahasa	(m)
+M-IDN-MND-GRT	unregistered (hill/forest peoples)	unregistered	N	Gorontalo bay chiefs	(m)
+M-IDN-MND-PSO	unregistered (hill/forest peoples)	unregistered	N	central Sulawesi	(m)
+M-IDN-MND-DGL	unregistered (hill/forest peoples)	unregistered	N	Palu valley	(m)
+M-IDN-MND-SGT	unregistered (hill/forest peoples)	unregistered	N	Sangihe-Talaud islands	(m)
+M-IDN-MOL-TRN	Remba's clove crowns	core	Y — Ternate M-P-092	clove crowns, Islam by class from 1460s; L-c tributary	TIMELINE_sectors.md:269
+M-IDN-MOL-AMB	Remba's clove crowns	tributary	N	Banda M-P-093 nutmeg elders and Hitu	TIMELINE_sectors.md:269; (m)
+M-IDN-MOL-TUL	unregistered (hill/forest peoples)	unregistered	N	Kei-Aru	(m)
+M-OUT-NG	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors	DISC_canon_rules.md:95 (perimeter); (m)
+M-PHL-MNL	the northern-isles kin-kingdom (unnamed)	kin	Y — Tondo M-P-104	[chair-call] the kin-kingdom's leading river port; outside the sectors	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ABR	unregistered (hill/forest peoples)	unregistered	N	outside the sectors; Cordillera peoples	DISC_canon_rules.md:106; FR_sotowa.md:382; ATLAS_gazetteer.md:216
+M-PHL-AGN	the southern-isles crown	tributary	N	[chair-call] Butuan M-P-095, the Age 4 embassy port, declined	TIMELINE_sectors.md:271; FR_sotowa.md:395
+M-PHL-ALB	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Bikol	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ANT	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-BTN	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-BTS	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Basu Kunai	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-BTG	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-BOH	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-BUK	unregistered (hill/forest peoples)	unregistered	N	Mindanao uplands	FR_sotowa.md:382; (m)
+M-PHL-BUL	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-CAG	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Cagayan valley	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-CMN	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Bikol	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-CMS	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Bikol	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-CAP	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-CAV	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-CEB	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Cebu M-P-103	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-COT	unregistered (hill/forest peoples)	unregistered	N	Pulangi basin; no crown until c.1515	FR_sotowa.md:382; (m)
+M-PHL-DAV	unregistered (hill/forest peoples)	unregistered	N	Davao gulf	FR_sotowa.md:382; (m)
+M-PHL-ILN	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Ilocos coast	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ILS	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Ilocos coast	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ILO	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ISA	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Cagayan valley	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-LUN	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-LAG	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Lumban M-P-106	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-LAN	unregistered (hill/forest peoples)	unregistered	N	Lanao lake people	FR_sotowa.md:382; (m)
+M-PHL-LEY	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-MAR	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-MAS	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-MDO	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Mindoro coast	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-MSC	unregistered (hill/forest peoples)	unregistered	N	north coast	FR_sotowa.md:382; (m)
+M-PHL-MSR	unregistered (hill/forest peoples)	unregistered	N	north coast	FR_sotowa.md:382; (m)
+M-PHL-MTP	unregistered (hill/forest peoples)	unregistered	N	outside the sectors; Cordillera peoples	DISC_canon_rules.md:106; FR_sotowa.md:382; ATLAS_gazetteer.md:216
+M-PHL-NOC	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-NOR	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-NEC	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-NVZ	unregistered (hill/forest peoples)	unregistered	N	outside the sectors; Cordillera peoples	DISC_canon_rules.md:106; FR_sotowa.md:382; ATLAS_gazetteer.md:216
+M-PHL-PLW	unregistered (hill/forest peoples)	unregistered	N	Palawan; inside the sector, no crown	FR_sotowa.md:382; (m)
+M-PHL-PAM	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-PAN	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Lingayen gulf ports	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-RIZ	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ROM	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-SAM	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-SOR	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers; Bikol	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-SLU	the southern-isles crown	core	Y — Jolo M-P-096	[chair-call] heiress passage ~1450s, Islam by class (Sulu template)	TIMELINE_sectors.md:271; FR_heruna.md:438
+M-PHL-SUR	the southern-isles crown	tributary	N	Surigao coast	TIMELINE_sectors.md:271; FR_sotowa.md:395; (m)
+M-PHL-TAR	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-TAY	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ZMB	the northern-isles kin-kingdom (unnamed)	kin	N	outside the five sectors; kin barangay rulers	DISC_canon_rules.md:106; FR_sotowa.md:395; ATLAS_gazetteer.md:217
+M-PHL-ZAM	the southern-isles crown	tributary	N	Sama sea-people of the Zamboanga coast	TIMELINE_sectors.md:271; FR_sotowa.md:395; (m)
+M-TWN-TPE	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-HSZ	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-TXG	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-TNN	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-KHH	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-HUA	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-TTT	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; Austronesian villages	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-TWN-PEN	unregistered (hill/forest peoples)	unregistered	N	outside; Ming withdrew its Penghu post 1388	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-LKA-WP	Kotte (Sinhala crown)	foreign	Y — Kotte M-P-118	outside; Parakramabahu VI unites the island	TIMELINE_ripples.md:532 (perimeter); (m); TIMELINE_ripples.md:532
+M-LKA-CP	Kotte (Sinhala crown)	foreign	N	outside the five sectors; Kandy sub-king under Kotte	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-SP	Kotte (Sinhala crown)	foreign	N	outside the five sectors; Galle coast	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-NP	Kotte (Sinhala crown)	foreign	N	outside the five sectors; Jaffna taken c.1450	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-EP	Kotte (Sinhala crown)	foreign	N	outside the five sectors; Vanni chiefs, nominal	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-NW	Kotte (Sinhala crown)	foreign	N	outside the five sectors	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-NC	Kotte (Sinhala crown)	foreign	N	outside the five sectors; Vanni chiefs, nominal	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-UV	Kotte (Sinhala crown)	foreign	N	outside the five sectors; nominal	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-LKA-SB	Kotte (Sinhala crown)	foreign	N	outside the five sectors; gem field	ATLAS_gazetteer.md:218 (perimeter); (m)
+M-PAC-PLW	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island chiefdoms	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-CAR	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island chiefdoms	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-MRI	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island chiefdoms	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-MHL	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island chiefdoms	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-GIL	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island chiefdoms	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-NRU	unregistered (hill/forest peoples)	unregistered	N	outside the five sectors; island chiefdoms	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-WAK	unregistered (uninhabited)	unregistered	N	outside the five sectors	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-MCS	unregistered (uninhabited)	unregistered	N	outside the five sectors	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
+M-PAC-MDW	unregistered (uninhabited)	unregistered	N	outside the five sectors	ATLAS_gazetteer.md:176 (perimeter); ATLAS_gazetteer.md:216; (m)
